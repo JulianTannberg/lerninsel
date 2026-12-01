@@ -4304,11 +4304,11 @@ const JEWISH_LIFE_CONTENT = [
     "sections": [
       {
         "heading": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
-        "text": "Sie lebten oft in Judengassen neben Christen. Sie hatten eigene Synagogen, Schulen, Krankenhäuser und Geschäfte."
+        "text": "Juden lebten oft in eigenen Straßen, den Judengassen. Sie wohnten direkt neben Christen. Es gab noch keine Mauern zwischen ihnen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
       },
       {
         "heading": "Wie lebten Juden im 16. Jahrhundert? (Aufgabe 1)",
-        "text": "Viele mussten in abgegrenzten Vierteln (Ghettos) leben. Die Tore wurden abends und an christlichen Feiertagen geschlossen. Sie mussten oft ein gelbes Zeichen an der Kleidung tragen."
+        "text": "Seit dem 15. Jahrhundert entstanden abgegrenzte Wohnviertel. Im 16. Jahrhundert nannte man sie Ghettos. Abends und an christlichen Feiertagen wurden die Tore geschlossen. Viele Juden mussten einen gelben Ring oder Fleck an ihrer Kleidung tragen, damit man sie als Juden erkennen konnte. Das zeigt auch das Bild M1 aus Worms."
       },
       {
         "heading": "Aufgabe 2a – Rechte und Schutzvorschriften (M2, 1157)",
@@ -4343,28 +4343,56 @@ const JEWISH_LIFE_CONTENT = [
         }
       },
       {
-        "heading": "Aufgabe 2 – Was wurde später eingeschränkt? (T2, T3)",
-        "text": "Manche Städte vertrieben Juden. Der Kaiser gab während der Pest seinen Schutz auf. Auch Geldverleih gegen Zinsen wurde kritisiert. Juden wurden immer stärker benachteiligt."
+        "heading": "Aufgabe 2a – Was wurde später eingeschränkt? (T1, T2, T3)",
+        "text": "Die Rechte und der Schutz galten nicht überall und nicht für alle Zeiten. Die Lage wurde immer schlechter.",
+        "table": {
+          "headers": [
+            "Rechte und Schutz",
+            "Spätere Einschränkungen"
+          ],
+          "rows": [
+            [
+              "Frei wohnen und reisen",
+              "Viele mussten in abgegrenzten Vierteln wohnen. Die Tore wurden zeitweise geschlossen."
+            ],
+            [
+              "Handel und Geschäfte",
+              "Die Kirche lehnte Zinsgewinne ab. Jüdische Händler wurden als Konkurrenz angesehen."
+            ],
+            [
+              "Schutz durch den Kaiser",
+              "Während der Pest gab der Kaiser den Schutz auf. Juden wurden verfolgt und getötet."
+            ],
+            [
+              "Den eigenen Glauben leben",
+              "Viele mussten sich durch ein Zeichen an ihrer Kleidung zu erkennen geben. Manche Städte vertrieben Juden."
+            ]
+          ]
+        }
       },
       {
-        "heading": "Soll der Bischof einen jüdischen Arzt holen? (Aufgabe 3)",
-        "text": "Berater 1: Manche Menschen haben Vorurteile gegen Juden. Berater 2: Der Arzt ist gut und kann dem Bischof helfen. Seine Religion ist dabei egal. Wir sollten ihn holen."
+        "heading": "Aufgabe 2b – Wurden Juden bevorzugt oder benachteiligt?",
+        "text": "Zuerst wurden Juden vom Kaiser und von Bischöfen geschützt. Sie hatten Rechte und konnten sogar gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Später wurden sie immer stärker benachteiligt. Sie verloren Schutz, wurden ausgegrenzt und verfolgt. Sie wurden also nicht gleich behandelt."
       },
       {
-        "heading": "Warum gab es Streit um den Geldverleih? (Aufgabe 4 A)",
-        "text": "Jüdische Geldverleiher verlangten Zinsen. Die Kirche hielt Zinsgewinne für falsch. Manche Christen warfen ihnen zu hohe Zinsen vor. Jüdische Händler wurden auch als Konkurrenz gesehen."
+        "heading": "Aufgabe 3 – Zwei Berater sprechen über einen jüdischen Arzt (M4)",
+        "text": "Berater 1: Manche Christen haben Vorurteile gegen Juden. Sollten wir wirklich einen jüdischen Arzt holen?\nBerater 2: Ja. Er ist ein guter Arzt und kann dem kranken Bischof helfen.\nBerater 1: Du hast recht. Es ist nicht wichtig, welche Religion der Arzt hat.\nBerater 2: Dann holen wir ihn."
       },
       {
-        "heading": "Warum wurden Juden verdächtigt, Brunnen vergiftet zu haben? (Aufgabe 4 B)",
-        "text": "Die Menschen kannten die Ursache der Pest nicht. Sie suchten Schuldige. Das Gerücht war falsch. Juden waren nicht schuld; die Verfolgung war Unrecht."
+        "heading": "Aufgabe 4a – Warum gab es gerade beim Geldhandel Streit? (T2, T3, M3)",
+        "text": "Einige jüdische Händler verliehen Geld. Wer Geld lieh, musste später mehr zurückzahlen. Dieses zusätzliche Geld heißt Zinsen. Die Kirche hielt Zinsgewinne für falsch. Auch christliche Kaufleute verliehen Geld, verheimlichten aber ihre Zinsgewinne. Manche Christen warfen jüdischen Geldverleihern vor, zu hohe Zinsen zu verlangen. Das nennt man Wucher. Jüdische Händler wurden außerdem als Konkurrenz angesehen. So entstanden Streit und Feindseligkeit. Die Stadt Köln begründete 1431 ihre Ausweisung von Juden unter anderem mit dem Geldverleih."
       },
       {
-        "heading": "Wie können verschiedene Religionen friedlich zusammenleben? (Aufgabe 5)",
-        "text": "Alle Menschen sollen die gleichen Rechte haben, sich respektieren und ihren Glauben frei ausüben dürfen."
+        "heading": "Aufgabe 4b – Warum wurden Juden der Brunnenvergiftung beschuldigt? (T3, M3)",
+        "text": "Während der großen Pest von 1347 bis 1351 starben viele Menschen. Damals kannte man die Ursache der Krankheit nicht. Die Menschen suchten Schuldige. Es verbreitete sich das falsche Gerücht, Juden hätten Brunnen und Wasserstellen vergiftet. Auch die Stadt Köln nannte dieses Gerücht als Grund für die Ausweisung von Juden. Sie behauptete außerdem, Juden sollten ihre heilige christliche Stadt nicht betreten. Viele Juden wurden verfolgt oder getötet. Andere flohen aufs Land oder nach Polen.\nEigene Meinung: Die Vorwürfe waren falsch und ungerecht. Juden waren nicht schuld an der Pest. Niemand darf wegen seiner Religion verfolgt werden."
       },
       {
-        "heading": "Was war die wirkliche Ursache der Pest? (Aufgabe 6 EXTRA)",
-        "text": "Die Pest wurde durch ein Bakterium (Yersinia pestis) verursacht. Übertragen werden konnte es durch Flöhe, zum Beispiel von Ratten. Lungenpest kann auch von Mensch zu Mensch übertragen werden. Quelle: Robert Koch-Institut (RKI), Informationen zur Pest."
+        "heading": "Aufgabe 5 – Wie können verschiedene Religionen friedlich zusammenleben?",
+        "text": "Alle Menschen sollten die gleichen Rechte haben und ihren Glauben frei ausüben dürfen. Sie sollten andere Religionen respektieren, miteinander sprechen und sich gegenseitig helfen. Niemand darf wegen seines Glaubens ausgegrenzt werden. Bei Streit sollten sie gemeinsam eine friedliche Lösung suchen."
+      },
+      {
+        "heading": "Aufgabe 6 EXTRA – Kurzer Vortrag über die Pest",
+        "text": "Die Pest war eine schwere Krankheit. Im Mittelalter starben viele Menschen daran. Die große Pest dauerte von 1347 bis 1351. Heute wissen wir: Ein Bakterium namens Yersinia pestis verursacht die Pest. Flöhe, die auf infizierten Ratten oder anderen Nagetieren leben, können das Bakterium auf Menschen übertragen. Bei Lungenpest können sich auch Menschen gegenseitig anstecken. Damals wusste man das nicht. Die Behauptung, Juden hätten die Brunnen vergiftet, war falsch.\nZusatzwissen aus dem Internet: Robert Koch-Institut (RKI), Fragen und Antworten zur Pest."
       }
     ],
     "memory": "Alle Menschen haben das Recht, ihren Glauben frei auszuüben und fair behandelt zu werden."
@@ -4377,7 +4405,7 @@ const JEWISH_LIFE_CONTENT = [
     "type": "flashcard",
     "title": "Lernfrage 1",
     "question": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
-    "answer": "Sie lebten oft in Judengassen neben Christen. Sie hatten eigene Synagogen, Schulen, Krankenhäuser und Geschäfte."
+    "answer": "Juden lebten oft in eigenen Straßen, den Judengassen. Sie wohnten direkt neben Christen. Es gab noch keine Mauern zwischen ihnen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
   },
   {
     "subject": "gsel1",
@@ -4387,7 +4415,7 @@ const JEWISH_LIFE_CONTENT = [
     "type": "flashcard",
     "title": "Lernfrage 2",
     "question": "Wie lebten Juden im 16. Jahrhundert? (Aufgabe 1)",
-    "answer": "Viele mussten in abgegrenzten Vierteln (Ghettos) leben. Die Tore wurden abends und an christlichen Feiertagen geschlossen. Sie mussten oft ein gelbes Zeichen an der Kleidung tragen."
+    "answer": "Seit dem 15. Jahrhundert entstanden abgegrenzte Wohnviertel. Im 16. Jahrhundert nannte man sie Ghettos. Abends und an christlichen Feiertagen wurden die Tore geschlossen. Viele Juden mussten einen gelben Ring oder Fleck an ihrer Kleidung tragen, damit man sie als Juden erkennen konnte. Das zeigt auch das Bild M1 aus Worms."
   },
   {
     "subject": "gsel1",
@@ -4406,8 +4434,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 4",
-    "question": "Was wurde Juden später verboten? Waren sie benachteiligt? (Aufgabe 2)",
-    "answer": "Sie durften nicht mehr überall wohnen oder ihre Viertel jederzeit verlassen. Manche Städte vertrieben sie. Die Kirche lehnte Zinsgewinne ab. Juden wurden immer stärker benachteiligt."
+    "question": "Aufgabe 2b – Wurden Juden bevorzugt oder benachteiligt?",
+    "answer": "Zuerst wurden Juden vom Kaiser und von Bischöfen geschützt. Sie hatten Rechte und konnten sogar gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Später wurden sie immer stärker benachteiligt. Sie verloren Schutz, wurden ausgegrenzt und verfolgt. Sie wurden also nicht gleich behandelt."
   },
   {
     "subject": "gsel1",
@@ -4416,8 +4444,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 5",
-    "question": "Soll der Bischof einen jüdischen Arzt holen? (Aufgabe 3)",
-    "answer": "Berater 1: Manche Menschen haben Vorurteile gegen Juden. Berater 2: Der Arzt ist gut und kann dem Bischof helfen. Seine Religion ist dabei egal. Wir sollten ihn holen."
+    "question": "Aufgabe 3 – Zwei Berater sprechen über einen jüdischen Arzt (M4)",
+    "answer": "Berater 1: Manche Christen haben Vorurteile gegen Juden. Sollten wir wirklich einen jüdischen Arzt holen?\nBerater 2: Ja. Er ist ein guter Arzt und kann dem kranken Bischof helfen.\nBerater 1: Du hast recht. Es ist nicht wichtig, welche Religion der Arzt hat.\nBerater 2: Dann holen wir ihn."
   },
   {
     "subject": "gsel1",
@@ -4426,8 +4454,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 6",
-    "question": "Warum gab es Streit um den Geldverleih? (Aufgabe 4 A)",
-    "answer": "Jüdische Geldverleiher verlangten Zinsen. Die Kirche hielt Zinsgewinne für falsch. Manche Christen warfen ihnen zu hohe Zinsen vor. Jüdische Händler wurden auch als Konkurrenz gesehen."
+    "question": "Aufgabe 4a – Warum gab es gerade beim Geldhandel Streit? (T2, T3, M3)",
+    "answer": "Einige jüdische Händler verliehen Geld. Wer Geld lieh, musste später mehr zurückzahlen. Dieses zusätzliche Geld heißt Zinsen. Die Kirche hielt Zinsgewinne für falsch. Auch christliche Kaufleute verliehen Geld, verheimlichten aber ihre Zinsgewinne. Manche Christen warfen jüdischen Geldverleihern vor, zu hohe Zinsen zu verlangen. Das nennt man Wucher. Jüdische Händler wurden außerdem als Konkurrenz angesehen. So entstanden Streit und Feindseligkeit. Die Stadt Köln begründete 1431 ihre Ausweisung von Juden unter anderem mit dem Geldverleih."
   },
   {
     "subject": "gsel1",
@@ -4436,8 +4464,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 7",
-    "question": "Warum wurden Juden verdächtigt, Brunnen vergiftet zu haben? (Aufgabe 4 B)",
-    "answer": "Die Menschen kannten die Ursache der Pest nicht. Sie suchten Schuldige. Das Gerücht war falsch. Juden waren nicht schuld; die Verfolgung war Unrecht."
+    "question": "Aufgabe 4b – Warum wurden Juden der Brunnenvergiftung beschuldigt? (T3, M3)",
+    "answer": "Während der großen Pest von 1347 bis 1351 starben viele Menschen. Damals kannte man die Ursache der Krankheit nicht. Die Menschen suchten Schuldige. Es verbreitete sich das falsche Gerücht, Juden hätten Brunnen und Wasserstellen vergiftet. Auch die Stadt Köln nannte dieses Gerücht als Grund für die Ausweisung von Juden. Sie behauptete außerdem, Juden sollten ihre heilige christliche Stadt nicht betreten. Viele Juden wurden verfolgt oder getötet. Andere flohen aufs Land oder nach Polen.\nEigene Meinung: Die Vorwürfe waren falsch und ungerecht. Juden waren nicht schuld an der Pest. Niemand darf wegen seiner Religion verfolgt werden."
   },
   {
     "subject": "gsel1",
@@ -4446,8 +4474,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 8",
-    "question": "Wie können verschiedene Religionen friedlich zusammenleben? (Aufgabe 5)",
-    "answer": "Alle Menschen sollen die gleichen Rechte haben, sich respektieren und ihren Glauben frei ausüben dürfen."
+    "question": "Aufgabe 5 – Wie können verschiedene Religionen friedlich zusammenleben?",
+    "answer": "Alle Menschen sollten die gleichen Rechte haben und ihren Glauben frei ausüben dürfen. Sie sollten andere Religionen respektieren, miteinander sprechen und sich gegenseitig helfen. Niemand darf wegen seines Glaubens ausgegrenzt werden. Bei Streit sollten sie gemeinsam eine friedliche Lösung suchen."
   },
   {
     "subject": "gsel1",
@@ -4456,8 +4484,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 9",
-    "question": "Was war die wirkliche Ursache der Pest? (Aufgabe 6 EXTRA)",
-    "answer": "Die Pest wurde durch ein Bakterium (Yersinia pestis) verursacht. Übertragen werden konnte es durch Flöhe, zum Beispiel von Ratten. Lungenpest kann auch von Mensch zu Mensch übertragen werden. Quelle: Robert Koch-Institut (RKI), Informationen zur Pest."
+    "question": "Aufgabe 6 EXTRA – Kurzer Vortrag über die Pest",
+    "answer": "Die Pest war eine schwere Krankheit. Im Mittelalter starben viele Menschen daran. Die große Pest dauerte von 1347 bis 1351. Heute wissen wir: Ein Bakterium namens Yersinia pestis verursacht die Pest. Flöhe, die auf infizierten Ratten oder anderen Nagetieren leben, können das Bakterium auf Menschen übertragen. Bei Lungenpest können sich auch Menschen gegenseitig anstecken. Damals wusste man das nicht. Die Behauptung, Juden hätten die Brunnen vergiftet, war falsch.\nZusatzwissen aus dem Internet: Robert Koch-Institut (RKI), Fragen und Antworten zur Pest."
   },
   {
     "subject": "gsel1",
@@ -5595,7 +5623,7 @@ function renderLesson(i){
     <span class="badge">${esc(subjectMeta(i.subject).name)} · Lernen</span><h2>${esc(i.title)}</h2>
     ${lessonExtra(i)}
     ${originalPagesHtml(i)}
-    ${(i.sections||[]).map(s=>`<div class="lessonSection"><h3>${esc(s.heading)}</h3><div>${esc(s.text)}</div>${s.table?`<div style="overflow-x:auto;margin-top:12px"><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit"><thead><tr>${s.table.headers.map(h=>`<th scope="col" style="border:1px solid currentColor;padding:8px;text-align:left;overflow-wrap:anywhere">${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map(row=>`<tr>${row.map(cell=>`<td style="border:1px solid currentColor;padding:8px;vertical-align:top;overflow-wrap:anywhere">${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}</div>`).join("")}
+    ${(i.sections||[]).map(s=>`<div class="lessonSection"><h3>${esc(s.heading)}</h3><div style="white-space:pre-line">${esc(s.text)}</div>${s.table?`<div style="overflow-x:auto;margin-top:12px"><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit"><thead><tr>${s.table.headers.map(h=>`<th scope="col" style="border:1px solid currentColor;padding:8px;text-align:left;overflow-wrap:anywhere">${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map(row=>`<tr>${row.map(cell=>`<td style="border:1px solid currentColor;padding:8px;vertical-align:top;overflow-wrap:anywhere">${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}</div>`).join("")}
     ${i.memory?`<div class="merksatz">💡 ${esc(i.memory)}</div>`:""}
     ${i.videoUrl?`<div class="videoCard"><h3 style="margin-top:0">▶ Lernvideo</h3><p class="small">${esc(i.videoLabel||"Video öffnen")}</p><a class="primary big" style="display:block;text-align:center;text-decoration:none" href="${esc(i.videoUrl)}" target="_blank" rel="noopener">Video öffnen</a></div>`:""}
     ${i.resourceUrl?`<div class="videoCard"><h3 style="margin-top:0">📄 Arbeitsblatt</h3><p class="small">${esc(i.resourceLabel||"PDF öffnen")}</p><a class="primary big" style="display:block;text-align:center;text-decoration:none" href="${esc(i.resourceUrl)}" target="_blank" rel="noopener">PDF öffnen</a></div>`:""}
