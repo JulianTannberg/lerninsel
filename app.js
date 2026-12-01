@@ -3142,6 +3142,410 @@ const TIME_MATH_CONTENT = [
     "correct": 0
   }
 ];
+TIME_MATH_CONTENT.push(...[
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-text-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Textaufgaben mit Zeiten",
+    "summary": "Stunden, Minuten, Tage, Wochen und Monate einfach berechnen.",
+    "sections": [
+      {
+        "heading": "Das musst du wissen",
+        "text": "1 Minute = 60 Sekunden. 1 Stunde = 60 Minuten. 1 Tag = 24 Stunden. 1 Woche = 7 Tage. 1 Jahr = 12 Monate."
+      },
+      {
+        "heading": "Wie viele Tage hat ein Monat?",
+        "text": "April, Juni, September und November haben 30 Tage. Januar, März, Mai, Juli, August, Oktober und Dezember haben 31 Tage. Februar hat 28 Tage, im Schaltjahr 29 Tage."
+      },
+      {
+        "heading": "So löst du eine Textaufgabe",
+        "text": "Lies die Frage. Suche die wichtigen Zahlen. Überlege, welche Einheit gesucht ist. Rechne und schreibe das Ergebnis auf. Beispiel: Ein Urlaub dauert 2 Wochen. Wie viele Tage sind das? 2 · 7 = 14 Tage."
+      },
+      {
+        "heading": "Wann rechne ich geteilt?",
+        "text": "Von einer kleineren zu einer größeren Einheit rechnest du geteilt. Beispiel: Ein Film dauert 120 Minuten. 120 : 60 = 2 Stunden."
+      }
+    ],
+    "memory": "Große Einheit in kleine Einheit: mal. Kleine Einheit in große Einheit: geteilt. Monate haben unterschiedlich viele Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 1",
+    "question": "Ein Film dauert 2 Stunden. Wie viele Minuten sind das?",
+    "options": [
+      "120",
+      "60",
+      "90",
+      "180"
+    ],
+    "correct": 0,
+    "explanation": "2 · 60 = 120 Minuten."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 2",
+    "question": "Lina putzt 3 Minuten lang ihre Zähne. Wie viele Sekunden sind das?",
+    "options": [
+      "180",
+      "120",
+      "150",
+      "240"
+    ],
+    "correct": 0,
+    "explanation": "3 · 60 = 180 Sekunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 3",
+    "question": "Ein Ausflug dauert 5 Stunden. Wie viele Minuten sind das?",
+    "options": [
+      "300",
+      "250",
+      "360",
+      "600"
+    ],
+    "correct": 0,
+    "explanation": "5 · 60 = 300 Minuten."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 4",
+    "question": "Ein Kind bleibt 2 Tage bei Oma. Wie viele Stunden sind das?",
+    "options": [
+      "48",
+      "24",
+      "36",
+      "72"
+    ],
+    "correct": 0,
+    "explanation": "2 · 24 = 48 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 5",
+    "question": "Ein Campingausflug dauert 4 Tage. Wie viele Stunden sind das?",
+    "options": [
+      "96",
+      "72",
+      "84",
+      "120"
+    ],
+    "correct": 0,
+    "explanation": "4 · 24 = 96 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 6",
+    "question": "Die Ferien dauern 3 Wochen. Wie viele Tage sind das?",
+    "options": [
+      "21",
+      "14",
+      "24",
+      "28"
+    ],
+    "correct": 0,
+    "explanation": "3 · 7 = 21 Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 7",
+    "question": "Ein Kurs dauert 6 Wochen. Wie viele Tage sind das?",
+    "options": [
+      "42",
+      "36",
+      "48",
+      "49"
+    ],
+    "correct": 0,
+    "explanation": "6 · 7 = 42 Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 8",
+    "question": "Ein Film dauert 120 Minuten. Wie viele Stunden sind das?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "120 : 60 = 2 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 9",
+    "question": "Ein Urlaub dauert 28 Tage. Wie viele Wochen sind das?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "28 : 7 = 4 Wochen."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-10",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 10",
+    "question": "Ein Hund ist 2 Jahre alt. Wie viele Monate sind das?",
+    "options": [
+      "24",
+      "12",
+      "20",
+      "36"
+    ],
+    "correct": 0,
+    "explanation": "2 · 12 = 24 Monate."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-11",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 11",
+    "question": "Mia spart 3 Jahre lang. Wie viele Monate sind das?",
+    "options": [
+      "36",
+      "24",
+      "30",
+      "48"
+    ],
+    "correct": 0,
+    "explanation": "3 · 12 = 36 Monate."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-12",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 12",
+    "question": "Im April gibt es jeden Tag eine Aufgabe. Wie viele Aufgaben sind das im ganzen April?",
+    "options": [
+      "30",
+      "28",
+      "29",
+      "31"
+    ],
+    "correct": 0,
+    "explanation": "Der April hat 30 Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-13",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 13",
+    "question": "Tom liest im Januar und Februar jeden Tag eine Seite. Es ist kein Schaltjahr. Wie viele Seiten liest er in beiden Monaten?",
+    "options": [
+      "59",
+      "56",
+      "60",
+      "62"
+    ],
+    "correct": 0,
+    "explanation": "31 + 28 = 59 Seiten."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-14",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 14",
+    "question": "Der Unterricht beginnt um 8 Uhr und endet um 12 Uhr. Wie viele Stunden dauert er?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "12 − 8 = 4 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-practice-text-15",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Textaufgabe 15",
+    "question": "Ein Film beginnt um 15 Uhr und dauert 2 Stunden. Um wie viel Uhr endet er? Gib die Stunde an.",
+    "options": [
+      "17",
+      "13",
+      "16",
+      "18"
+    ],
+    "correct": 0,
+    "explanation": "15 + 2 = 17 Uhr."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 1",
+    "question": "Ein Spiel dauert 4 Minuten. Wie viele Sekunden sind das?",
+    "options": [
+      "240",
+      "180",
+      "200",
+      "300"
+    ],
+    "correct": 0,
+    "explanation": "4 · 60 = 240 Sekunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 2",
+    "question": "Ein Besuch dauert 3 Tage. Wie viele Stunden sind das?",
+    "options": [
+      "72",
+      "48",
+      "60",
+      "96"
+    ],
+    "correct": 0,
+    "explanation": "3 · 24 = 72 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 3",
+    "question": "Ein Ferienlager dauert 5 Wochen. Wie viele Tage sind das?",
+    "options": [
+      "35",
+      "30",
+      "42",
+      "49"
+    ],
+    "correct": 0,
+    "explanation": "5 · 7 = 35 Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 4",
+    "question": "Ein Training dauert 180 Minuten. Wie viele Stunden sind das?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "180 : 60 = 3 Stunden."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 5",
+    "question": "Ein Vertrag läuft 4 Jahre. Wie viele Monate sind das?",
+    "options": [
+      "48",
+      "36",
+      "40",
+      "52"
+    ],
+    "correct": 0,
+    "explanation": "4 · 12 = 48 Monate."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 6",
+    "question": "Im September wird jeden Tag eine Seite gelesen. Wie viele Seiten sind das im ganzen Monat?",
+    "options": [
+      "30",
+      "28",
+      "29",
+      "31"
+    ],
+    "correct": 0,
+    "explanation": "September hat 30 Tage."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Textaufgaben",
+    "id": "m-zeit-mal-quiz-text-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Textaufgabe 7",
+    "question": "Eine Fahrt beginnt um 9 Uhr und endet um 14 Uhr. Wie viele Stunden dauert sie?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "14 − 9 = 5 Stunden."
+  }
+]);
 DEFAULT_CONTENT.push(...TIME_MATH_CONTENT);
 
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
@@ -4194,7 +4598,7 @@ function renderTimeMathPractice(i){
     const value=input.value.trim();
     if(!/^\d+$/.test(value)){$("#practiceFeedback").innerHTML='<div class="feedback no">Gib eine ganze Zahl ein.</div>';return}
     const ok=Number(value)===Number(i.options[i.correct]);progressFor(i.id).attempts++;saveLocal();studentEvent(i.id,"checked",{ok});
-    if(ok)correctPractice(i);else retryPractice(i,"Noch nicht richtig. Richtig ist "+i.options[i.correct]+". Die Aufgabe kommt noch einmal.",2000)
+    if(ok)correctPractice(i);else retryPractice(i,"Noch nicht richtig. "+(i.explanation||("Richtig ist "+i.options[i.correct]+"."))+" Die Aufgabe kommt noch einmal.",i.explanation?3800:2000)
   };
   $("#checkTimeMath").onclick=submit;input.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();submit()}});
 }
