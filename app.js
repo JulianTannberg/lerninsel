@@ -2069,6 +2069,242 @@ const BIO_OEKOSYSTEM_CONTENT = [
     "correct": 1
   }
 ];
+
+// Arbeitsblatt 31 – Borkenkäfer (Natur, Bio – Ökosysteme)
+BIO_OEKOSYSTEM_CONTENT.push(...[
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Borkenkäfer können den Wald schädigen",
+    "summary": "Arbeitsblatt 31: Waldformen A, B und C vergleichen und den Wald schützen.",
+    "sections": [
+      {
+        "heading": "Was sind Borkenkäfer?",
+        "text": "Borkenkäfer sind kleine Käfer. Viele Arten leben unter der Baumrinde. Sie können Bäume so stark schädigen, dass sie absterben."
+      },
+      {
+        "heading": "Aufgabe 1A – Fichtenreinbestand",
+        "text": "Es wachsen nur Fichten. Es ist kühl und regnet viel. Die Käfer vermehren sich langsam. Nur wenige kranke Fichten sind befallen."
+      },
+      {
+        "heading": "Aufgabe 1B – Wald nach Sturmwurf oder Schneebruch",
+        "text": "Viele Bäume sind beschädigt oder umgestürzt. Es ist warm und regnet wenig. Die Käfer vermehren sich stark. Jetzt werden auch gesunde Fichten befallen."
+      },
+      {
+        "heading": "Aufgabe 1C – Naturnaher Mischwald",
+        "text": "Hier wachsen verschiedene Nadel- und Laubbäume. Obwohl es warm und trocken ist, können sich die Käfer schlechter ausbreiten. Nur wenige Bäume sind befallen."
+      },
+      {
+        "heading": "Aufgabe 2 – Was hilft gegen eine Massenvermehrung?",
+        "text": "Mischwälder anpflanzen. Befallene Fichten sowie durch Sturm oder Schnee beschädigte Fichten rechtzeitig entfernen. Natürliche Feinde, zum Beispiel Spechte, fördern."
+      }
+    ],
+    "memory": "Wärme, Trockenheit und geschädigte Bäume begünstigen Borkenkäfer. Mischwälder sind widerstandsfähiger."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Fichtenreinbestand",
+    "question": "Was ist ein Fichtenreinbestand?",
+    "answer": "Ein Wald, in dem nur Fichten wachsen."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wald A",
+    "question": "Warum sind in Wald A nur wenige Fichten befallen?",
+    "answer": "Es ist kühl und regnet viel. Die Käfer vermehren sich langsam."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wald B",
+    "question": "Warum sind nach Sturmwurf oder Schneebruch viele Fichten befallen?",
+    "answer": "Viele Bäume sind beschädigt. Wärme und wenig Regen begünstigen die Vermehrung. Auch gesunde Fichten werden befallen."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wald C",
+    "question": "Warum sind im Mischwald weniger Bäume befallen?",
+    "answer": "Es wachsen verschiedene Baumarten. Die Käfer können sich nicht so leicht ausbreiten."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wald schützen",
+    "question": "Was kann man gegen eine Massenvermehrung tun?",
+    "answer": "Mischwälder anpflanzen, befallene und beschädigte Fichten rechtzeitig entfernen, natürliche Feinde fördern."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Wald A",
+    "question": "Warum gibt es in Wald A nur wenige befallene Fichten?",
+    "options": [
+      "Es ist kühl und regnet viel.",
+      "Es ist heiß und trocken.",
+      "Alle Bäume sind umgestürzt."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Wald B",
+    "question": "Welche Bedingungen fördern in Wald B die Massenvermehrung?",
+    "options": [
+      "Kälte und viel Regen.",
+      "Wärme, wenig Regen und beschädigte Bäume.",
+      "Viele verschiedene Baumarten."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Gesunde Bäume",
+    "question": "Welche Bäume können bei einer Massenvermehrung in Wald B befallen werden?",
+    "options": [
+      "Nur Laubbäume.",
+      "Nur bereits kranke Fichten.",
+      "Auch gesunde Fichten."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Wald C",
+    "question": "Warum breiten sich die Käfer im Mischwald schlechter aus?",
+    "options": [
+      "Es gibt verschiedene Baumarten.",
+      "Dort regnet es laut Bild ständig.",
+      "Dort wachsen nur Fichten."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Wald schützen",
+    "question": "Welche Maßnahme hilft gegen eine Massenvermehrung?",
+    "options": [
+      "Mehr reine Fichtenwälder anpflanzen.",
+      "Mischwälder anpflanzen und befallene Fichten rechtzeitig entfernen.",
+      "Befallene Fichten absichtlich im ganzen Fichtenbestand verteilen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Wald A",
+    "question": "Warum gibt es in Wald A nur wenige befallene Fichten?",
+    "options": [
+      "Es ist kühl und regnet viel.",
+      "Es ist heiß und trocken.",
+      "Alle Bäume sind umgestürzt."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Wald B",
+    "question": "Welche Bedingungen fördern in Wald B die Massenvermehrung?",
+    "options": [
+      "Kälte und viel Regen.",
+      "Wärme, wenig Regen und beschädigte Bäume.",
+      "Viele verschiedene Baumarten."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Gesunde Bäume",
+    "question": "Welche Bäume können bei einer Massenvermehrung in Wald B befallen werden?",
+    "options": [
+      "Nur Laubbäume.",
+      "Nur bereits kranke Fichten.",
+      "Auch gesunde Fichten."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Wald C",
+    "question": "Warum breiten sich die Käfer im Mischwald schlechter aus?",
+    "options": [
+      "Es gibt verschiedene Baumarten.",
+      "Dort regnet es laut Bild ständig.",
+      "Dort wachsen nur Fichten."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Wald schützen",
+    "question": "Welche Maßnahme hilft gegen eine Massenvermehrung?",
+    "options": [
+      "Mehr reine Fichtenwälder anpflanzen.",
+      "Mischwälder anpflanzen und befallene Fichten rechtzeitig entfernen.",
+      "Befallene Fichten absichtlich im ganzen Fichtenbestand verteilen."
+    ],
+    "correct": 1
+  }
+]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
