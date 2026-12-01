@@ -2091,19 +2091,19 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe 1A – Fichtenreinbestand",
-        "text": "Es wachsen nur Fichten. Es ist kühl und regnet viel. Die Fichten bekommen genug Wasser und können sich besser gegen die Käfer wehren. Bei kühlem Wetter vermehren sich die Käfer langsamer. Deshalb sind nur wenige kranke Fichten befallen."
+        "text": "Reiner Fichtenwald. Kühl, viel Regen. 2 kranke Bäume (Borkenkäfer), 61 gesunde Bäume. Der Wald ist gesund. Warum? Die Fichten bekommen genug Wasser und können sich besser wehren. Bei kühlem Wetter vermehren sich die Käfer langsamer."
       },
       {
         "heading": "Aufgabe 1B – Wald nach Sturmwurf oder Schneebruch",
-        "text": "Viele Fichten sind durch Sturm oder Schnee beschädigt. Bei wenig Regen werden auch andere Fichten schwach. Schwache Bäume können sich schlechter wehren. Bei Wärme vermehren sich die Käfer schnell. Weil überall Fichten stehen, finden sie leicht weitere passende Bäume. Bei so vielen Käfern werden auch gesunde Fichten befallen."
+        "text": "Reiner Fichtenwald, nach einem Sturm beschädigt. Warm, wenig Regen. 34 kranke Bäume (Borkenkäfer), 29 gesunde Bäume. Der Wald ist krank. Warum? Beschädigte und trockene Fichten können sich schlechter wehren. Bei Wärme vermehren sich die Käfer schnell. Sie finden leicht weitere Fichten."
       },
       {
         "heading": "Aufgabe 1C – Naturnaher Mischwald",
-        "text": "Es ist genauso warm und trocken wie in Wald B. Aber zwischen den Fichten stehen andere Nadel- und Laubbäume. Die Borkenkäfer, die Fichten befallen, können nicht jede Baumart nutzen. Sie finden deshalb schwerer eine weitere passende Fichte. Darum sind nur wenige Bäume befallen."
+        "text": "Naturnaher Mischwald. Warm, wenig Regen. 1 kranker Baum (Borkenkäfer), 24 gesunde Laubbäume und 38 gesunde Nadelbäume. Der Wald ist gesund. Warum? Zwischen den Fichten stehen andere Baumarten. Die Fichtenborkenkäfer finden dadurch schwerer eine weitere passende Fichte."
       },
       {
         "heading": "Aufgabe 2 – Was hilft gegen eine Massenvermehrung?",
-        "text": "Mischwälder anpflanzen. Befallene Fichten sowie durch Sturm oder Schnee beschädigte Fichten rechtzeitig entfernen. Natürliche Feinde, zum Beispiel Spechte, fördern."
+        "text": "Lösung von der Tafel: Kranke und abgebrochene Bäume entfernen. Laubbäume dazupflanzen. Borkenkäferfallen aufstellen."
       }
     ],
     "memory": "Kühl und feucht: wenige Käfer. Warm, trocken und viele geschädigte Fichten: viele Käfer. Mischwald: weniger passende Bäume für die Käfer."
@@ -2156,7 +2156,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wald schützen",
     "question": "Was kann man gegen eine Massenvermehrung tun?",
-    "answer": "Mischwälder anpflanzen, befallene und beschädigte Fichten rechtzeitig entfernen, natürliche Feinde fördern."
+    "answer": "Kranke und abgebrochene Bäume entfernen. Laubbäume dazupflanzen. Borkenkäferfallen aufstellen."
   },
   {
     "subject": "natur",
@@ -2225,11 +2225,11 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "kind": "practice",
     "type": "mcq",
     "title": "Übung: Wald schützen",
-    "question": "Welche Maßnahme hilft gegen eine Massenvermehrung?",
+    "question": "Welche drei Maßnahmen stehen an der Tafel?",
     "options": [
-      "Mehr reine Fichtenwälder anpflanzen.",
-      "Mischwälder anpflanzen und befallene Fichten rechtzeitig entfernen.",
-      "Befallene Fichten absichtlich im ganzen Fichtenbestand verteilen."
+      "Nur Fichten pflanzen und kranke Bäume stehen lassen.",
+      "Kranke und abgebrochene Bäume entfernen, Laubbäume dazupflanzen, Borkenkäferfallen aufstellen.",
+      "Gesunde Laubbäume entfernen und mehr Fichten pflanzen."
     ],
     "correct": 1
   },
@@ -2300,11 +2300,11 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "kind": "quiz",
     "type": "mcq",
     "title": "Test: Wald schützen",
-    "question": "Welche Maßnahme hilft gegen eine Massenvermehrung?",
+    "question": "Welche drei Maßnahmen stehen an der Tafel?",
     "options": [
-      "Mehr reine Fichtenwälder anpflanzen.",
-      "Mischwälder anpflanzen und befallene Fichten rechtzeitig entfernen.",
-      "Befallene Fichten absichtlich im ganzen Fichtenbestand verteilen."
+      "Nur Fichten pflanzen und kranke Bäume stehen lassen.",
+      "Kranke und abgebrochene Bäume entfernen, Laubbäume dazupflanzen, Borkenkäferfallen aufstellen.",
+      "Gesunde Laubbäume entfernen und mehr Fichten pflanzen."
     ],
     "correct": 1
   },
@@ -2337,6 +2337,156 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       "Weil sich die Käfer nur bei Frost vermehren."
     ],
     "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-tafel-0",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "A – Tafelantwort",
+    "question": "Beschreibe Wald A wie an der Tafel.",
+    "answer": "Reiner Fichtenwald; kühl, viel Regen; 2 kranke, 61 gesunde Bäume. Der Wald ist gesund."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-tafel-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "B – Tafelantwort",
+    "question": "Beschreibe Wald B wie an der Tafel.",
+    "answer": "Reiner Fichtenwald nach Sturm; warm, wenig Regen; 34 kranke, 29 gesunde Bäume. Der Wald ist krank."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-card-tafel-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "C – Tafelantwort",
+    "question": "Beschreibe Wald C wie an der Tafel.",
+    "answer": "Naturnaher Mischwald; warm, wenig Regen; 1 kranker Baum, 24 gesunde Laubbäume, 38 gesunde Nadelbäume. Der Wald ist gesund."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-tafel-0",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wald A: Wie viele Bäume sind krank und gesund?",
+    "question": "Wald A: Wie viele Bäume sind krank und gesund?",
+    "options": [
+      "2 krank, 61 gesund",
+      "34 krank, 29 gesund",
+      "1 krank, 62 gesund"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-tafel-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wald B: Wie viele Bäume sind krank und gesund?",
+    "question": "Wald B: Wie viele Bäume sind krank und gesund?",
+    "options": [
+      "2 krank, 61 gesund",
+      "34 krank, 29 gesund",
+      "1 krank, 62 gesund"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-tafel-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wald C: Wie viele Bäume sind gesund?",
+    "question": "Wald C: Wie viele Bäume sind gesund?",
+    "options": [
+      "24 Nadelbäume, 38 Laubbäume",
+      "29 Fichten",
+      "24 Laubbäume, 38 Nadelbäume"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-practice-tafel-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welcher Wald ist laut Tafel krank?",
+    "question": "Welcher Wald ist laut Tafel krank?",
+    "options": [
+      "Wald A",
+      "Wald B",
+      "Wald C"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-tafel-0",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wald A: Wie viele Bäume sind krank und gesund?",
+    "question": "Wald A: Wie viele Bäume sind krank und gesund?",
+    "options": [
+      "2 krank, 61 gesund",
+      "34 krank, 29 gesund",
+      "1 krank, 62 gesund"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-tafel-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wald B: Wie viele Bäume sind krank und gesund?",
+    "question": "Wald B: Wie viele Bäume sind krank und gesund?",
+    "options": [
+      "2 krank, 61 gesund",
+      "34 krank, 29 gesund",
+      "1 krank, 62 gesund"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-tafel-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wald C: Wie viele Bäume sind gesund?",
+    "question": "Wald C: Wie viele Bäume sind gesund?",
+    "options": [
+      "24 Nadelbäume, 38 Laubbäume",
+      "29 Fichten",
+      "24 Laubbäume, 38 Nadelbäume"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-borkenkaefer-quiz-tafel-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welcher Wald ist laut Tafel krank?",
+    "question": "Welcher Wald ist laut Tafel krank?",
+    "options": [
+      "Wald A",
+      "Wald B",
+      "Wald C"
+    ],
+    "correct": 1
   }
 ]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
