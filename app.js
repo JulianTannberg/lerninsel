@@ -54,7 +54,7 @@ const DEFAULT_CONTENT = [
     title:"Port Royal, Anne Bonny und Mary Read",summary:"Karibik und berühmte Piratinnen.",
     sections:[
       {heading:"Port Royal",text:"Port Royal lag auf Jamaika und war im 17. Jahrhundert ein wichtiger Hafen. Dort trafen sich Händler, Seeleute, Freibeuter und Piraten."},
-      {heading:"Anne Bonny und Mary Read",text:"Anne Bonny und Mary Read wurden als Piratinnen bekannt. Beide trugen auf See Männerkleidung. Dadurch wurden Frauen an Bord oft nicht sofort erkannt."},
+      {heading:"Anne Bonny und Mary Read",text:"Anne Bonny und Mary Read wurden als Piratinnen bekannt. Zeugen berichteten, dass beide bei Angriffen Männerkleidung trugen, sonst auch Frauenkleidung. Ob sie damit ihr Geschlecht verbergen wollten, ist nicht sicher belegt."},
       {heading:"Piratenjäger",text:"Begnadigte Piraten konnten später selbst gegen Piraten vorgehen. Dafür gab es legalen Verdienst und teilweise hohe Belohnungen."}
     ],
     memory:"Port Royal war ein wichtiger Hafen in der Karibik. Anne Bonny und Mary Read wurden als Piratinnen berühmt."
@@ -192,7 +192,7 @@ const DEFAULT_CONTENT = [
   {id:"g2-piraten-quiz-5",subject:"gsel2",topic:"Piraten",kind:"quiz",type:"mcq",title:"Quizfrage 5",
    question:"Wo lag Port Royal?",options:["Jamaika","Island","Norwegen","Indien"],correct:0},
   {id:"g2-piraten-quiz-6",subject:"gsel2",topic:"Piraten",kind:"quiz",type:"mcq",title:"Quizfrage 6",
-   question:"Warum wurden Anne Bonny und Mary Read an Bord oft nicht als Frauen erkannt?",options:["Sie trugen Männerkleidung","Sie waren nie an Deck","Sie sprachen nicht","Sie hatten Masken"],correct:0},
+   question:"Welche Kleidung trugen Anne Bonny und Mary Read laut Zeugen bei Angriffen?",options:["Sie trugen Männerkleidung","Sie waren nie an Deck","Sie sprachen nicht","Sie hatten Masken"],correct:0},
   {id:"g2-piraten-quiz-7",subject:"gsel2",topic:"Piraten",kind:"quiz",type:"mcq",title:"Quizfrage 7",
    question:"Für wen wurden die Vitalienbrüder später zum Problem?",options:["Für die Hanse","Für die Römer","Für die Wikinger","Für die Ägypter"],correct:0},
   {id:"g2-piraten-quiz-8",subject:"gsel2",topic:"Piraten",kind:"quiz",type:"mcq",title:"Quizfrage 8",
@@ -654,7 +654,7 @@ const DEFAULT_CONTENT = [
   ],memory:"Beim Winkelspiegel dieselben vier Schritte zweimal nacheinander anwenden."},
   {id:"n-optik-quiz-1",subject:"natur",topic:"Licht und Optik",kind:"quiz",type:"mcq",title:"Quizfrage 1",question:"Welche der folgenden Lichtquellen ist eine beleuchtete Lichtquelle?",options:["Sonne","Glühwürmchen","Mond","Taschenlampe"],correct:2,
    explanations:["Die Sonne erzeugt ihr Licht selbst und ist daher eine selbstleuchtende Lichtquelle.","Das Glühwürmchen erzeugt eigenes Licht und zählt zu den selbstleuchtenden Lichtquellen.","Der Mond leuchtet nicht von selbst, sondern wird von der Sonne beleuchtet.","Eine Taschenlampe erzeugt selbst Licht und ist somit eine selbstleuchtende Lichtquelle."]},
-  {id:"n-optik-quiz-2",subject:"natur",topic:"Licht und Optik",kind:"quiz",type:"mcq",title:"Quizfrage 2",question:"Wie breitet sich Licht laut den Versuchen auf den Arbeitsblättern aus?",options:["In Wellenlinien","Geradlinig","In Bogenform um Hindernisse herum","Von einer Lichtquelle aus nur in eine Richtung"],correct:1,
+  {id:"n-optik-quiz-2",subject:"natur",topic:"Licht und Optik",kind:"quiz",type:"mcq",title:"Quizfrage 2",question:"Wie breitet sich Licht bei den Versuchen in gleichartiger Luft aus?",options:["In Wellenlinien","Geradlinig","In Bogenform um Hindernisse herum","Von einer Lichtquelle aus nur in eine Richtung"],correct:1,
    explanations:["Laut Arbeitsblatt breitet sich Licht nicht in Wellenlinien aus.","Die Versuche mit Blenden zeigen, dass sich Licht geradlinig ausbreitet.","Licht breitet sich geradlinig aus und macht keine Bögen um Hindernisse.","Eine Lichtquelle kann Licht in verschiedene Richtungen aussenden; die einzelnen Lichtwege verlaufen geradlinig."]},
   {id:"n-optik-quiz-3",subject:"natur",topic:"Licht und Optik",kind:"quiz",type:"mcq",title:"Quizfrage 3",question:"Wie wird ein sehr schmales Lichtbündel bezeichnet?",options:["Lichtstrahl","Optische Achse","Einfallslot","Lichtquelle"],correct:0,
    explanations:["Ein sehr schmales Lichtbündel nennt man Lichtstrahl.","Die optische Achse ist die gestrichelte Hilfslinie bei Schattenkonstruktionen.","Das Einfallslot ist eine Senkrechte auf einer Spiegelfläche.","Eine Lichtquelle sendet Licht aus, ist aber kein Lichtbündel."]},
@@ -712,10 +712,10 @@ const DEFAULT_CONTENT = [
   {id:"n-light-basics-practice-1",subject:"natur",topic:"Licht und Sehen",kind:"practice",type:"mcq",title:"Der Mond",question:"Welche Aussage passt zum Arbeitsblatt?",options:["Der Mond wird von der Sonne beleuchtet.","Der Mond erzeugt sein Licht selbst.","Der Mond ist eine künstliche Lichtquelle.","Der Mond reflektiert nur bei Vollmond Licht."],correct:0},
   {id:"n-light-basics-practice-2",subject:"natur",topic:"Licht und Sehen",kind:"practice",type:"mcq",title:"So können wir lesen",question:"Welcher Lichtweg ist richtig, wenn du ein beleuchtetes Buch liest?",options:["Lichtquelle → Buch → Auge","Auge → Buch → Lichtquelle","Buch → Lichtquelle → Auge","Auge → Lichtquelle → Buch"],correct:0},
   {id:"n-light-spread-lesson",subject:"natur",topic:"Ausbreitung des Lichts",kind:"lesson",type:"lesson",title:"Licht breitet sich geradlinig aus",summary:"Lichtstrahl, Lichtbündel und Blenden verstehen.",sections:[
-    {heading:"Geradlinig",text:"Die Aufgaben mit den Blenden zeigen: Licht breitet sich geradlinig aus. Damit Licht durch mehrere Öffnungen gelangt, müssen die Öffnungen auf dem geraden Lichtweg liegen."},
+    {heading:"Geradlinig",text:"Die Aufgaben mit den Blenden zeigen: Licht breitet sich in gleichartiger Luft geradlinig aus. Damit Licht durch mehrere Öffnungen gelangt, müssen sie auf dem geraden Lichtweg liegen. Beim Übergang von Luft zu Wasser kann Licht seine Richtung ändern. Das nennt man Brechung."},
     {heading:"Lichtstrahl",text:"Einen sehr schmal gedachten Lichtweg nennt man Lichtstrahl."},
     {heading:"Lichtbündel",text:"Viele Lichtstrahlen zusammen bilden ein Lichtbündel."}
-  ],memory:"Licht breitet sich geradlinig aus. Viele Lichtstrahlen zusammen = Lichtbündel."},
+  ],memory:"In einem gleichartigen Stoff (zum Beispiel Luft) breitet sich Licht geradlinig aus. Viele Lichtstrahlen zusammen = Lichtbündel."},
   {id:"n-light-spread-practice",subject:"natur",topic:"Ausbreitung des Lichts",kind:"practice",type:"mcq",title:"Blenden",question:"Warum kann Licht durch mehrere Blenden bis zum Auge gelangen?",options:["Weil die passenden Öffnungen auf einem geraden Lichtweg liegen.","Weil Licht um jede Ecke läuft.","Weil jede Blende neues Licht erzeugt.","Weil das Auge Licht aussendet."],correct:0},
 
   {id:"e-vocab-lesson-1",subject:"englisch",topic:"Vokabeln & Sätze",kind:"lesson",type:"lesson",title:"Sich vorstellen",summary:"Fragen und Antworten aus dem Englischheft.",sections:[
@@ -732,7 +732,7 @@ const DEFAULT_CONTENT = [
   {id:"e-vocab-underground",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"flashcard",title:"underground",question:"underground",answer:"die U-Bahn"},
   {id:"e-vocab-train",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"flashcard",title:"train",question:"train",answer:"der Zug"},
   {id:"e-vocab-car",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"flashcard",title:"car",question:"car",answer:"das Auto"},
-  {id:"e-vocab-ticket",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"flashcard",title:"ticket",question:"ticket",answer:"die Eintrittskarte"},
+  {id:"e-vocab-ticket",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"flashcard",title:"ticket",question:"ticket",answer:"die Eintrittskarte / die Fahrkarte"},
   {id:"e-sentence-name",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"mcq",title:"What's your name?",question:"Welche Antwort passt zu „What's your name?“",options:["My name is Omar.","I live in Manchester.","I like football.","That's in England."],correct:0},
   {id:"e-sentence-live",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"mcq",title:"Where do you live?",question:"Welche Antwort passt zu „Where do you live?“",options:["I live in Manchester.","My name is Omar.","I was.","Nice to meet you."],correct:0},
   {id:"e-sentence-sports",subject:"englisch",topic:"Vokabeln & Sätze",kind:"practice",type:"mcq",title:"Sports",question:"Welche Antwort passt zu „What sports do you like?“",options:["I like running and football.","I live in Manchester.","My name is Omar.","To buy."],correct:0}
@@ -2103,7 +2103,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe 2 – Was hilft gegen eine Massenvermehrung?",
-        "text": "Lösung von der Tafel: Kranke und abgebrochene Bäume entfernen. Laubbäume dazupflanzen. Borkenkäferfallen aufstellen."
+        "text": "Lösung von der Tafel: Kranke und abgebrochene Bäume entfernen. Laubbäume dazupflanzen. Borkenkäferfallen aufstellen. Fachlicher Hinweis: Lockstofffallen zeigen, wie viele Käfer unterwegs sind. Sie dienen vor allem der Überwachung und können eine Massenvermehrung nicht allein verhindern. Befallene Bäume sollten rechtzeitig erkannt und das befallene Holz entfernt werden. (Quelle: Bayerische Landesanstalt für Wald und Forstwirtschaft.)"
       }
     ],
     "memory": "Kühl und feucht: wenige Käfer. Warm, trocken und viele geschädigte Fichten: viele Käfer. Mischwald: weniger passende Bäume für die Käfer."
@@ -2155,8 +2155,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "kind": "practice",
     "type": "flashcard",
     "title": "Karte: Wald schützen",
-    "question": "Was kann man gegen eine Massenvermehrung tun?",
-    "answer": "Kranke und abgebrochene Bäume entfernen. Laubbäume dazupflanzen. Borkenkäferfallen aufstellen."
+    "question": "Welche Maßnahmen stehen an der Tafel und wozu dienen die Fallen?",
+    "answer": "Tafel: Kranke und abgebrochene Bäume entfernen, Laubbäume dazupflanzen und Borkenkäferfallen aufstellen. Fallen dienen vor allem der Überwachung. Allein können sie eine Massenvermehrung nicht stoppen."
   },
   {
     "subject": "natur",
@@ -2526,7 +2526,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe 2 – Luftgüte",
-        "text": "Luftgüte bedeutet, wie sauber die Luft ist. Der Wald filtert Staub. Laut Arbeitsblatt ist Stadtluft etwa 100-mal stärker mit Staub belastet als die Luft in der freien Landschaft. Ein Hektar Wald kann im Jahr bis zu 70 Tonnen Staub aufnehmen. Die Blätter binden auch Schadstoffe, zum Beispiel Schwefeldioxid."
+        "text": "Luftgüte bedeutet, wie sauber die Luft ist. Der Wald filtert Staub. Laut Arbeitsblatt ist Stadtluft etwa 100-mal stärker mit Staub belastet als die Luft in der freien Landschaft. Das Arbeitsblatt nennt außerdem bis zu 70 Tonnen Staub pro Hektar Wald und Jahr. Das sind Beispielwerte aus dem Arbeitsblatt, keine allgemein gültigen Zahlen. Die tatsächliche Menge hängt unter anderem von Ort, Luftbelastung und Baumarten ab. Blätter können auch Schadstoffe wie Schwefeldioxid aufnehmen."
       },
       {
         "heading": "Aufgabe 2 – Kleinklima im Winter",
@@ -2653,7 +2653,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Zahlen",
     "question": "Welche Zahlen nennt das Arbeitsblatt zum Staub?",
-    "answer": "Stadtluft: etwa 100-mal stärker staubbelastet. Ein Hektar Wald: bis zu 70 Tonnen Staub pro Jahr."
+    "answer": "Laut Arbeitsblatt: Stadtluft etwa 100-mal stärker staubbelastet; ein Hektar Wald bis zu 70 Tonnen Staub pro Jahr. Die tatsächlichen Werte sind je nach Ort und Bedingungen unterschiedlich."
   },
   {
     "subject": "natur",
@@ -2856,8 +2856,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-waldfunktionen-practice-14",
     "kind": "practice",
     "type": "mcq",
-    "title": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
-    "question": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "title": "Wie viel Staub kann ein Hektar Wald laut Arbeitsblatt pro Jahr aufnehmen? (Beispielwert)",
+    "question": "Wie viel Staub kann ein Hektar Wald laut Arbeitsblatt pro Jahr aufnehmen? (Beispielwert)",
     "options": [
       "Bis zu 70 Tonnen.",
       "Bis zu 7 Kilogramm.",
@@ -2871,8 +2871,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-waldfunktionen-practice-15",
     "kind": "practice",
     "type": "mcq",
-    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
-    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet? (Beispielwert)",
+    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet? (Beispielwert)",
     "options": [
       "Etwa halb so stark wie in freier Landschaft.",
       "Etwa 100-mal stärker als in freier Landschaft.",
@@ -3126,8 +3126,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-waldfunktionen-quiz-14",
     "kind": "quiz",
     "type": "mcq",
-    "title": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
-    "question": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "title": "Wie viel Staub kann ein Hektar Wald laut Arbeitsblatt pro Jahr aufnehmen? (Beispielwert)",
+    "question": "Wie viel Staub kann ein Hektar Wald laut Arbeitsblatt pro Jahr aufnehmen? (Beispielwert)",
     "options": [
       "Bis zu 70 Tonnen.",
       "Bis zu 7 Kilogramm.",
@@ -3141,8 +3141,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-waldfunktionen-quiz-15",
     "kind": "quiz",
     "type": "mcq",
-    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
-    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet? (Beispielwert)",
+    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet? (Beispielwert)",
     "options": [
       "Etwa halb so stark wie in freier Landschaft.",
       "Etwa 100-mal stärker als in freier Landschaft.",
@@ -4268,7 +4268,7 @@ const JEWISH_LIFE_CONTENT = [
     "sections": [
       {
         "heading": "Leben im 14. Jahrhundert",
-        "text": "Juden und Christen lebten in derselben Stadt. Viele Juden wohnten in Judengassen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen, Krankenhäuser und Geschäfte."
+        "text": "In vielen Städten lebten Juden und Christen nebeneinander. Viele Juden wohnten in Judengassen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen, Krankenhäuser und Geschäfte. Schon damals gab es aber auch Benachteiligung und Verfolgung."
       },
       {
         "heading": "Leben im 16. Jahrhundert",
@@ -4276,7 +4276,7 @@ const JEWISH_LIFE_CONTENT = [
       },
       {
         "heading": "Schutz und Rechte",
-        "text": "Kaiser und Bischöfe schützten Juden zunächst. Sie durften ihre Religion ausüben, Eigentum besitzen und Handel treiben. Es gab jüdische Händler, Handwerker, Ärzte und Gelehrte."
+        "text": "Manche Kaiser und Bischöfe schützten jüdische Gemeinden und gaben ihnen bestimmte Rechte. Sie durften zum Beispiel ihre Religion ausüben, Eigentum besitzen und Handel treiben. Es gab jüdische Händler, Handwerker, Ärzte und Gelehrte. Rechte und Schutz waren je nach Ort und Zeit unterschiedlich."
       },
       {
         "heading": "Streit um Geld",
@@ -4284,14 +4284,14 @@ const JEWISH_LIFE_CONTENT = [
       },
       {
         "heading": "Ausgrenzung und Verfolgung",
-        "text": "Juden wurden zu Unrecht für den Tod Jesu verantwortlich gemacht. Während der Pest (1347–1351) wurden sie auch fälschlich beschuldigt, Brunnen vergiftet zu haben. Viele wurden getötet oder mussten fliehen."
+        "text": "Schon vor der Pest wurden Juden verfolgt, zum Beispiel während des Ersten Kreuzzugs 1096. Juden wurden zu Unrecht für den Tod Jesu verantwortlich gemacht. Während der großen Pest (im Schulbuch: 1347–1351) wurden sie auch fälschlich beschuldigt, Brunnen vergiftet zu haben. Viele wurden getötet oder mussten fliehen."
       },
       {
         "heading": "Was verursachte die Pest? (Zusatzwissen zu Aufgabe 6)",
         "text": "Ein Bakterium verursachte die Pest. Es konnte durch Flöhe, zum Beispiel von Ratten, übertragen werden. Bei Lungenpest ist auch eine Ansteckung von Mensch zu Mensch möglich. Quelle: Robert Koch-Institut (RKI)."
       }
     ],
-    "memory": "Juden lebten zunächst neben Christen. Später wurden viele ausgegrenzt und verfolgt. Die Vorwürfe gegen sie waren falsch."
+    "memory": "Juden und Christen lebten oft nebeneinander. Es gab Zeiten des Schutzes, aber auch schon früh Ausgrenzung und Verfolgung. Die Vorwürfe gegen Juden waren falsch."
   },
   {
     "subject": "gsel1",
@@ -4304,7 +4304,7 @@ const JEWISH_LIFE_CONTENT = [
     "sections": [
       {
         "heading": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
-        "text": "Juden lebten oft in eigenen Straßen, den Judengassen. Sie wohnten direkt neben Christen. Es gab noch keine Mauern zwischen ihnen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
+        "text": "Juden lebten oft in eigenen Straßen, den Judengassen. In vielen Städten wohnten sie direkt neben Christen, ohne abgeschlossene Ghettos. Trotzdem gab es schon damals Verfolgungen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
       },
       {
         "heading": "Wie lebten Juden im 16. Jahrhundert? (Aufgabe 1)",
@@ -4344,7 +4344,7 @@ const JEWISH_LIFE_CONTENT = [
       },
       {
         "heading": "Aufgabe 2a – Weitere Rechte und spätere Einschränkungen (T1, T2, T3)",
-        "text": "Die Rechte und der Schutz galten nicht überall und nicht für alle Zeiten. Die Lage wurde immer schlechter.",
+        "text": "Die Rechte und der Schutz galten nicht überall und nicht für alle Zeiten. Es gab schon früh Verfolgungen, zum Beispiel 1096. Später nahmen die Einschränkungen vielerorts zu.",
         "table": {
           "headers": [
             "Rechte und Schutz",
@@ -4376,7 +4376,7 @@ const JEWISH_LIFE_CONTENT = [
       },
       {
         "heading": "Aufgabe 2b – Wurden Juden bevorzugt oder benachteiligt?",
-        "text": "Zuerst wurden Juden vom Kaiser und von Bischöfen geschützt. Sie hatten Rechte und konnten sogar gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Später wurden sie immer stärker benachteiligt. Sie verloren Schutz, wurden ausgegrenzt und verfolgt. Sie wurden also nicht gleich behandelt."
+        "text": "Manche Kaiser und Bischöfe schützten Juden und gaben ihnen Rechte. In manchen Städten konnten Juden gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Trotzdem gab es schon früh Benachteiligungen und Verfolgungen, etwa 1096. Später verloren viele ihren Schutz und wurden ausgegrenzt. Sie wurden also nicht gleich behandelt."
       },
       {
         "heading": "Aufgabe 3 – Zwei Berater sprechen über einen jüdischen Arzt (M4)",
@@ -4409,7 +4409,7 @@ const JEWISH_LIFE_CONTENT = [
     "type": "flashcard",
     "title": "Lernfrage 1",
     "question": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
-    "answer": "Juden lebten oft in eigenen Straßen, den Judengassen. Sie wohnten direkt neben Christen. Es gab noch keine Mauern zwischen ihnen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
+    "answer": "Juden lebten oft in eigenen Straßen, den Judengassen. In vielen Städten wohnten sie direkt neben Christen, ohne abgeschlossene Ghettos. Trotzdem gab es schon damals Verfolgungen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen und Krankenhäuser. In eigenen Bäckereien und Metzgereien konnten sie Lebensmittel kaufen, die zu ihren religiösen Regeln passten."
   },
   {
     "subject": "gsel1",
@@ -4439,7 +4439,7 @@ const JEWISH_LIFE_CONTENT = [
     "type": "flashcard",
     "title": "Lernfrage 4",
     "question": "Aufgabe 2b – Wurden Juden bevorzugt oder benachteiligt?",
-    "answer": "Zuerst wurden Juden vom Kaiser und von Bischöfen geschützt. Sie hatten Rechte und konnten sogar gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Später wurden sie immer stärker benachteiligt. Sie verloren Schutz, wurden ausgegrenzt und verfolgt. Sie wurden also nicht gleich behandelt."
+    "answer": "Manche Kaiser und Bischöfe schützten Juden und gaben ihnen Rechte. In manchen Städten konnten Juden gegen Geld das Bürgerrecht erhalten. Einige wurden reich und angesehen. Trotzdem gab es schon früh Benachteiligungen und Verfolgungen, etwa 1096. Später verloren viele ihren Schutz und wurden ausgegrenzt. Sie wurden also nicht gleich behandelt."
   },
   {
     "subject": "gsel1",
@@ -4877,6 +4877,10 @@ const SANDOKAN_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g2-san
 const NATURE_0610_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("n-material-")||item.id.startsWith("n-lens-")||item.id.startsWith("n-eco-"));
 function withCurrentNatureLessons(items){
   const arr=(items||[]).map(normalizeBuiltInTopic);
+  // Refresh corrected built-in items in already-created classes; retain IDs and progress.
+  const correctedIds=new Set(["g2-piraten-lernen-portroyal","g2-piraten-quiz-6","n-optik-quiz-2","n-light-spread-lesson","e-vocab-ticket","n-eco-borkenkaefer-lesson","n-eco-borkenkaefer-card-5","n-eco-waldfunktionen-lesson","n-eco-waldfunktionen-card-12","n-eco-waldfunktionen-practice-14","n-eco-waldfunktionen-practice-15","n-eco-waldfunktionen-quiz-14","n-eco-waldfunktionen-quiz-15","g1-juedisch-lernen-1","g1-juedisch-lernen-aufgaben","g1-juedisch-karte-1","g1-juedisch-karte-4"]);
+  const correctedItems=new Map(DEFAULT_CONTENT.filter(i=>correctedIds.has(i.id)).map(i=>[i.id,i]));
+  for(let n=0;n<arr.length;n++){if(correctedItems.has(arr[n].id))arr[n]=structuredClone(correctedItems.get(arr[n].id));}
   if(arr.some(i=>i.subject==="mathe")){
     TIME_MATH_CONTENT.forEach(item=>{if(!arr.some(i=>i.id===item.id))arr.push(structuredClone(item));});
   }
