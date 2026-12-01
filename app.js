@@ -4255,6 +4255,545 @@ TIME_MATH_CONTENT.push(...[
 ]);
 DEFAULT_CONTENT.push(...TIME_MATH_CONTENT);
 
+// GSEL 1 – Schulbuch S. 20–21, Jüdisches Leben (01.12.2026)
+const JEWISH_LIFE_CONTENT = [
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-lernen-1",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Jüdisches Leben – einfach erklärt",
+    "summary": "Leben, Rechte und Verfolgung (Buch S. 20–21)",
+    "sections": [
+      {
+        "heading": "Leben im 14. Jahrhundert",
+        "text": "Juden und Christen lebten in derselben Stadt. Viele Juden wohnten in Judengassen. Sie hatten eigene Synagogen (Gebetshäuser), Schulen, Krankenhäuser und Geschäfte."
+      },
+      {
+        "heading": "Leben im 16. Jahrhundert",
+        "text": "Viele Juden mussten in abgegrenzten Vierteln wohnen. Diese hießen Ghettos. Abends und an christlichen Feiertagen wurden die Tore geschlossen. Viele mussten einen gelben Ring oder Fleck an der Kleidung tragen."
+      },
+      {
+        "heading": "Schutz und Rechte",
+        "text": "Kaiser und Bischöfe schützten Juden zunächst. Sie durften ihre Religion ausüben, Eigentum besitzen und Handel treiben. Es gab jüdische Händler, Handwerker, Ärzte und Gelehrte."
+      },
+      {
+        "heading": "Streit um Geld",
+        "text": "Einige Juden verliehen Geld gegen Zinsen. Zinsen sind zusätzliches Geld, das man beim Zurückzahlen bezahlt. Die Kirche hielt Zinsgewinne für falsch. Manche christliche Händler sahen jüdische Händler als Konkurrenz."
+      },
+      {
+        "heading": "Ausgrenzung und Verfolgung",
+        "text": "Juden wurden zu Unrecht für den Tod Jesu verantwortlich gemacht. Während der Pest (1347–1351) wurden sie auch fälschlich beschuldigt, Brunnen vergiftet zu haben. Viele wurden getötet oder mussten fliehen."
+      },
+      {
+        "heading": "Was verursachte die Pest? (Zusatzwissen zu Aufgabe 6)",
+        "text": "Ein Bakterium verursachte die Pest. Es konnte durch Flöhe, zum Beispiel von Ratten, übertragen werden. Bei Lungenpest ist auch eine Ansteckung von Mensch zu Mensch möglich. Quelle: Robert Koch-Institut (RKI)."
+      }
+    ],
+    "memory": "Juden lebten zunächst neben Christen. Später wurden viele ausgegrenzt und verfolgt. Die Vorwürfe gegen sie waren falsch."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-lernen-aufgaben",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Buchaufgaben S. 21 – Fragen und Antworten",
+    "summary": "Alle Aufgaben 1–6, einschließlich A/B und EXTRA, in einfachen Worten.",
+    "sections": [
+      {
+        "heading": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
+        "text": "Sie lebten oft in Judengassen neben Christen. Sie hatten eigene Synagogen, Schulen, Krankenhäuser und Geschäfte."
+      },
+      {
+        "heading": "Wie lebten Juden im 16. Jahrhundert? (Aufgabe 1)",
+        "text": "Viele mussten in abgegrenzten Vierteln (Ghettos) leben. Die Tore wurden abends und an christlichen Feiertagen geschlossen. Sie mussten oft ein gelbes Zeichen an der Kleidung tragen."
+      },
+      {
+        "heading": "Welche Rechte hatten Juden? (Aufgabe 2, M2)",
+        "text": "Sie durften Eigentum besitzen, reisen und Handel treiben. Ihre Kinder durften nicht gegen ihren Willen getauft werden. Bei Streit untereinander durften eigene Richter entscheiden."
+      },
+      {
+        "heading": "Was wurde Juden später verboten? Waren sie benachteiligt? (Aufgabe 2)",
+        "text": "Sie durften nicht mehr überall wohnen oder ihre Viertel jederzeit verlassen. Manche Städte vertrieben sie. Die Kirche lehnte Zinsgewinne ab. Juden wurden immer stärker benachteiligt."
+      },
+      {
+        "heading": "Soll der Bischof einen jüdischen Arzt holen? (Aufgabe 3)",
+        "text": "Berater 1: Manche Menschen haben Vorurteile gegen Juden. Berater 2: Der Arzt ist gut und kann dem Bischof helfen. Seine Religion ist dabei egal. Wir sollten ihn holen."
+      },
+      {
+        "heading": "Warum gab es Streit um den Geldverleih? (Aufgabe 4 A)",
+        "text": "Jüdische Geldverleiher verlangten Zinsen. Die Kirche hielt Zinsgewinne für falsch. Manche Christen warfen ihnen zu hohe Zinsen vor. Jüdische Händler wurden auch als Konkurrenz gesehen."
+      },
+      {
+        "heading": "Warum wurden Juden verdächtigt, Brunnen vergiftet zu haben? (Aufgabe 4 B)",
+        "text": "Die Menschen kannten die Ursache der Pest nicht. Sie suchten Schuldige. Das Gerücht war falsch. Juden waren nicht schuld; die Verfolgung war Unrecht."
+      },
+      {
+        "heading": "Wie können verschiedene Religionen friedlich zusammenleben? (Aufgabe 5)",
+        "text": "Alle Menschen sollen die gleichen Rechte haben, sich respektieren und ihren Glauben frei ausüben dürfen."
+      },
+      {
+        "heading": "Was war die wirkliche Ursache der Pest? (Aufgabe 6 EXTRA)",
+        "text": "Die Pest wurde durch ein Bakterium (Yersinia pestis) verursacht. Übertragen werden konnte es durch Flöhe, zum Beispiel von Ratten. Lungenpest kann auch von Mensch zu Mensch übertragen werden. Quelle: Robert Koch-Institut (RKI), Informationen zur Pest."
+      }
+    ],
+    "memory": "Alle Menschen haben das Recht, ihren Glauben frei auszuüben und fair behandelt zu werden."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 1",
+    "question": "Wie lebten Juden im 14. Jahrhundert? (Aufgabe 1)",
+    "answer": "Sie lebten oft in Judengassen neben Christen. Sie hatten eigene Synagogen, Schulen, Krankenhäuser und Geschäfte."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 2",
+    "question": "Wie lebten Juden im 16. Jahrhundert? (Aufgabe 1)",
+    "answer": "Viele mussten in abgegrenzten Vierteln (Ghettos) leben. Die Tore wurden abends und an christlichen Feiertagen geschlossen. Sie mussten oft ein gelbes Zeichen an der Kleidung tragen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 3",
+    "question": "Welche Rechte hatten Juden? (Aufgabe 2, M2)",
+    "answer": "Sie durften Eigentum besitzen, reisen und Handel treiben. Ihre Kinder durften nicht gegen ihren Willen getauft werden. Bei Streit untereinander durften eigene Richter entscheiden."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 4",
+    "question": "Was wurde Juden später verboten? Waren sie benachteiligt? (Aufgabe 2)",
+    "answer": "Sie durften nicht mehr überall wohnen oder ihre Viertel jederzeit verlassen. Manche Städte vertrieben sie. Die Kirche lehnte Zinsgewinne ab. Juden wurden immer stärker benachteiligt."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 5",
+    "question": "Soll der Bischof einen jüdischen Arzt holen? (Aufgabe 3)",
+    "answer": "Berater 1: Manche Menschen haben Vorurteile gegen Juden. Berater 2: Der Arzt ist gut und kann dem Bischof helfen. Seine Religion ist dabei egal. Wir sollten ihn holen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-6",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 6",
+    "question": "Warum gab es Streit um den Geldverleih? (Aufgabe 4 A)",
+    "answer": "Jüdische Geldverleiher verlangten Zinsen. Die Kirche hielt Zinsgewinne für falsch. Manche Christen warfen ihnen zu hohe Zinsen vor. Jüdische Händler wurden auch als Konkurrenz gesehen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-7",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 7",
+    "question": "Warum wurden Juden verdächtigt, Brunnen vergiftet zu haben? (Aufgabe 4 B)",
+    "answer": "Die Menschen kannten die Ursache der Pest nicht. Sie suchten Schuldige. Das Gerücht war falsch. Juden waren nicht schuld; die Verfolgung war Unrecht."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-8",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 8",
+    "question": "Wie können verschiedene Religionen friedlich zusammenleben? (Aufgabe 5)",
+    "answer": "Alle Menschen sollen die gleichen Rechte haben, sich respektieren und ihren Glauben frei ausüben dürfen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-9",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 9",
+    "question": "Was war die wirkliche Ursache der Pest? (Aufgabe 6 EXTRA)",
+    "answer": "Die Pest wurde durch ein Bakterium (Yersinia pestis) verursacht. Übertragen werden konnte es durch Flöhe, zum Beispiel von Ratten. Lungenpest kann auch von Mensch zu Mensch übertragen werden. Quelle: Robert Koch-Institut (RKI), Informationen zur Pest."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-10",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 10",
+    "question": "Was ist eine Synagoge?",
+    "answer": "Ein jüdisches Gebetshaus."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-11",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 11",
+    "question": "Was ist ein Ghetto?",
+    "answer": "Ein abgegrenztes Stadtviertel, in dem Juden leben mussten."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-12",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage 12",
+    "question": "Was sind Zinsen?",
+    "answer": "Zusätzliches Geld, das man beim Zurückzahlen von geliehenem Geld bezahlen muss."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 1",
+    "question": "Was ist eine Synagoge?",
+    "options": [
+      "Ein jüdisches Gebetshaus",
+      "Ein Marktplatz",
+      "Eine Burg"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 2",
+    "question": "Wie lebten Juden im 14. Jahrhundert?",
+    "options": [
+      "Nur außerhalb der Stadt",
+      "Oft in Judengassen neben Christen",
+      "Alle in abgeschlossenen Ghettos"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 3",
+    "question": "Was ist ein Ghetto?",
+    "options": [
+      "Ein abgegrenztes Wohnviertel",
+      "Ein Beruf",
+      "Ein christlicher Feiertag"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 4",
+    "question": "Was mussten viele Juden im 16. Jahrhundert tragen?",
+    "options": [
+      "Einen Helm",
+      "Einen roten Mantel",
+      "Einen gelben Ring oder Fleck an der Kleidung"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 5",
+    "question": "Welches Recht hatten Juden laut M2?",
+    "options": [
+      "Sie durften kein Eigentum haben",
+      "Sie durften Handel treiben",
+      "Sie durften niemanden behandeln"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 6",
+    "question": "Was sind Zinsen?",
+    "options": [
+      "Zusätzliches Geld beim Zurückzahlen",
+      "Ein Gebet",
+      "Eine Stadtmauer"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 7",
+    "question": "Warum gab es Streit über Zinsen?",
+    "options": [
+      "Weil niemand Geld brauchte",
+      "Weil die Kirche Zinsgewinne ablehnte",
+      "Weil Geld aus Holz war"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 8",
+    "question": "Sollte ein guter jüdischer Arzt dem Bischof helfen dürfen?",
+    "options": [
+      "Nein, nur Christen dürfen helfen",
+      "Nur wenn er seine Religion ändert",
+      "Ja, die Religion spielt dabei keine Rolle"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 9",
+    "question": "Waren Juden schuld an der Pest?",
+    "options": [
+      "Nein, die Vorwürfe waren falsch",
+      "Ja",
+      "Nur jüdische Händler"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-10",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 10",
+    "question": "Was verursachte die Pest?",
+    "options": [
+      "Ein Zeichen auf der Kleidung",
+      "Ein Bakterium",
+      "Ein Feiertag"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-11",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage 11",
+    "question": "Was hilft beim friedlichen Zusammenleben?",
+    "options": [
+      "Gleiche Rechte und Respekt",
+      "Andere Religionen verbieten",
+      "Menschen ausgrenzen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 1",
+    "question": "Was ist eine Synagoge?",
+    "options": [
+      "Ein jüdisches Gebetshaus",
+      "Ein Marktplatz",
+      "Eine Burg"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 2",
+    "question": "Wie lebten Juden im 14. Jahrhundert?",
+    "options": [
+      "Nur außerhalb der Stadt",
+      "Oft in Judengassen neben Christen",
+      "Alle in abgeschlossenen Ghettos"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 3",
+    "question": "Was ist ein Ghetto?",
+    "options": [
+      "Ein abgegrenztes Wohnviertel",
+      "Ein Beruf",
+      "Ein christlicher Feiertag"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 4",
+    "question": "Was mussten viele Juden im 16. Jahrhundert tragen?",
+    "options": [
+      "Einen Helm",
+      "Einen roten Mantel",
+      "Einen gelben Ring oder Fleck an der Kleidung"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 5",
+    "question": "Welches Recht hatten Juden laut M2?",
+    "options": [
+      "Sie durften kein Eigentum haben",
+      "Sie durften Handel treiben",
+      "Sie durften niemanden behandeln"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 6",
+    "question": "Was sind Zinsen?",
+    "options": [
+      "Zusätzliches Geld beim Zurückzahlen",
+      "Ein Gebet",
+      "Eine Stadtmauer"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 7",
+    "question": "Warum gab es Streit über Zinsen?",
+    "options": [
+      "Weil niemand Geld brauchte",
+      "Weil die Kirche Zinsgewinne ablehnte",
+      "Weil Geld aus Holz war"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-8",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 8",
+    "question": "Sollte ein guter jüdischer Arzt dem Bischof helfen dürfen?",
+    "options": [
+      "Nein, nur Christen dürfen helfen",
+      "Nur wenn er seine Religion ändert",
+      "Ja, die Religion spielt dabei keine Rolle"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-9",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 9",
+    "question": "Waren Juden schuld an der Pest?",
+    "options": [
+      "Nein, die Vorwürfe waren falsch",
+      "Ja",
+      "Nur jüdische Händler"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-10",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 10",
+    "question": "Was verursachte die Pest?",
+    "options": [
+      "Ein Zeichen auf der Kleidung",
+      "Ein Bakterium",
+      "Ein Feiertag"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-11",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage 11",
+    "question": "Was hilft beim friedlichen Zusammenleben?",
+    "options": [
+      "Gleiche Rechte und Respekt",
+      "Andere Religionen verbieten",
+      "Menschen ausgrenzen"
+    ],
+    "correct": 0
+  }
+];
+DEFAULT_CONTENT.push(...JEWISH_LIFE_CONTENT);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
@@ -4293,7 +4832,7 @@ function withCurrentNatureLessons(items){
 // The new GSEL 1 schoolbook unit is also part of the app version. Existing
 // online classes may still only contain the older Stände topic. Overlay the
 // current Grundherrschaft unit locally whenever GSEL 1 is enabled.
-const GRUNDHERRSCHAFT_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g1-grundherrschaft-"));
+const GRUNDHERRSCHAFT_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-"));
 function withCurrentGsel1Grundherrschaft(items){
   const arr=items||[];
   const hasGsel1=arr.some(i=>i.subject==="gsel1");
@@ -4570,7 +5109,7 @@ function saveLocal(){
     const onlyCurrentNature=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("n-material-")||id.startsWith("n-lens-")||id.startsWith("n-eco-")||id.startsWith("m-zeit-mal-")));
     localStorage.setItem(natureKey,JSON.stringify(onlyCurrentNature));
     const grundherrschaftKey=`lerninsel_gsel1_grundherrschaft_${studentSession.roomCode}_${studentSession.studentCode}`;
-    const onlyGrundherrschaft=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g1-grundherrschaft-")));
+    const onlyGrundherrschaft=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g1-grundherrschaft-")||id.startsWith("g1-juedisch-")));
     localStorage.setItem(grundherrschaftKey,JSON.stringify(onlyGrundherrschaft));
     const somaliaKey=`lerninsel_gsel2_somalia_piracy_${studentSession.roomCode}_${studentSession.studentCode}`;
     const onlySomaliaPiracy=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-somalia-piracy-")||id.startsWith("g2-exam-")));
@@ -5940,7 +6479,7 @@ async function teacherSeedLibrary(){
 }
 async function teacherSeedNotebookOptics(){
   if(!teacherRoom)return;
-  const items=DEFAULT_CONTENT.filter(item=>item.subject==="natur"||item.id.startsWith("g1-staende-")||item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g2-sandokan-")||(item.id.startsWith("g2-somalia-piracy-")||item.id.startsWith("g2-exam-")));
+  const items=DEFAULT_CONTENT.filter(item=>item.subject==="natur"||item.id.startsWith("g1-staende-")||item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-")||item.id.startsWith("g2-sandokan-")||(item.id.startsWith("g2-somalia-piracy-")||item.id.startsWith("g2-exam-")));
   try{
     await rpc("lerninsel_teacher_library_seed",{p_items:items,p_room_id:teacherRoom.roomId},true);
     await teacherPull();
