@@ -2489,6 +2489,713 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "correct": 1
   }
 ]);
+// Arbeitsblatt S. 57 – Der Wald hat viele Funktionen
+BIO_OEKOSYSTEM_CONTENT.push(...[
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Der Wald hat viele Funktionen",
+    "summary": "Arbeitsblatt Seite 57: Schutzfunktion, Nutzfunktion, Kleinklima und Luftgüte.",
+    "sections": [
+      {
+        "heading": "Aufgabe 1 – Was bedeuten die Funktionen?",
+        "text": "Schutzfunktion: Der Wald schützt Menschen, Tiere und Umwelt. Nutzfunktion: Der Wald liefert uns wichtige Dinge und bietet Platz zum Leben und Erholen. Manche Funktionen passen in mehrere Bereiche. Die folgende Einteilung ist ein Lösungsvorschlag zum Arbeitsblatt."
+      },
+      {
+        "heading": "Schutzfunktion – Wind, Lawinen und Hochwasser",
+        "text": "Wind: Bäume bremsen den Wind. Lawinen: Bergwälder können die Gefahr von Schneelawinen verringern. Hochwasser: Waldboden nimmt Wasser auf und verzögert den Abfluss."
+      },
+      {
+        "heading": "Schutzfunktion – Klima und Boden, Lärm, Luftreinhaltung",
+        "text": "Klima und Boden: Der Wald gleicht Temperaturen aus. Wurzeln halten den Boden fest. Lärm: Ein Wald kann Geräusche dämpfen. Luftreinhaltung (Filter): Blätter und Nadeln halten Staub fest."
+      },
+      {
+        "heading": "Nutzfunktion – Sauerstoff, Wasser und Holz",
+        "text": "Sauerstoff: Bäume geben bei der Fotosynthese Sauerstoff ab. Wasser: Der Waldboden speichert und filtert Regenwasser. Holz: Menschen nutzen Holz zum Bauen, für Möbel, Papier und zum Heizen."
+      },
+      {
+        "heading": "Nutzfunktion – Natur, Lebensraum und Erholung",
+        "text": "Natur: Wir können die Natur erleben. Lebensraum: Tiere und Pflanzen finden Nahrung und Schutz. Erholung: Menschen können im Wald spazieren gehen und sich erholen. Natur und Lebensraum sind zugleich Schutzfunktionen."
+      },
+      {
+        "heading": "Aufgabe 2 – Kleinklima im Sommer",
+        "text": "Kleinklima ist das Klima an einem kleinen Ort, zum Beispiel im Wald. An heißen Sommertagen ist es im Wald mehrere Grad kühler. Kühle Luft strömt aus dem Wald in die Umgebung. Stadtwälder und Parks helfen dadurch besonders an heißen Tagen."
+      },
+      {
+        "heading": "Aufgabe 2 – Luftgüte",
+        "text": "Luftgüte bedeutet, wie sauber die Luft ist. Der Wald filtert Staub. Laut Arbeitsblatt ist Stadtluft etwa 100-mal stärker mit Staub belastet als die Luft in der freien Landschaft. Ein Hektar Wald kann im Jahr bis zu 70 Tonnen Staub aufnehmen. Die Blätter binden auch Schadstoffe, zum Beispiel Schwefeldioxid."
+      },
+      {
+        "heading": "Aufgabe 2 – Kleinklima im Winter",
+        "text": "Der Wald gleicht tiefe Temperaturen aus. Schon ein kleines Waldstück kann verhindern, dass sich auf benachbarten Feldern besonders kalte Stellen bilden (Kaltluftinseln)."
+      }
+    ],
+    "memory": "Der Wald schützt, liefert wichtige Dinge, bietet Lebensraum und Erholung. Er kühlt im Sommer, gleicht Kälte im Winter aus und reinigt die Luft."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Schutzfunktion",
+    "question": "Was bedeutet Schutzfunktion?",
+    "answer": "Der Wald schützt Menschen, Tiere und Umwelt."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Nutzfunktion",
+    "question": "Was bedeutet Nutzfunktion?",
+    "answer": "Der Wald liefert wichtige Dinge und bietet Platz zum Leben und Erholen."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wind und Lawinen",
+    "question": "Wie schützt der Wald vor Wind und Lawinen?",
+    "answer": "Bäume bremsen den Wind. Bergwälder können die Lawinengefahr verringern."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Hochwasser",
+    "question": "Wie kann der Wald vor Hochwasser schützen?",
+    "answer": "Der Waldboden nimmt Wasser auf. Es fließt langsamer ab."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Klima und Boden",
+    "question": "Wie schützt der Wald Klima und Boden?",
+    "answer": "Er gleicht Temperaturen aus. Wurzeln halten den Boden fest."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-6",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Lärm und Luft",
+    "question": "Was bewirkt der Wald bei Lärm und Staub?",
+    "answer": "Er kann Geräusche dämpfen und Staub aus der Luft filtern."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-7",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Sauerstoff, Wasser, Holz",
+    "question": "Was liefert uns der Wald?",
+    "answer": "Sauerstoff, Wasser (Speicherung und Filterung) und Holz."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-8",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Natur, Lebensraum, Erholung",
+    "question": "Wofür brauchen Menschen, Tiere und Pflanzen den Wald?",
+    "answer": "Menschen erleben die Natur und erholen sich. Tiere und Pflanzen finden dort Lebensraum."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-9",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Sommer",
+    "question": "Wie beeinflusst der Wald die Temperatur im Sommer?",
+    "answer": "Im Wald ist es mehrere Grad kühler. Kühle Luft strömt in die Umgebung."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-10",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Winter",
+    "question": "Wie hilft der Wald im Winter?",
+    "answer": "Er gleicht tiefe Temperaturen aus und kann Kaltluftinseln auf Feldern verhindern."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-11",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Luftgüte",
+    "question": "Wie verbessert der Wald die Luftgüte?",
+    "answer": "Er filtert Staub und bindet Schadstoffe wie Schwefeldioxid."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-card-12",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Zahlen",
+    "question": "Welche Zahlen nennt das Arbeitsblatt zum Staub?",
+    "answer": "Stadtluft: etwa 100-mal stärker staubbelastet. Ein Hektar Wald: bis zu 70 Tonnen Staub pro Jahr."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Schutzfunktion?",
+    "question": "Was bedeutet Schutzfunktion?",
+    "options": [
+      "Der Wald schützt Menschen, Tiere und Umwelt.",
+      "Der Wald liefert nur Holz.",
+      "Der Wald ist ein Spielzeug."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Funktion hat der Wald beim Wind?",
+    "question": "Welche Funktion hat der Wald beim Wind?",
+    "options": [
+      "Er macht den Wind stärker.",
+      "Er bremst den Wind.",
+      "Er erzeugt Stürme."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie hilft der Wald gegen Hochwasser?",
+    "question": "Wie hilft der Wald gegen Hochwasser?",
+    "options": [
+      "Er lässt alles Wasser sofort abfließen.",
+      "Er erzeugt Regen.",
+      "Sein Boden nimmt Wasser auf und verzögert den Abfluss."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was halten Baumwurzeln fest?",
+    "question": "Was halten Baumwurzeln fest?",
+    "options": [
+      "Den Boden.",
+      "Den Wind.",
+      "Die Wolken."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie hilft der Wald bei Lawinen?",
+    "question": "Wie hilft der Wald bei Lawinen?",
+    "options": [
+      "Er macht Schnee wärmer.",
+      "Bergwälder können die Lawinengefahr verringern.",
+      "Er verursacht Lawinen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie wirkt der Wald auf Lärm?",
+    "question": "Wie wirkt der Wald auf Lärm?",
+    "options": [
+      "Er kann Geräusche dämpfen.",
+      "Er macht jedes Geräusch lauter.",
+      "Er hat immer völlige Stille."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Dinge liefert oder speichert der Wald?",
+    "question": "Welche Dinge liefert oder speichert der Wald?",
+    "options": [
+      "Plastik und Metall.",
+      "Nur Sand.",
+      "Sauerstoff, Wasser und Holz."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bietet der Wald Tieren und Pflanzen?",
+    "question": "Was bietet der Wald Tieren und Pflanzen?",
+    "options": [
+      "Lebensraum.",
+      "Nur Straßen.",
+      "Keinen Schutz."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum gehen Menschen zur Erholung in den Wald?",
+    "question": "Warum gehen Menschen zur Erholung in den Wald?",
+    "options": [
+      "Um mehr Staub einzuatmen.",
+      "Um Natur zu erleben und sich zu erholen.",
+      "Um den Wald zu zerstören."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-10",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie ist die Luft im Wald an heißen Sommertagen?",
+    "question": "Wie ist die Luft im Wald an heißen Sommertagen?",
+    "options": [
+      "Mehrere Grad wärmer.",
+      "Immer gleich warm.",
+      "Mehrere Grad kühler."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-11",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum sind Stadtwälder und Parks im Sommer hilfreich?",
+    "question": "Warum sind Stadtwälder und Parks im Sommer hilfreich?",
+    "options": [
+      "Kühle Luft strömt in die Umgebung.",
+      "Sie heizen die Stadt auf.",
+      "Sie verhindern jeden Regen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-12",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was macht der Wald im Winter?",
+    "question": "Was macht der Wald im Winter?",
+    "options": [
+      "Er verstärkt jede Kälte.",
+      "Er gleicht tiefe Temperaturen aus.",
+      "Er hat keinen Einfluss auf Temperaturen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-13",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was filtern oder binden Blätter?",
+    "question": "Was filtern oder binden Blätter?",
+    "options": [
+      "Nur Wasser.",
+      "Nur Licht.",
+      "Staub und Schadstoffe wie Schwefeldioxid."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-14",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "question": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "options": [
+      "Bis zu 70 Tonnen.",
+      "Bis zu 7 Kilogramm.",
+      "Bis zu 100 Tonnen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-15",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "options": [
+      "Etwa halb so stark wie in freier Landschaft.",
+      "Etwa 100-mal stärker als in freier Landschaft.",
+      "Genau gleich stark."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-16",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Kleinklima?",
+    "question": "Was bedeutet Kleinklima?",
+    "options": [
+      "Das Klima auf der ganzen Erde.",
+      "Das Wetter im Weltall.",
+      "Das Klima an einem kleinen Ort, zum Beispiel im Wald."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-17",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Luftgüte?",
+    "question": "Was bedeutet Luftgüte?",
+    "options": [
+      "Wie sauber die Luft ist.",
+      "Wie schwer die Bäume sind.",
+      "Wie viele Tage der Monat hat."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-practice-18",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was kann der Wald im Winter auf benachbarten Feldern verhindern?",
+    "question": "Was kann der Wald im Winter auf benachbarten Feldern verhindern?",
+    "options": [
+      "Jeden Schneefall.",
+      "Die Bildung besonders kalter Stellen (Kaltluftinseln).",
+      "Das Wachstum aller Pflanzen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Schutzfunktion?",
+    "question": "Was bedeutet Schutzfunktion?",
+    "options": [
+      "Der Wald schützt Menschen, Tiere und Umwelt.",
+      "Der Wald liefert nur Holz.",
+      "Der Wald ist ein Spielzeug."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Funktion hat der Wald beim Wind?",
+    "question": "Welche Funktion hat der Wald beim Wind?",
+    "options": [
+      "Er macht den Wind stärker.",
+      "Er bremst den Wind.",
+      "Er erzeugt Stürme."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie hilft der Wald gegen Hochwasser?",
+    "question": "Wie hilft der Wald gegen Hochwasser?",
+    "options": [
+      "Er lässt alles Wasser sofort abfließen.",
+      "Er erzeugt Regen.",
+      "Sein Boden nimmt Wasser auf und verzögert den Abfluss."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was halten Baumwurzeln fest?",
+    "question": "Was halten Baumwurzeln fest?",
+    "options": [
+      "Den Boden.",
+      "Den Wind.",
+      "Die Wolken."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie hilft der Wald bei Lawinen?",
+    "question": "Wie hilft der Wald bei Lawinen?",
+    "options": [
+      "Er macht Schnee wärmer.",
+      "Bergwälder können die Lawinengefahr verringern.",
+      "Er verursacht Lawinen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie wirkt der Wald auf Lärm?",
+    "question": "Wie wirkt der Wald auf Lärm?",
+    "options": [
+      "Er kann Geräusche dämpfen.",
+      "Er macht jedes Geräusch lauter.",
+      "Er hat immer völlige Stille."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Dinge liefert oder speichert der Wald?",
+    "question": "Welche Dinge liefert oder speichert der Wald?",
+    "options": [
+      "Plastik und Metall.",
+      "Nur Sand.",
+      "Sauerstoff, Wasser und Holz."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-8",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bietet der Wald Tieren und Pflanzen?",
+    "question": "Was bietet der Wald Tieren und Pflanzen?",
+    "options": [
+      "Lebensraum.",
+      "Nur Straßen.",
+      "Keinen Schutz."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-9",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum gehen Menschen zur Erholung in den Wald?",
+    "question": "Warum gehen Menschen zur Erholung in den Wald?",
+    "options": [
+      "Um mehr Staub einzuatmen.",
+      "Um Natur zu erleben und sich zu erholen.",
+      "Um den Wald zu zerstören."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-10",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie ist die Luft im Wald an heißen Sommertagen?",
+    "question": "Wie ist die Luft im Wald an heißen Sommertagen?",
+    "options": [
+      "Mehrere Grad wärmer.",
+      "Immer gleich warm.",
+      "Mehrere Grad kühler."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-11",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum sind Stadtwälder und Parks im Sommer hilfreich?",
+    "question": "Warum sind Stadtwälder und Parks im Sommer hilfreich?",
+    "options": [
+      "Kühle Luft strömt in die Umgebung.",
+      "Sie heizen die Stadt auf.",
+      "Sie verhindern jeden Regen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-12",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was macht der Wald im Winter?",
+    "question": "Was macht der Wald im Winter?",
+    "options": [
+      "Er verstärkt jede Kälte.",
+      "Er gleicht tiefe Temperaturen aus.",
+      "Er hat keinen Einfluss auf Temperaturen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-13",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was filtern oder binden Blätter?",
+    "question": "Was filtern oder binden Blätter?",
+    "options": [
+      "Nur Wasser.",
+      "Nur Licht.",
+      "Staub und Schadstoffe wie Schwefeldioxid."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-14",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "question": "Wie viel Staub kann ein Hektar Wald laut Text pro Jahr aufnehmen?",
+    "options": [
+      "Bis zu 70 Tonnen.",
+      "Bis zu 7 Kilogramm.",
+      "Bis zu 100 Tonnen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-15",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "question": "Wie stark ist Stadtluft laut Arbeitsblatt mit Staub belastet?",
+    "options": [
+      "Etwa halb so stark wie in freier Landschaft.",
+      "Etwa 100-mal stärker als in freier Landschaft.",
+      "Genau gleich stark."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-16",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Kleinklima?",
+    "question": "Was bedeutet Kleinklima?",
+    "options": [
+      "Das Klima auf der ganzen Erde.",
+      "Das Wetter im Weltall.",
+      "Das Klima an einem kleinen Ort, zum Beispiel im Wald."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-17",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Luftgüte?",
+    "question": "Was bedeutet Luftgüte?",
+    "options": [
+      "Wie sauber die Luft ist.",
+      "Wie schwer die Bäume sind.",
+      "Wie viele Tage der Monat hat."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldfunktionen-quiz-18",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was kann der Wald im Winter auf benachbarten Feldern verhindern?",
+    "question": "Was kann der Wald im Winter auf benachbarten Feldern verhindern?",
+    "options": [
+      "Jeden Schneefall.",
+      "Die Bildung besonders kalter Stellen (Kaltluftinseln).",
+      "Das Wachstum aller Pflanzen."
+    ],
+    "correct": 1
+  }
+]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
 // Mathe: Malaufgaben passend zu Zeiteinheiten.
