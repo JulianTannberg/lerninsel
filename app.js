@@ -4311,12 +4311,40 @@ const JEWISH_LIFE_CONTENT = [
         "text": "Viele mussten in abgegrenzten Vierteln (Ghettos) leben. Die Tore wurden abends und an christlichen Feiertagen geschlossen. Sie mussten oft ein gelbes Zeichen an der Kleidung tragen."
       },
       {
-        "heading": "Welche Rechte hatten Juden? (Aufgabe 2, M2)",
-        "text": "Sie durften Eigentum besitzen, reisen und Handel treiben. Ihre Kinder durften nicht gegen ihren Willen getauft werden. Bei Streit untereinander durften eigene Richter entscheiden."
+        "heading": "Aufgabe 2a – Rechte und Schutzvorschriften (M2, 1157)",
+        "text": "Kaiser Friedrich I. bestätigte die Rechte der Wormser Juden. Lies die Tabelle und schreibe sie ab.",
+        "table": {
+          "headers": [
+            "Rechte",
+            "Schutzvorschriften"
+          ],
+          "rows": [
+            [
+              "Besitz haben: Grundstücke, Gärten, Weinberge und Felder.",
+              "Niemand darf ihnen ihren Besitz wegnehmen."
+            ],
+            [
+              "Den eigenen Freiraum an der Stadtmauer nutzen.",
+              "Niemand darf sie dort behindern."
+            ],
+            [
+              "Frei reisen und Handel treiben (kaufen und verkaufen).",
+              "Niemand darf Zoll verlangen."
+            ],
+            [
+              "Den eigenen Glauben behalten.",
+              "Niemand darf ihre Kinder gegen ihren Willen taufen."
+            ],
+            [
+              "Streit untereinander vor eigenen Richtern klären.",
+              "Andere Richter sollen darüber nicht entscheiden."
+            ]
+          ]
+        }
       },
       {
-        "heading": "Was wurde Juden später verboten? Waren sie benachteiligt? (Aufgabe 2)",
-        "text": "Sie durften nicht mehr überall wohnen oder ihre Viertel jederzeit verlassen. Manche Städte vertrieben sie. Die Kirche lehnte Zinsgewinne ab. Juden wurden immer stärker benachteiligt."
+        "heading": "Aufgabe 2 – Was wurde später eingeschränkt? (T2, T3)",
+        "text": "Manche Städte vertrieben Juden. Der Kaiser gab während der Pest seinen Schutz auf. Auch Geldverleih gegen Zinsen wurde kritisiert. Juden wurden immer stärker benachteiligt."
       },
       {
         "heading": "Soll der Bischof einen jüdischen Arzt holen? (Aufgabe 3)",
@@ -4368,8 +4396,8 @@ const JEWISH_LIFE_CONTENT = [
     "kind": "practice",
     "type": "flashcard",
     "title": "Lernfrage 3",
-    "question": "Welche Rechte hatten Juden? (Aufgabe 2, M2)",
-    "answer": "Sie durften Eigentum besitzen, reisen und Handel treiben. Ihre Kinder durften nicht gegen ihren Willen getauft werden. Bei Streit untereinander durften eigene Richter entscheiden."
+    "question": "Welche Rechte und Schutzvorschriften gab es für Juden? (Aufgabe 2a, M2)",
+    "answer": "Besitz schützen, Freiraum an der Stadtmauer nutzen, frei reisen und Handel treiben, keinen Zoll zahlen, keine erzwungene Taufe der Kinder, eigene Richter bei Streit untereinander."
   },
   {
     "subject": "gsel1",
@@ -4838,7 +4866,9 @@ function withCurrentGsel1Grundherrschaft(items){
   const hasGsel1=arr.some(i=>i.subject==="gsel1");
   if(!hasGsel1)return arr;
   GRUNDHERRSCHAFT_CONTENT.forEach(item=>{
-    if(!arr.some(i=>i.id===item.id))arr.push(structuredClone(item));
+    const at=arr.findIndex(i=>i.id===item.id);
+    if(at<0)arr.push(structuredClone(item));
+    else if(item.id.startsWith("g1-juedisch-"))arr[at]=structuredClone(item);
   });
   return arr
 }
@@ -5565,7 +5595,7 @@ function renderLesson(i){
     <span class="badge">${esc(subjectMeta(i.subject).name)} · Lernen</span><h2>${esc(i.title)}</h2>
     ${lessonExtra(i)}
     ${originalPagesHtml(i)}
-    ${(i.sections||[]).map(s=>`<div class="lessonSection"><h3>${esc(s.heading)}</h3><div>${esc(s.text)}</div></div>`).join("")}
+    ${(i.sections||[]).map(s=>`<div class="lessonSection"><h3>${esc(s.heading)}</h3><div>${esc(s.text)}</div>${s.table?`<div style="overflow-x:auto;margin-top:12px"><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit"><thead><tr>${s.table.headers.map(h=>`<th scope="col" style="border:1px solid currentColor;padding:8px;text-align:left;overflow-wrap:anywhere">${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map(row=>`<tr>${row.map(cell=>`<td style="border:1px solid currentColor;padding:8px;vertical-align:top;overflow-wrap:anywhere">${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}</div>`).join("")}
     ${i.memory?`<div class="merksatz">💡 ${esc(i.memory)}</div>`:""}
     ${i.videoUrl?`<div class="videoCard"><h3 style="margin-top:0">▶ Lernvideo</h3><p class="small">${esc(i.videoLabel||"Video öffnen")}</p><a class="primary big" style="display:block;text-align:center;text-decoration:none" href="${esc(i.videoUrl)}" target="_blank" rel="noopener">Video öffnen</a></div>`:""}
     ${i.resourceUrl?`<div class="videoCard"><h3 style="margin-top:0">📄 Arbeitsblatt</h3><p class="small">${esc(i.resourceLabel||"PDF öffnen")}</p><a class="primary big" style="display:block;text-align:center;text-decoration:none" href="${esc(i.resourceUrl)}" target="_blank" rel="noopener">PDF öffnen</a></div>`:""}
