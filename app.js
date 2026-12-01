@@ -858,8 +858,8 @@ const AINU_CONTENT = [
         "text": "Die Ainu haben eine eigene Sprache, Geschichten, Musik, traditionelle Kleidung und Bräuche. Ihre Sprache ist nicht einfach ein japanischer Dialekt."
       },
       {
-        "heading": "Wichtig",
-        "text": "Die Ainu gibt es auch heute. Viele setzen sich dafür ein, dass ihre Kultur und Sprache weiterleben."
+        "heading": "Die Ainu früher und heute",
+        "text": "Früher lebten viele Ainu von Fischfang, Jagd, Handwerk und Handel. Heute gehen Ainu zur Schule, arbeiten in verschiedenen Berufen und nutzen wie andere Menschen moderne Technik. Trotzdem bewahren manche ihre Sprache, Musik und Bräuche. Die Ainu leben nicht alle auf die gleiche Weise."
       }
     ],
     "memory": "Die Ainu leben auch heute. Hokkaidō ist eine Insel im Norden Japans."
@@ -886,8 +886,8 @@ const AINU_CONTENT = [
         "text": "Ohaw ist eine traditionelle Suppe. Sie wird zum Beispiel mit Fisch oder Fleisch und Gemüse zubereitet."
       },
       {
-        "heading": "Heute",
-        "text": "Ainu essen heute nicht nur traditionelle Gerichte. Sie leben wie andere Menschen auch in der heutigen Zeit."
+        "heading": "Früher und heute: Essen",
+        "text": "Früher fingen und sammelten viele Ainu ihr Essen selbst. Heute kaufen sie auch Lebensmittel im Supermarkt, wie andere Menschen in Japan. Traditionelle Gerichte wie die Suppe Ohaw werden aber weiterhin zubereitet."
       }
     ],
     "memory": "Essen merken: Lachs – Hirsch – Beeren – Ohaw."
@@ -914,8 +914,8 @@ const AINU_CONTENT = [
         "text": "Die Tonkori ist ein langes Saiteninstrument. Es hat normalerweise fünf Saiten, die gezupft werden."
       },
       {
-        "heading": "Musik heute",
-        "text": "Es gibt auch heute Ainu-Musikerinnen und -Musiker. Manche verbinden traditionelle und moderne Musik."
+        "heading": "Früher und heute: Musik",
+        "text": "Früher gehörten Gesang und Instrumente wie Mukkuri und Tonkori zu Feiern und zum Alltag. Auch heute wird diese Musik gespielt. Manche machen sogar neue Musik mit traditionellen Klängen."
       }
     ],
     "memory": "Musik merken: Gesang – Tanz – Mukkuri – Tonkori."
@@ -950,12 +950,16 @@ const AINU_CONTENT = [
         "text": "Ein Instrument heißt Mukkuri. Das ist eine kleine Maultrommel. Ein anderes Instrument heißt Tonkori. Es hat meistens fünf Saiten."
       },
       {
-        "heading": "6. Schluss",
-        "text": "Essen und Musik gehören bis heute zur Kultur der Ainu."
+        "heading": "6. Heute",
+        "text": "Heute nutzen Ainu auch moderne Dinge, etwa Handys, und kaufen Lebensmittel im Supermarkt. Trotzdem werden traditionelle Gerichte gekocht und alte Instrumente gespielt."
+      },
+      {
+        "heading": "7. Schluss",
+        "text": "So bleiben Essen und Musik der Ainu auch heute ein Teil ihrer Kultur."
       },
       {
         "heading": "So übst du",
-        "text": "Erst jeden Abschnitt laut lesen. Danach versuchen, mit den Stichwörtern Lachs – Hirsch – Beeren – Ohaw – Mukkuri – Tonkori frei zu sprechen."
+        "text": "Sprich Abschnitt für Abschnitt laut. Die Wörter Lachs – Hirsch – Beeren – Ohaw – Mukkuri – Tonkori helfen dir dabei. Zum Schluss: früher und heute."
       }
     ],
     "memory": "Langsam sprechen. Bei Fisch, Suppe und Instrumenten auf das Plakat zeigen."
@@ -986,8 +990,8 @@ const AINU_CONTENT = [
         "text": "1997 wurde die Förderung der Ainu-Kultur gesetzlich geregelt. 2008 erkannte das japanische Parlament die Ainu als indigenes Volk an. 2019 wurde diese Anerkennung gesetzlich festgeschrieben."
       },
       {
-        "heading": "Heute",
-        "text": "Viele Menschen lernen wieder Ainu und führen Traditionen weiter."
+        "heading": "Früher und heute: Kleidung",
+        "text": "Früher stellten die Ainu viele Kleidungsstücke selbst aus Naturmaterialien her. Heute tragen die meisten im Alltag moderne Kleidung. Traditionelle Kleidung mit besonderen Mustern sieht man zum Beispiel bei Festen und Kulturveranstaltungen. Manche stellen sie weiterhin her."
       }
     ],
     "memory": "Geschichte merken: 1869 – 1997 – 2008 – 2019."
@@ -1018,8 +1022,8 @@ const AINU_CONTENT = [
         "text": "Iyomante heißt eine traditionelle Zeremonie, bei der ein Kamuy geehrt und sein Geist symbolisch zurückgesandt wurde."
       },
       {
-        "heading": "Nicht alle Ainu leben gleich",
-        "text": "Heute haben Ainu unterschiedliche Glaubensvorstellungen. Alte Traditionen werden nicht von allen Menschen ausgeübt."
+        "heading": "Früher und heute: Religion",
+        "text": "Früher gehörte der Glaube an Kamuy für viele Ainu zum täglichen Leben. Heute glauben nicht alle Ainu das Gleiche. Einige pflegen traditionelle Gebete und Zeremonien, andere haben einen anderen Glauben oder sind nicht religiös."
       }
     ],
     "memory": "Kamuy = Geistwesen/Gottheiten. Inaw = besondere Holzstäbe."
@@ -1050,11 +1054,51 @@ const AINU_CONTENT = [
         "text": "Die Ainu sind für Holzschnitzerei, Weben und schöne Stickereien bekannt."
       },
       {
-        "heading": "Heute",
-        "text": "Traditionen werden in Familien, Werkstätten und Kulturzentren weitergegeben. Zugleich entsteht neue Ainu-Musik und -Kunst."
+        "heading": "Früher und heute: Bräuche",
+        "text": "Früher lernten Kinder viele Geschichten, Lieder und Tänze in ihren Familien. Heute helfen auch Kulturzentren, Schulen, Künstler und das Internet dabei, diese Traditionen bekannt zu machen. Im Jahr 2020 eröffnete auf Hokkaidō das nationale Ainu-Museum Upopoy."
       }
     ],
     "memory": "Traditionen merken: Tänze – Yukar – Schnitzereien – UNESCO 2009."
+  },
+  {
+    "id": "g2-ainu-frueher-heute",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Früher und heute – Was hat sich verändert?",
+    "summary": "Für das Plakat: Wie leben die Ainu heute und welche Traditionen bleiben?",
+    "sections": [
+      {
+        "heading": "Das Wichtigste",
+        "text": "Die Ainu sind nicht nur ein Volk aus der Vergangenheit. Sie leben auch heute in Japan. Viele nutzen Handys, Computer und andere moderne Dinge. Manche bewahren gleichzeitig ihre Traditionen."
+      },
+      {
+        "heading": "Essen und Musik",
+        "text": "Früher: Lachs fangen, sammeln, Ohaw kochen und traditionelle Lieder singen. Heute: auch Supermarkt-Essen und moderne Musik; Ohaw, Mukkuri und Tonkori gibt es weiterhin."
+      },
+      {
+        "heading": "Kleidung und Geschichte",
+        "text": "Früher: selbst gemachte Kleidung aus Baumfasern, Fell und Baumwolle. Heute: oft moderne Alltagskleidung; traditionelle Muster und Kleidung werden bei Festen und im Kunsthandwerk weitergegeben."
+      },
+      {
+        "heading": "Religion",
+        "text": "Früher: Der Glaube an Kamuy war im täglichen Leben wichtig. Heute: Ainu haben unterschiedliche Glaubensvorstellungen. Manche pflegen weiterhin traditionelle Zeremonien."
+      },
+      {
+        "heading": "Traditionen und Bräuche",
+        "text": "Früher: Geschichten und Tänze wurden von Generation zu Generation weitergegeben. Heute: Das geschieht auch durch Museen, Kulturzentren und Aufführungen. Die traditionellen Tänze gehören seit 2009 zum UNESCO-Kulturerbe."
+      },
+      {
+        "heading": "Was wurde übernommen?",
+        "text": "Zum Beispiel moderne Kleidung, Schule, Handys, Verkehrsmittel und neue Berufe. Die Ainu entscheiden selbst, welche Traditionen sie leben und weitergeben."
+      },
+      {
+        "heading": "Was kann auf das Plakat?",
+        "text": "Für jedes der vier Themen je zwei kurze Sätze: 'Früher ...' und 'Heute ...'. Dazu je ein Bild. Am Schluss: 'Modern leben und Traditionen bewahren – beides geht.'"
+      }
+    ],
+    "memory": "Merke: Moderne Technik und eigene Traditionen schließen sich nicht aus."
   },
   {
     "id": "g2-ainu-karte-lebensraum",
@@ -1569,6 +1613,152 @@ const AINU_CONTENT = [
       "Alle Ainu leben auf einem einzigen Dorfplatz"
     ],
     "correct": 2
+  },
+  {
+    "id": "g2-ainu-karte-essen-heute",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Früher und heute",
+    "question": "Was ist bei der Ernährung der Ainu heute anders?",
+    "answer": "Viele kaufen Lebensmittel im Supermarkt. Traditionelle Gerichte wie Ohaw werden weiter gekocht."
+  },
+  {
+    "id": "g2-ainu-karte-musik-heute",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Früher und heute",
+    "question": "Gibt es die Musik der Ainu heute noch?",
+    "answer": "Ja. Manche spielen Mukkuri oder Tonkori und verbinden alte Klänge mit neuer Musik."
+  },
+  {
+    "id": "g2-ainu-karte-kleidung-heute",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Früher und heute",
+    "question": "Welche Kleidung tragen Ainu heute?",
+    "answer": "Im Alltag oft moderne Kleidung. Traditionelle Kleidung wird zum Beispiel bei Festen getragen."
+  },
+  {
+    "id": "g2-ainu-karte-glauben-heute",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Früher und heute",
+    "question": "Glauben alle Ainu heute das Gleiche?",
+    "answer": "Nein. Es gibt unterschiedliche Glaubensvorstellungen; manche halten traditionelle Zeremonien ab."
+  },
+  {
+    "id": "g2-ainu-karte-moderne",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Früher und heute",
+    "question": "Was bedeutet 'Tradition und Moderne' bei den Ainu?",
+    "answer": "Sie können moderne Technik nutzen und trotzdem Sprache, Musik oder Bräuche bewahren."
+  },
+  {
+    "id": "g2-ainu-uebung-heute-essen",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Essen heute",
+    "question": "Welche Aussage stimmt?",
+    "options": [
+      "Ainu kaufen heute auch Lebensmittel im Supermarkt.",
+      "Ainu dürfen nie anderes Essen essen.",
+      "Alle Ainu ernähren sich nur von Lachs.",
+      "Ohaw wird heute nicht mehr gekocht."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-ainu-uebung-heute-kleidung",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Kleidung heute",
+    "question": "Wann kann man traditionelle Ainu-Kleidung heute sehen?",
+    "options": [
+      "Nur vor 200 Jahren",
+      "Bei Festen und Kulturveranstaltungen",
+      "Nie mehr",
+      "Nur beim Schwimmen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-ainu-uebung-heute-religion",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Glaube heute",
+    "question": "Welche Aussage ist richtig?",
+    "options": [
+      "Alle Ainu glauben genau das Gleiche.",
+      "Es gibt heute unterschiedliche Glaubensvorstellungen.",
+      "Niemand kennt Kamuy mehr.",
+      "Jeder Ainu muss Mönch sein."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-ainu-uebung-heute-bräuche",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Bräuche heute",
+    "question": "Wie werden Ainu-Traditionen heute weitergegeben?",
+    "options": [
+      "Durch Familien, Künstler und Kulturzentren",
+      "Gar nicht mehr",
+      "Nur durch Computerspiele",
+      "Nur durch Supermärkte"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-ainu-test-moderne-1",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Früher und heute",
+    "question": "Was zeigt das Leben der Ainu heute?",
+    "options": [
+      "Moderne Technik und Tradition können zusammengehören.",
+      "Alle leben noch genau wie vor 300 Jahren.",
+      "Traditionen sind immer verboten.",
+      "Handys dürfen nicht benutzt werden."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-ainu-test-moderne-2",
+    "subject": "gsel2",
+    "topic": "Die Ainu",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Früher und heute",
+    "question": "Was wurde 2020 auf Hokkaidō eröffnet?",
+    "options": [
+      "Das nationale Ainu-Museum Upopoy",
+      "Die erste Eisenbahn Japans",
+      "Ein neues Königreich",
+      "Das erste Dorf der Ainu"
+    ],
+    "correct": 0
   }
 ];
 DEFAULT_CONTENT.push(...AINU_CONTENT);
@@ -5181,7 +5371,10 @@ function withCurrentGsel2SomaliaPiracy(items){
   // Make the new Ainu unit available in existing GSEL 2 classrooms without
   // changing their older lessons or needing a manual Supabase import.
   AINU_CONTENT.forEach(item=>{
-    if(!arr.some(i=>i.id===item.id))arr.push(structuredClone(item));
+    const at=arr.findIndex(i=>i.id===item.id);
+    if(at<0)arr.push(structuredClone(item));
+    // Built-in lesson changes must appear in classes that already loaded an older version.
+    else if(item.kind==="lesson")arr[at]=structuredClone(item);
   });
   return arr
 }
