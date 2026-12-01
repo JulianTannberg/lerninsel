@@ -2341,6 +2341,659 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
 ]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
+// Mathe: Malaufgaben passend zu Zeiteinheiten.
+const TIME_MATH_CONTENT = [
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Mit 60, 24 und 7 rechnen",
+    "summary": "Malaufgaben helfen beim Umrechnen von Zeiten.",
+    "sections": [
+      {
+        "heading": "Die wichtigsten Zahlen",
+        "text": "1 Minute = 60 Sekunden. 1 Stunde = 60 Minuten. 1 Tag = 24 Stunden. 1 Woche = 7 Tage."
+      },
+      {
+        "heading": "Von einer großen zu einer kleineren Einheit",
+        "text": "Du rechnest mal. Beispiel von der Tafel: 5 h = 5 · 60 min = 300 min. 2 d = 2 · 24 h = 48 h."
+      },
+      {
+        "heading": "Rechentipp",
+        "text": "Bei 60: erst mal 6, dann eine Null anhängen. Bei 24: erst mal 20, dann mal 4 und beide Ergebnisse zusammenzählen."
+      }
+    ],
+    "memory": "Stunde → Minute → Sekunde: jeweils mal 60. Tag → Stunde: mal 24. Woche → Tag: mal 7."
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "2 · 60 = ?",
+    "question": "2 · 60 = ?",
+    "options": [
+      "120",
+      "180",
+      "60",
+      "240"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "3 · 60 = ?",
+    "question": "3 · 60 = ?",
+    "options": [
+      "180",
+      "240",
+      "120",
+      "300"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "4 · 60 = ?",
+    "question": "4 · 60 = ?",
+    "options": [
+      "240",
+      "300",
+      "180",
+      "360"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "5 · 60 = ?",
+    "question": "5 · 60 = ?",
+    "options": [
+      "300",
+      "360",
+      "240",
+      "420"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "6 · 60 = ?",
+    "question": "6 · 60 = ?",
+    "options": [
+      "360",
+      "420",
+      "300",
+      "480"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "7 · 60 = ?",
+    "question": "7 · 60 = ?",
+    "options": [
+      "420",
+      "480",
+      "360",
+      "540"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "8 · 60 = ?",
+    "question": "8 · 60 = ?",
+    "options": [
+      "480",
+      "540",
+      "420",
+      "600"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-60-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "9 · 60 = ?",
+    "question": "9 · 60 = ?",
+    "options": [
+      "540",
+      "600",
+      "480",
+      "660"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "2 · 24 = ?",
+    "question": "2 · 24 = ?",
+    "options": [
+      "48",
+      "52",
+      "44",
+      "56"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "3 · 24 = ?",
+    "question": "3 · 24 = ?",
+    "options": [
+      "72",
+      "76",
+      "68",
+      "80"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "4 · 24 = ?",
+    "question": "4 · 24 = ?",
+    "options": [
+      "96",
+      "100",
+      "92",
+      "104"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "5 · 24 = ?",
+    "question": "5 · 24 = ?",
+    "options": [
+      "120",
+      "124",
+      "116",
+      "128"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "6 · 24 = ?",
+    "question": "6 · 24 = ?",
+    "options": [
+      "144",
+      "148",
+      "140",
+      "152"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "7 · 24 = ?",
+    "question": "7 · 24 = ?",
+    "options": [
+      "168",
+      "172",
+      "164",
+      "176"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "8 · 24 = ?",
+    "question": "8 · 24 = ?",
+    "options": [
+      "192",
+      "196",
+      "188",
+      "200"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-24-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "9 · 24 = ?",
+    "question": "9 · 24 = ?",
+    "options": [
+      "216",
+      "220",
+      "212",
+      "224"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "2 · 7 = ?",
+    "question": "2 · 7 = ?",
+    "options": [
+      "14",
+      "21",
+      "7",
+      "28"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "3 · 7 = ?",
+    "question": "3 · 7 = ?",
+    "options": [
+      "21",
+      "28",
+      "14",
+      "35"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "4 · 7 = ?",
+    "question": "4 · 7 = ?",
+    "options": [
+      "28",
+      "35",
+      "21",
+      "42"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "5 · 7 = ?",
+    "question": "5 · 7 = ?",
+    "options": [
+      "35",
+      "42",
+      "28",
+      "49"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "6 · 7 = ?",
+    "question": "6 · 7 = ?",
+    "options": [
+      "42",
+      "49",
+      "35",
+      "56"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "7 · 7 = ?",
+    "question": "7 · 7 = ?",
+    "options": [
+      "49",
+      "56",
+      "42",
+      "63"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "8 · 7 = ?",
+    "question": "8 · 7 = ?",
+    "options": [
+      "56",
+      "63",
+      "49",
+      "70"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-7-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "9 · 7 = ?",
+    "question": "9 · 7 = ?",
+    "options": [
+      "63",
+      "70",
+      "56",
+      "77"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-0",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "5 h = ? min",
+    "question": "5 h = ? min",
+    "options": [
+      "300",
+      "360",
+      "240",
+      "420"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "5 min = ? s",
+    "question": "5 min = ? s",
+    "options": [
+      "300",
+      "360",
+      "240",
+      "420"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "2 d = ? h",
+    "question": "2 d = ? h",
+    "options": [
+      "48",
+      "72",
+      "24",
+      "96"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "3 Wochen = ? Tage",
+    "question": "3 Wochen = ? Tage",
+    "options": [
+      "21",
+      "28",
+      "14",
+      "35"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "4 h = ? min",
+    "question": "4 h = ? min",
+    "options": [
+      "240",
+      "300",
+      "180",
+      "360"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-practice-um-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "6 d = ? h",
+    "question": "6 d = ? h",
+    "options": [
+      "144",
+      "168",
+      "120",
+      "192"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-0",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "4 · 60 = ?",
+    "question": "4 · 60 = ?",
+    "options": [
+      "240",
+      "300",
+      "180",
+      "360"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "8 · 24 = ?",
+    "question": "8 · 24 = ?",
+    "options": [
+      "192",
+      "216",
+      "168",
+      "240"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "9 · 7 = ?",
+    "question": "9 · 7 = ?",
+    "options": [
+      "63",
+      "70",
+      "56",
+      "77"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "7 · 60 = ?",
+    "question": "7 · 60 = ?",
+    "options": [
+      "420",
+      "480",
+      "360",
+      "540"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "3 · 24 = ?",
+    "question": "3 · 24 = ?",
+    "options": [
+      "72",
+      "96",
+      "48",
+      "120"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-mal-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "6 · 7 = ?",
+    "question": "6 · 7 = ?",
+    "options": [
+      "42",
+      "49",
+      "35",
+      "56"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-um-0",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "6 h = ? min",
+    "question": "6 h = ? min",
+    "options": [
+      "360",
+      "420",
+      "300",
+      "480"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-um-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "4 d = ? h",
+    "question": "4 d = ? h",
+    "options": [
+      "96",
+      "120",
+      "72",
+      "144"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "mathe",
+    "topic": "Zeiteinheiten – Malaufgaben",
+    "id": "m-zeit-mal-quiz-um-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "5 Wochen = ? Tage",
+    "question": "5 Wochen = ? Tage",
+    "options": [
+      "35",
+      "42",
+      "28",
+      "49"
+    ],
+    "correct": 0
+  }
+];
+DEFAULT_CONTENT.push(...TIME_MATH_CONTENT);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
@@ -2364,6 +3017,9 @@ const SANDOKAN_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g2-san
 const NATURE_0610_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("n-material-")||item.id.startsWith("n-lens-")||item.id.startsWith("n-eco-"));
 function withCurrentNatureLessons(items){
   const arr=(items||[]).map(normalizeBuiltInTopic);
+  if(arr.some(i=>i.subject==="mathe")){
+    TIME_MATH_CONTENT.forEach(item=>{if(!arr.some(i=>i.id===item.id))arr.push(structuredClone(item));});
+  }
   const hasNature=arr.some(i=>i.subject==="natur");
   if(!hasNature)return arr;
   NATURE_0610_CONTENT.forEach(item=>{
@@ -2426,7 +3082,7 @@ function restoreCurrentNatureProgress(){
     const saved=JSON.parse(localStorage.getItem(k)||"{}");
     // Server progress wins. The local copy is only a safety net for built-in
     // overlay items that are not yet present in an older class library.
-    for(const item of NATURE_0610_CONTENT)if(!state.progress[item.id]&&saved[item.id])state.progress[item.id]=saved[item.id];
+    for(const item of [...NATURE_0610_CONTENT,...TIME_MATH_CONTENT])if(!state.progress[item.id]&&saved[item.id])state.progress[item.id]=saved[item.id];
   }catch{}
 }
 function restoreGrundherrschaftProgress(){
@@ -2650,7 +3306,7 @@ function saveLocal(){
     const onlySandokan=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-sandokan-")));
     localStorage.setItem(k,JSON.stringify(onlySandokan));
     const natureKey=`lerninsel_nature_0610_${studentSession.roomCode}_${studentSession.studentCode}`;
-    const onlyCurrentNature=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("n-material-")||id.startsWith("n-lens-")||id.startsWith("n-eco-")));
+    const onlyCurrentNature=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("n-material-")||id.startsWith("n-lens-")||id.startsWith("n-eco-")||id.startsWith("m-zeit-mal-")));
     localStorage.setItem(natureKey,JSON.stringify(onlyCurrentNature));
     const grundherrschaftKey=`lerninsel_gsel1_grundherrschaft_${studentSession.roomCode}_${studentSession.studentCode}`;
     const onlyGrundherrschaft=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g1-grundherrschaft-")));
@@ -3172,6 +3828,7 @@ async function correctPractice(i,msg="✓ Richtig!"){
 }
 function renderPracticeItem(i){
   if(i._vocabMode==="flashcard")renderVocabFlashcard(i);
+  else if(i.id?.startsWith("m-zeit-mal-practice-"))renderTimeMathPractice(i);
   else if(i.type==="mcq")renderPracticeMCQ(i);
   else if(i.type==="roleplay")renderRoleplay(i);
   else if(isVocabItem(i))renderVocabWriting(i);
@@ -3379,6 +4036,18 @@ function renderPracticeDiagram(kind){
   return ""
 }
 
+function renderTimeMathPractice(i){
+  $("#workInside").innerHTML=practiceHead()+`<div class="question" style="font-size:1.55rem">${esc(i.question)}</div><label>Dein Ergebnis<input id="timeMathAnswer" inputmode="numeric" autocomplete="off" placeholder="Zahl eingeben"></label><button id="checkTimeMath" class="primary big">Prüfen</button><div id="practiceFeedback"></div>`;
+  const input=$("#timeMathAnswer");
+  const submit=()=>{
+    if(!state.practice||state.practice.locked)return;
+    const value=input.value.trim();
+    if(!/^\d+$/.test(value)){$("#practiceFeedback").innerHTML='<div class="feedback no">Gib eine ganze Zahl ein.</div>';return}
+    const ok=Number(value)===Number(i.options[i.correct]);progressFor(i.id).attempts++;saveLocal();studentEvent(i.id,"checked",{ok});
+    if(ok)correctPractice(i);else retryPractice(i,"Noch nicht richtig. Richtig ist "+i.options[i.correct]+". Die Aufgabe kommt noch einmal.",2000)
+  };
+  $("#checkTimeMath").onclick=submit;input.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();submit()}});
+}
 function renderPracticeMCQ(i){
   const shown=shuffledOptions(i.options);
   $("#workInside").innerHTML=practiceHead()+`<span class="badge">${esc(subjectMeta(i.subject).name)} · ${esc(i.topic)}</span>
