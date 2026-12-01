@@ -2086,23 +2086,27 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
         "text": "Borkenkäfer sind kleine Käfer. Viele Arten leben unter der Baumrinde. Sie können Bäume so stark schädigen, dass sie absterben."
       },
       {
+        "heading": "Warum können sich gesunde Bäume besser wehren?",
+        "text": "Zusatzwissen: Eine gesunde Fichte kann eindringende Käfer mit klebrigem Harz abwehren. Bei Wassermangel oder Schäden gelingt ihr das schlechter."
+      },
+      {
         "heading": "Aufgabe 1A – Fichtenreinbestand",
-        "text": "Es wachsen nur Fichten. Es ist kühl und regnet viel. Die Käfer vermehren sich langsam. Nur wenige kranke Fichten sind befallen."
+        "text": "Es wachsen nur Fichten. Es ist kühl und regnet viel. Die Fichten bekommen genug Wasser und können sich besser gegen die Käfer wehren. Bei kühlem Wetter vermehren sich die Käfer langsamer. Deshalb sind nur wenige kranke Fichten befallen."
       },
       {
         "heading": "Aufgabe 1B – Wald nach Sturmwurf oder Schneebruch",
-        "text": "Viele Bäume sind beschädigt oder umgestürzt. Es ist warm und regnet wenig. Die Käfer vermehren sich stark. Jetzt werden auch gesunde Fichten befallen."
+        "text": "Viele Fichten sind durch Sturm oder Schnee beschädigt. Bei wenig Regen werden auch andere Fichten schwach. Schwache Bäume können sich schlechter wehren. Bei Wärme vermehren sich die Käfer schnell. Weil überall Fichten stehen, finden sie leicht weitere passende Bäume. Bei so vielen Käfern werden auch gesunde Fichten befallen."
       },
       {
         "heading": "Aufgabe 1C – Naturnaher Mischwald",
-        "text": "Hier wachsen verschiedene Nadel- und Laubbäume. Obwohl es warm und trocken ist, können sich die Käfer schlechter ausbreiten. Nur wenige Bäume sind befallen."
+        "text": "Es ist genauso warm und trocken wie in Wald B. Aber zwischen den Fichten stehen andere Nadel- und Laubbäume. Die Borkenkäfer, die Fichten befallen, können nicht jede Baumart nutzen. Sie finden deshalb schwerer eine weitere passende Fichte. Darum sind nur wenige Bäume befallen."
       },
       {
         "heading": "Aufgabe 2 – Was hilft gegen eine Massenvermehrung?",
         "text": "Mischwälder anpflanzen. Befallene Fichten sowie durch Sturm oder Schnee beschädigte Fichten rechtzeitig entfernen. Natürliche Feinde, zum Beispiel Spechte, fördern."
       }
     ],
-    "memory": "Wärme, Trockenheit und geschädigte Bäume begünstigen Borkenkäfer. Mischwälder sind widerstandsfähiger."
+    "memory": "Kühl und feucht: wenige Käfer. Warm, trocken und viele geschädigte Fichten: viele Käfer. Mischwald: weniger passende Bäume für die Käfer."
   },
   {
     "subject": "natur",
@@ -2122,7 +2126,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wald A",
     "question": "Warum sind in Wald A nur wenige Fichten befallen?",
-    "answer": "Es ist kühl und regnet viel. Die Käfer vermehren sich langsam."
+    "answer": "Die Fichten haben genug Wasser und können sich besser wehren. Bei kühlem Wetter vermehren sich die Käfer langsamer."
   },
   {
     "subject": "natur",
@@ -2132,7 +2136,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wald B",
     "question": "Warum sind nach Sturmwurf oder Schneebruch viele Fichten befallen?",
-    "answer": "Viele Bäume sind beschädigt. Wärme und wenig Regen begünstigen die Vermehrung. Auch gesunde Fichten werden befallen."
+    "answer": "Beschädigte und trockene Fichten können sich schlecht wehren. Bei Wärme vermehren sich die Käfer schnell. Viele Fichten stehen dicht zusammen, deshalb finden die Käfer leicht weitere Bäume."
   },
   {
     "subject": "natur",
@@ -2142,7 +2146,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wald C",
     "question": "Warum sind im Mischwald weniger Bäume befallen?",
-    "answer": "Es wachsen verschiedene Baumarten. Die Käfer können sich nicht so leicht ausbreiten."
+    "answer": "Zwischen den Fichten stehen andere Baumarten. Die Fichtenborkenkäfer können nicht jede Baumart nutzen und finden schwerer eine passende Fichte."
   },
   {
     "subject": "natur",
@@ -2163,7 +2167,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Übung: Wald A",
     "question": "Warum gibt es in Wald A nur wenige befallene Fichten?",
     "options": [
-      "Es ist kühl und regnet viel.",
+      "Die Fichten haben genug Wasser. Bei kühlem Wetter vermehren sich die Käfer langsamer.",
       "Es ist heiß und trocken.",
       "Alle Bäume sind umgestürzt."
     ],
@@ -2208,7 +2212,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Übung: Wald C",
     "question": "Warum breiten sich die Käfer im Mischwald schlechter aus?",
     "options": [
-      "Es gibt verschiedene Baumarten.",
+      "Die Käfer finden zwischen den anderen Baumarten schwerer eine passende Fichte.",
       "Dort regnet es laut Bild ständig.",
       "Dort wachsen nur Fichten."
     ],
@@ -2238,7 +2242,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Test: Wald A",
     "question": "Warum gibt es in Wald A nur wenige befallene Fichten?",
     "options": [
-      "Es ist kühl und regnet viel.",
+      "Die Fichten haben genug Wasser. Bei kühlem Wetter vermehren sich die Käfer langsamer.",
       "Es ist heiß und trocken.",
       "Alle Bäume sind umgestürzt."
     ],
@@ -2283,7 +2287,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Test: Wald C",
     "question": "Warum breiten sich die Käfer im Mischwald schlechter aus?",
     "options": [
-      "Es gibt verschiedene Baumarten.",
+      "Die Käfer finden zwischen den anderen Baumarten schwerer eine passende Fichte.",
       "Dort regnet es laut Bild ständig.",
       "Dort wachsen nur Fichten."
     ],
@@ -2303,6 +2307,36 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       "Befallene Fichten absichtlich im ganzen Fichtenbestand verteilen."
     ],
     "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "type": "mcq",
+    "kind": "practice",
+    "id": "n-eco-borkenkaefer-practice-6",
+    "title": "Warum sind trockene Fichten gefährdet?",
+    "question": "Warum können Borkenkäfer trockene oder beschädigte Fichten leichter befallen?",
+    "options": [
+      "Weil die Fichten sich schlechter gegen die Käfer wehren können.",
+      "Weil trockene Fichten zu Laubbäumen werden.",
+      "Weil sich die Käfer nur bei Frost vermehren."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "type": "mcq",
+    "kind": "quiz",
+    "id": "n-eco-borkenkaefer-quiz-6",
+    "title": "Warum sind trockene Fichten gefährdet?",
+    "question": "Warum können Borkenkäfer trockene oder beschädigte Fichten leichter befallen?",
+    "options": [
+      "Weil die Fichten sich schlechter gegen die Käfer wehren können.",
+      "Weil trockene Fichten zu Laubbäumen werden.",
+      "Weil sich die Käfer nur bei Frost vermehren."
+    ],
+    "correct": 0
   }
 ]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
@@ -2333,7 +2367,9 @@ function withCurrentNatureLessons(items){
   const hasNature=arr.some(i=>i.subject==="natur");
   if(!hasNature)return arr;
   NATURE_0610_CONTENT.forEach(item=>{
-    if(!arr.some(i=>i.id===item.id))arr.push(structuredClone(item));
+    const at=arr.findIndex(i=>i.id===item.id);
+    if(at<0)arr.push(structuredClone(item));
+    else if(item.id.startsWith("n-eco-borkenkaefer-"))arr[at]=structuredClone(item);
   });
   return arr
 }
