@@ -4343,7 +4343,7 @@ const JEWISH_LIFE_CONTENT = [
         }
       },
       {
-        "heading": "Aufgabe 2a – Was wurde später eingeschränkt? (T1, T2, T3)",
+        "heading": "Aufgabe 2a – Weitere Rechte und spätere Einschränkungen (T1, T2, T3)",
         "text": "Die Rechte und der Schutz galten nicht überall und nicht für alle Zeiten. Die Lage wurde immer schlechter.",
         "table": {
           "headers": [
@@ -4366,6 +4366,10 @@ const JEWISH_LIFE_CONTENT = [
             [
               "Den eigenen Glauben leben",
               "Viele mussten sich durch ein Zeichen an ihrer Kleidung zu erkennen geben. Manche Städte vertrieben Juden."
+            ],
+            [
+              "Geld gegen Zinsen verleihen (T2)",
+              "Die Kirche hielt Zinsgewinne für falsch. Manche Christen warfen jüdischen Geldverleihern zu hohe Zinsen vor."
             ]
           ]
         }
@@ -4425,7 +4429,7 @@ const JEWISH_LIFE_CONTENT = [
     "type": "flashcard",
     "title": "Lernfrage 3",
     "question": "Welche Rechte und Schutzvorschriften gab es für Juden? (Aufgabe 2a, M2)",
-    "answer": "Besitz schützen, Freiraum an der Stadtmauer nutzen, frei reisen und Handel treiben, keinen Zoll zahlen, keine erzwungene Taufe der Kinder, eigene Richter bei Streit untereinander."
+    "answer": "Besitz schützen, Freiraum an der Stadtmauer nutzen, frei reisen und Handel treiben, keinen Zoll zahlen, keine erzwungene Taufe der Kinder, eigene Richter bei Streit untereinander. Laut T2 durften sie auch Geld gegen Zinsen verleihen."
   },
   {
     "subject": "gsel1",
