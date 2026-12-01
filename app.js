@@ -4404,6 +4404,74 @@ const JEWISH_LIFE_CONTENT = [
   {
     "subject": "gsel1",
     "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-lernen-tafel",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Tafelbild – Vorwürfe gegen die Juden",
+    "summary": "Die vier Vorwürfe aus dem Unterricht und die Hausaufgabe zu M3.",
+    "sections": [
+      {
+        "heading": "Die vier Vorwürfe von der Tafel",
+        "text": "Das sind damalige Vorwürfe und Vorurteile, keine erwiesenen Tatsachen. Sie wurden benutzt, um Ausgrenzung und Verfolgung zu rechtfertigen.",
+        "table": {
+          "headers": [
+            "Damaliger Vorwurf",
+            "Einfache Erklärung"
+          ],
+          "rows": [
+            [
+              "Brunnenvergiftung – Auslöser der Pest",
+              "Juden wurden fälschlich beschuldigt, Brunnen vergiftet und dadurch die Pest ausgelöst zu haben."
+            ],
+            [
+              "Nachfahren der „Jesusmörder“",
+              "Juden wurden zu Unrecht für den Tod Jesu verantwortlich gemacht. Auch Nachfahren kann man dafür nicht verantwortlich machen."
+            ],
+            [
+              "„Ungläubige“",
+              "Manche Christen beschimpften Juden so, weil Juden Jesus nicht als Sohn Gottes ansehen. Juden haben einen eigenen Glauben."
+            ],
+            [
+              "Überhöhte Zinsen",
+              "Jüdischen Geldverleihern wurde vorgeworfen, zu viel zusätzliches Geld beim Zurückzahlen zu verlangen. Das ist keine Aussage über alle Juden."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Hausaufgabe: M3, Seite 21 – weitere Vorwürfe notieren",
+        "text": "1431 begründete die Stadt Köln ihre Ausweisung von Juden. M3 nennt diese drei Vorwürfe. Der erste und dritte stehen ähnlich schon an der Tafel.",
+        "table": {
+          "headers": [
+            "Vorwurf in M3",
+            "Was die Stadt damit meinte"
+          ],
+          "rows": [
+            [
+              "Geld gegen Zinsen verleihen",
+              "Die Stadt Köln behauptete, das verstoße gegen Gottes Gebote, die Regeln der Kirche und das Recht."
+            ],
+            [
+              "Die heilige Stadt betreten",
+              "Köln bezeichnete sich als heilige christliche Stadt. Die Stadt wollte nicht, dass Juden diese betreten."
+            ],
+            [
+              "Brunnen und Wasserstellen vergiften",
+              "Köln berief sich auf ein falsches Gerücht über vergiftetes Wasser."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Was ist wirklich richtig?",
+        "text": "Juden waren nicht schuld an der Pest. Sie haben eine eigene Religion. Über die Schuld einzelner Menschen darf man nicht auf eine ganze Religionsgemeinschaft schließen."
+      }
+    ],
+    "memory": "Vier Vorwürfe merken: Brunnenvergiftung, „Jesusmörder“, „Ungläubige“, überhöhte Zinsen. Es waren Vorwürfe, keine bewiesenen Tatsachen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
     "id": "g1-juedisch-karte-1",
     "kind": "practice",
     "type": "flashcard",
@@ -4848,6 +4916,192 @@ const JEWISH_LIFE_CONTENT = [
       "Gleiche Rechte und Respekt",
       "Andere Religionen verbieten",
       "Menschen ausgrenzen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-homework-m3",
+    "kind": "homework",
+    "type": "writing",
+    "title": "Hausaufgabe: M3 – weitere Vorwürfe",
+    "summary": "Buchseite 21 · Tafelauftrag",
+    "question": "Lies M3. Schreibe auf, welche Vorwürfe die Stadt Köln gegen Juden erhob. Welche sind zusätzlich zum Tafelbild genannt?",
+    "helps": [
+      "Was steht über Zinsen und die Regeln der Kirche?",
+      "Warum wollte die Stadt Köln keine Juden in der Stadt haben?",
+      "Welche falsche Behauptung über das Wasser wird genannt?"
+    ],
+    "finalText": "Die Stadt Köln warf Juden vor, mit Zinsen gegen Gottes Gebote, die Kirchenregeln und das Recht zu verstoßen. Sie behauptete außerdem, Juden sollten die heilige christliche Stadt nicht betreten. Die Stadt wiederholte auch das falsche Gerücht über vergiftete Brunnen und Wasserstellen. Das waren damalige Vorwürfe, keine erwiesenen Tatsachen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-tafel",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage – vier Vorwürfe",
+    "question": "Welche vier Vorwürfe gegen Juden stehen an der Tafel?",
+    "answer": "Brunnenvergiftung (angeblich Ursache der Pest), Nachfahren der „Jesusmörder“, „Ungläubige“, überhöhte Zinsen. Es waren Vorwürfe und Vorurteile, keine bewiesenen Tatsachen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-karte-m3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernfrage – M3",
+    "question": "Welche weiteren Vorwürfe stehen in M3?",
+    "answer": "Geld gegen Zinsen zu verleihen verstoße angeblich gegen Gottes Gebote, die Regeln der Kirche und das Recht. Juden sollten angeblich die heilige Stadt Köln nicht betreten. Auch das falsche Gerücht über vergiftete Brunnen wird wiederholt."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-tafel-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage – Tafelbild 1",
+    "question": "Welche vier Vorwürfe wurden damals gegen Juden erhoben?",
+    "options": [
+      "Brunnenvergiftung, angebliche Schuld am Tod Jesu, „Ungläubige“, überhöhte Zinsen",
+      "Zu viele Schulen, zu viele Bäckereien, zu viele Ärzte, zu viele Bücher",
+      "Alle vier Vorwürfe sind bewiesene Tatsachen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-tafel-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage – Tafelbild 2",
+    "question": "Was behauptete die Stadt Köln in M3 zusätzlich zum Vorwurf der Brunnenvergiftung?",
+    "options": [
+      "Juden sollten die heilige christliche Stadt nicht betreten.",
+      "Juden verursachten Überschwemmungen.",
+      "Juden sollten mehr Schulen bauen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-tafel-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage – Tafelbild 3",
+    "question": "Warum wurden Juden damals als „Ungläubige“ beschimpft?",
+    "options": [
+      "Weil sie Jesus nicht als Sohn Gottes ansehen.",
+      "Weil sie keine Religion haben.",
+      "Weil sie nicht lesen konnten."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-tafel-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage – Tafelbild 4",
+    "question": "Was bedeutet der Vorwurf „überhöhte Zinsen“?",
+    "options": [
+      "Dass beim Geldverleih angeblich zu viel zusätzliches Geld verlangt wurde.",
+      "Dass jemand kein Geld zurückzahlen musste.",
+      "Dass jemand zu viel Brot kaufte."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-practice-tafel-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übungsfrage – Tafelbild 5",
+    "question": "Wie sollen wir die damaligen Vorwürfe beurteilen?",
+    "options": [
+      "Als Vorurteile oder ungerechtfertigte Verallgemeinerungen, nicht als erwiesene Tatsachen.",
+      "Als Beweis für eine Schuld aller Juden.",
+      "Als Erklärung dafür, dass die Pest von Juden verursacht wurde."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-tafel-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage – Tafelbild 1",
+    "question": "Welche vier Vorwürfe wurden damals gegen Juden erhoben?",
+    "options": [
+      "Brunnenvergiftung, angebliche Schuld am Tod Jesu, „Ungläubige“, überhöhte Zinsen",
+      "Zu viele Schulen, zu viele Bäckereien, zu viele Ärzte, zu viele Bücher",
+      "Alle vier Vorwürfe sind bewiesene Tatsachen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-tafel-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage – Tafelbild 2",
+    "question": "Was behauptete die Stadt Köln in M3 zusätzlich zum Vorwurf der Brunnenvergiftung?",
+    "options": [
+      "Juden sollten die heilige christliche Stadt nicht betreten.",
+      "Juden verursachten Überschwemmungen.",
+      "Juden sollten mehr Schulen bauen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-tafel-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage – Tafelbild 3",
+    "question": "Warum wurden Juden damals als „Ungläubige“ beschimpft?",
+    "options": [
+      "Weil sie Jesus nicht als Sohn Gottes ansehen.",
+      "Weil sie keine Religion haben.",
+      "Weil sie nicht lesen konnten."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-tafel-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage – Tafelbild 4",
+    "question": "Was bedeutet der Vorwurf „überhöhte Zinsen“?",
+    "options": [
+      "Dass beim Geldverleih angeblich zu viel zusätzliches Geld verlangt wurde.",
+      "Dass jemand kein Geld zurückzahlen musste.",
+      "Dass jemand zu viel Brot kaufte."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Jüdisches Leben im Mittelalter und in der Frühen Neuzeit",
+    "id": "g1-juedisch-quiz-tafel-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Testfrage – Tafelbild 5",
+    "question": "Wie sollen wir die damaligen Vorwürfe beurteilen?",
+    "options": [
+      "Als Vorurteile oder ungerechtfertigte Verallgemeinerungen, nicht als erwiesene Tatsachen.",
+      "Als Beweis für eine Schuld aller Juden.",
+      "Als Erklärung dafür, dass die Pest von Juden verursacht wurde."
     ],
     "correct": 0
   }
