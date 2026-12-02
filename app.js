@@ -837,931 +837,1284 @@ const GSEL2_EXAM_CONTENT = [{"id":"g2-exam-lesson-table","subject":"gsel2","topi
 DEFAULT_CONTENT.push(...GSEL2_EXAM_CONTENT);
 
 
-// Ainu unit: short lessons for the whole class, a simple talk about food and music,
-// learning cards, exercises, and a test. No student names in learning material.
-const AINU_CONTENT = [
+// Japan: getrennte Lernseiten, Plakattexte und Vortragsentwürfe.
+const JAPAN_CONTENT = [
   {
-    "id": "g2-ainu-start",
+    "id": "g2-japan-start",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Wer sind die Ainu?",
-    "summary": "Erst verstehen: Wo leben die Ainu und was ist besonders an ihrer Kultur?",
+    "title": "Japan kennenlernen",
+    "summary": "Überblick und Hilfe für alle Präsentationen.",
     "sections": [
       {
-        "heading": "Ein Volk aus dem Norden Japans",
-        "text": "Die Ainu sind ein indigenes Volk. Sie leben vor allem auf der Insel Hokkaidō im Norden Japans. Indigen bedeutet: Ihre Vorfahren lebten schon lange dort, bevor sich die heutige staatliche Ordnung entwickelte."
+        "heading": "Lage",
+        "text": "Japan ist ein Inselstaat in Ostasien. Die Hauptstadt heißt Tokio. Die vier größten Inseln heißen Honshu, Hokkaido, Kyushu und Shikoku."
       },
       {
-        "heading": "Eine eigene Kultur",
-        "text": "Die Ainu haben eine eigene Sprache, Geschichten, Musik, traditionelle Kleidung und Bräuche. Ihre Sprache ist nicht einfach ein japanischer Dialekt."
+        "heading": "Alltag",
+        "text": "Die meisten Menschen sprechen Japanisch. Viele wohnen in Städten, andere auf dem Land. Kinder gehen zur Schule. Handys, Computer und Züge gehören zum Alltag."
       },
       {
-        "heading": "Die Ainu früher und heute",
-        "text": "Früher lebten viele Ainu von Fischfang, Jagd, Handwerk und Handel. Heute gehen Ainu zur Schule, arbeiten in verschiedenen Berufen und nutzen wie andere Menschen moderne Technik. Trotzdem bewahren manche ihre Sprache, Musik und Bräuche. Die Ainu leben nicht alle auf die gleiche Weise."
+        "heading": "So benutzt du die Lernseiten",
+        "text": "HINTERGRUNDWISSEN: Lies die Informationen. PLAKAT: Übernimm die kurzen Texte und suche passende Bilder. VORTRAG: Übe den gesprochenen Text. Erkläre immer, was früher anders war und was bis heute geblieben ist."
       }
     ],
-    "memory": "Die Ainu leben auch heute. Hokkaidō ist eine Insel im Norden Japans."
+    "memory": "Japan liegt in Ostasien. Hauptstadt: Tokio."
   },
   {
-    "id": "g2-ainu-essen",
+    "id": "g2-japan-essen-musik-wissen",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Essen der Ainu",
-    "summary": "Kurze, einfache Sätze zum Nachlesen und Merken.",
+    "title": "Essen und Musik – Hintergrundwissen",
+    "summary": "Hier findest du Informationen für deine Präsentation.",
     "sections": [
       {
-        "heading": "Fisch und Jagd",
-        "text": "Früher aßen die Ainu viel Fisch, besonders Lachs. Sie jagten auch Tiere wie Hirsche."
+        "heading": "Essen früher",
+        "text": "Reis, Fisch und Gemüse waren schon früher wichtig. Auch Suppen und Nudeln gehörten zur Küche."
       },
       {
-        "heading": "Pflanzen und Beeren",
-        "text": "Sie sammelten Beeren und wilde Pflanzen. In einigen Gegenden bauten sie auch Getreide und Gemüse an."
+        "heading": "Sushi und Ramen",
+        "text": "Sushi besteht aus Reis, der mit Essig gewürzt wird. Dazu gibt es zum Beispiel Fisch oder Gemüse. Sushi enthält nicht immer rohen Fisch. Ramen ist eine Nudelsuppe."
       },
       {
-        "heading": "Ohaw – eine Suppe",
-        "text": "Ohaw ist eine traditionelle Suppe. Sie wird zum Beispiel mit Fisch oder Fleisch und Gemüse zubereitet."
+        "heading": "Essen heute",
+        "text": "Heute essen Menschen auch Pizza, Brot und Fast Food. Alte Gerichte sind weiterhin beliebt."
       },
       {
-        "heading": "Früher und heute: Essen",
-        "text": "Früher fingen und sammelten viele Ainu ihr Essen selbst. Heute kaufen sie auch Lebensmittel im Supermarkt, wie andere Menschen in Japan. Traditionelle Gerichte wie die Suppe Ohaw werden aber weiterhin zubereitet."
+        "heading": "Traditionelle Musik",
+        "text": "Taiko sind japanische Trommeln. Man schlägt sie mit Stöcken. Die Shamisen ist ein Instrument mit drei Saiten. Die Koto ist ein langes Saiteninstrument."
+      },
+      {
+        "heading": "Musik heute",
+        "text": "Viele Menschen hören J-Pop, Rock und Musik aus Anime. J-Pop bedeutet japanische Popmusik. Alte Instrumente werden weiterhin gespielt."
+      },
+      {
+        "heading": "Quellen",
+        "text": "https://web-japan.org/kidsweb/explore/housing/index.html | https://web-japan.org/kidsweb/virtual/"
       }
     ],
-    "memory": "Essen merken: Lachs – Hirsch – Beeren – Ohaw."
+    "memory": "Reis – Sushi – Ramen – Taiko – Shamisen – J-Pop."
   },
   {
-    "id": "g2-ainu-musik",
+    "id": "g2-japan-essen-musik-plakat",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Musik der Ainu",
-    "summary": "Zwei Instrumente und das Wichtigste über Gesang und Tanz.",
+    "title": "Essen und Musik – PLAKAT",
+    "summary": "Diese kurzen Texte kannst du auf dein Plakat schreiben.",
     "sections": [
       {
-        "heading": "Gemeinsam singen und tanzen",
-        "text": "Musik gehört zur Ainu-Kultur. Menschen sangen und tanzten etwa bei Feiern und Zeremonien."
+        "heading": "Essen früher",
+        "text": "Reis, Fisch, Gemüse und Suppen."
       },
       {
-        "heading": "Mukkuri",
-        "text": "Die Mukkuri ist eine kleine Maultrommel, meist aus Bambus. Sie wird am Mund gespielt."
+        "heading": "Bekannte Gerichte",
+        "text": "Sushi: Reis mit weiteren Zutaten. Ramen: Nudelsuppe."
       },
       {
-        "heading": "Tonkori",
-        "text": "Die Tonkori ist ein langes Saiteninstrument. Es hat normalerweise fünf Saiten, die gezupft werden."
+        "heading": "Essen heute",
+        "text": "Alte Gerichte, Pizza und Fast Food."
       },
       {
-        "heading": "Früher und heute: Musik",
-        "text": "Früher gehörten Gesang und Instrumente wie Mukkuri und Tonkori zu Feiern und zum Alltag. Auch heute wird diese Musik gespielt. Manche machen sogar neue Musik mit traditionellen Klängen."
+        "heading": "Musik früher",
+        "text": "Taiko: Trommeln. Shamisen: Instrument mit drei Saiten."
+      },
+      {
+        "heading": "Musik heute",
+        "text": "J-Pop und Anime-Musik. Alte Instrumente gibt es noch."
+      },
+      {
+        "heading": "Bilder für dein Plakat",
+        "text": "Sushi, Ramen, Taiko, Shamisen. Schreibe die Namen unter die Bilder."
       }
     ],
-    "memory": "Musik merken: Gesang – Tanz – Mukkuri – Tonkori."
+    "memory": "Nutze große Überschriften, kurze Texte und passende Bilder."
   },
   {
-    "id": "g2-ainu-vortrag",
+    "id": "g2-japan-essen-musik-vortrag",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Kurzvortrag: Essen und Musik",
-    "summary": "Ein einfacher Vortrag zum Üben – Schritt für Schritt.",
+    "title": "Essen und Musik – VORTRAG",
+    "summary": "Diesen Text kannst du laut üben und beim Vortrag erzählen.",
     "sections": [
       {
-        "heading": "1. Anfang",
-        "text": "Ich erzähle euch etwas über das Essen und die Musik der Ainu."
+        "heading": "1. Begrüßung",
+        "text": "Ich erzähle euch etwas über Essen und Musik in Japan."
       },
       {
         "heading": "2. Essen",
-        "text": "Früher lebten die Ainu eng mit der Natur zusammen. Sie aßen Fisch, besonders Lachs. Sie jagten Hirsche und sammelten Beeren und Pflanzen."
+        "text": "In Japan essen viele Menschen Reis, Fisch und Gemüse."
       },
       {
-        "heading": "3. Suppe",
-        "text": "Ein bekanntes Essen ist Ohaw. Das ist eine Suppe mit Fisch oder Fleisch und Gemüse."
+        "heading": "3. Gerichte",
+        "text": "Sushi besteht aus Reis und zum Beispiel Fisch. Ramen ist eine Nudelsuppe."
       },
       {
         "heading": "4. Musik",
-        "text": "Musik war ebenfalls wichtig. Die Ainu sangen und tanzten bei Festen."
+        "text": "Eine Taiko ist eine Trommel. Eine Shamisen hat drei Saiten."
       },
       {
-        "heading": "5. Instrumente",
-        "text": "Ein Instrument heißt Mukkuri. Das ist eine kleine Maultrommel. Ein anderes Instrument heißt Tonkori. Es hat meistens fünf Saiten."
+        "heading": "5. Heute",
+        "text": "Heute gibt es auch Pizza und Fast Food. Viele hören J-Pop. Das ist japanische Popmusik."
       },
       {
-        "heading": "6. Heute",
-        "text": "Heute nutzen Ainu auch moderne Dinge, etwa Handys, und kaufen Lebensmittel im Supermarkt. Trotzdem werden traditionelle Gerichte gekocht und alte Instrumente gespielt."
+        "heading": "6. Schluss",
+        "text": "Alte Gerichte und alte Instrumente gibt es heute noch."
       },
       {
-        "heading": "7. Schluss",
-        "text": "So bleiben Essen und Musik der Ainu auch heute ein Teil ihrer Kultur."
-      },
-      {
-        "heading": "So übst du",
-        "text": "Sprich Abschnitt für Abschnitt laut. Die Wörter Lachs – Hirsch – Beeren – Ohaw – Mukkuri – Tonkori helfen dir dabei. Zum Schluss: früher und heute."
+        "heading": "Übetipp",
+        "text": "Zeige auf die Bilder. Mache nach jedem Abschnitt eine Pause."
       }
     ],
-    "memory": "Langsam sprechen. Bei Fisch, Suppe und Instrumenten auf das Plakat zeigen."
+    "memory": "Sprich langsam, schaue zur Klasse und zeige auf passende Bilder."
   },
   {
-    "id": "g2-ainu-kleidung-geschichte",
+    "id": "g2-japan-kleidung-geschichte-wissen",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Kleidung und Geschichte",
-    "summary": "Die wichtigsten Informationen einfach erklärt.",
+    "title": "Kleidung und Geschichte – Hintergrundwissen",
+    "summary": "Hier findest du Informationen für deine Präsentation.",
     "sections": [
       {
-        "heading": "Kleidung aus Naturmaterialien",
-        "text": "Früher stellten die Ainu Kleidung aus Baumfasern, Tierfellen und anderen Naturmaterialien her. Durch Handel bekamen sie auch Baumwolle."
+        "heading": "Kimono",
+        "text": "Der Kimono ist ein traditionelles japanisches Gewand mit weiten Ärmeln. Er wird um den Körper gelegt und mit einem Gürtel, dem Obi, gebunden. Festliche Kimonos können aus Seide bestehen. Farben und Muster hängen oft vom Anlass und von der Jahreszeit ab."
       },
       {
-        "heading": "Besondere Muster",
-        "text": "Ihre traditionelle Kleidung hat oft aufwendige Muster und Stickereien. Manchen Mustern wurde eine schützende Bedeutung zugeschrieben."
+        "heading": "Yukata und Geta",
+        "text": "Ein Yukata ist ein leichter, ungefütterter Kimono, oft aus Baumwolle. Man trägt ihn beispielsweise bei Sommerfesten. Geta sind traditionelle Holzsandalen. Heute tragen die meisten Menschen im Alltag moderne Kleidung. Kimonos werden vor allem bei besonderen Anlässen getragen, zum Beispiel bei Hochzeiten und Abschlussfeiern."
       },
       {
-        "heading": "Ab 1869",
-        "text": "Japan begann, Hokkaidō stärker zu besiedeln. Viele Ainu verloren Land, und ihre Sprache und Kultur wurden unterdrückt."
+        "heading": "Kaiser, Shogune und Samurai",
+        "text": "Japan hat eine lange Geschichte mit Kaisern. Über viele Jahrhunderte lag die politische Macht jedoch häufig bei Militärregierungen. An ihrer Spitze stand ein Shogun. Samurai gehörten zum Kriegerstand und dienten unter anderem regionalen Fürsten, den Daimyo. Sie kämpften, übernahmen aber teilweise auch Verwaltungsaufgaben."
       },
       {
-        "heading": "1997, 2008 und 2019",
-        "text": "1997 wurde die Förderung der Ainu-Kultur gesetzlich geregelt. 2008 erkannte das japanische Parlament die Ainu als indigenes Volk an. 2019 wurde diese Anerkennung gesetzlich festgeschrieben."
+        "heading": "Edo-Zeit (1603–1868)",
+        "text": "In dieser Zeit regierten die Tokugawa-Shogune. Das Land erlebte eine lange Phase vergleichsweiser innerer Stabilität. Städte wie Edo, das heutige Tokio, wuchsen. Handel, Handwerk und Theater entwickelten sich. Der Kontakt zum Ausland war stark eingeschränkt, aber nicht vollständig unterbrochen."
       },
       {
-        "heading": "Früher und heute: Kleidung",
-        "text": "Früher stellten die Ainu viele Kleidungsstücke selbst aus Naturmaterialien her. Heute tragen die meisten im Alltag moderne Kleidung. Traditionelle Kleidung mit besonderen Mustern sieht man zum Beispiel bei Festen und Kulturveranstaltungen. Manche stellen sie weiterhin her."
+        "heading": "Meiji-Restauration ab 1868",
+        "text": "Die Regierung der Shogune endete. Japan wurde unter dem Meiji-Kaiser stark modernisiert. Industrie, Eisenbahnen und Schulen wurden ausgebaut. Westliche Kleidung verbreitete sich. Die besonderen Vorrechte der Samurai wurden in den folgenden Jahren abgeschafft."
+      },
+      {
+        "heading": "Krieg und Wiederaufbau",
+        "text": "Japan führte im 20. Jahrhundert Eroberungskriege in Asien und nahm am Zweiten Weltkrieg teil. 1945 kapitulierte Japan. Hiroshima und Nagasaki wurden durch Atombomben schwer zerstört. Nach dem Krieg wurde das Land wieder aufgebaut. 1947 trat eine neue Verfassung in Kraft. Der Kaiser hat heute eine symbolische Rolle."
+      },
+      {
+        "heading": "Japan heute",
+        "text": "Japan wurde nach dem Krieg eine bedeutende Industrienation. Autos, Elektronik und der Hochgeschwindigkeitszug Shinkansen, der seit 1964 fährt, sind Beispiele für die Entwicklung. Traditionelle Kleidung wird weiterhin getragen, besonders bei Festen. Moderne Mode ist vielfältig."
+      },
+      {
+        "heading": "Quellen",
+        "text": "https://web-japan.org/kidsweb/virtual/kimono/index.html | https://web-japan.org/kidsweb/explore/history/index.html | https://www.japan.travel/de/de/guide/kimono/"
       }
     ],
-    "memory": "Geschichte merken: 1869 – 1997 – 2008 – 2019."
+    "memory": "Seit 1868 starke Modernisierung; Traditionen bleiben."
   },
   {
-    "id": "g2-ainu-religion",
+    "id": "g2-japan-kleidung-geschichte-plakat",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Religion der Ainu",
-    "summary": "Kamuy, Natur und Zeremonien – leicht verständlich.",
+    "title": "Kleidung und Geschichte – PLAKAT",
+    "summary": "Diese kurzen Texte kannst du auf dein Plakat schreiben.",
     "sections": [
       {
-        "heading": "Was sind Kamuy?",
-        "text": "In der traditionellen Religion gibt es mächtige Geistwesen oder Gottheiten. Sie heißen Kamuy und sind mit Tieren und Naturkräften verbunden."
+        "heading": "Traditionelle Kleidung",
+        "text": "Kimono: Gewand mit Gürtel (Obi). Yukata: leichter Sommerkimono. Geta: Holzsandalen."
       },
       {
-        "heading": "Wichtige Naturkräfte",
-        "text": "Der Bär und das Feuer hatten eine besondere Bedeutung. Auch Wasser, Pflanzen und Berge waren wichtig."
+        "heading": "1603–1868: Edo-Zeit",
+        "text": "Shogune regieren. Samurai sind ein wichtiger Kriegerstand. Städte und Handel wachsen."
       },
       {
-        "heading": "Inaw",
-        "text": "Inaw sind besonders geschnitzte Holzstäbe. Sie wurden bei religiösen Zeremonien benutzt."
+        "heading": "Ab 1868: Modernisierung",
+        "text": "Neue Industrie, Eisenbahnen und Schulen. Die Vorrechte der Samurai enden."
       },
       {
-        "heading": "Iyomante",
-        "text": "Iyomante heißt eine traditionelle Zeremonie, bei der ein Kamuy geehrt und sein Geist symbolisch zurückgesandt wurde."
+        "heading": "1945–1947",
+        "text": "Ende des Zweiten Weltkriegs, Wiederaufbau und neue Verfassung."
       },
       {
-        "heading": "Früher und heute: Religion",
-        "text": "Früher gehörte der Glaube an Kamuy für viele Ainu zum täglichen Leben. Heute glauben nicht alle Ainu das Gleiche. Einige pflegen traditionelle Gebete und Zeremonien, andere haben einen anderen Glauben oder sind nicht religiös."
+        "heading": "Japan heute",
+        "text": "Moderne Kleidung, Autos, Elektronik und schnelle Züge. Kimono und Yukata bleiben Teil der Kultur."
+      },
+      {
+        "heading": "Bilder und Gestaltung",
+        "text": "Zeichne einen Zeitstrahl. Bilder: Kimono, Yukata, Samurai, Eisenbahn oder Shinkansen. Beschrifte jedes Bild."
       }
     ],
-    "memory": "Kamuy = Geistwesen/Gottheiten. Inaw = besondere Holzstäbe."
+    "memory": "Nutze große Überschriften, kurze Texte und passende Bilder."
   },
   {
-    "id": "g2-ainu-traditionen",
+    "id": "g2-japan-kleidung-geschichte-vortrag",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Traditionen und Bräuche",
-    "summary": "Tänze, Erzählungen und Handwerk.",
+    "title": "Kleidung und Geschichte – VORTRAG",
+    "summary": "Diesen Text kannst du laut üben und beim Vortrag erzählen.",
     "sections": [
       {
-        "heading": "Tänze",
-        "text": "Bei Festen und Zeremonien tanzen Menschen traditionelle Tänze. Manche Tänze ahmen Tierbewegungen nach."
+        "heading": "Einleitung",
+        "text": "Ich stelle euch die traditionelle Kleidung und die geschichtliche Entwicklung Japans vor. Dabei zeige ich, wie sich das Land verändert hat und was bis heute erhalten geblieben ist."
       },
       {
-        "heading": "UNESCO 2009",
-        "text": "Seit 2009 gehören die traditionellen Ainu-Tänze zum immateriellen Kulturerbe der UNESCO."
+        "heading": "Kleidung",
+        "text": "Ein bekanntes Gewand ist der Kimono. Er hat weite Ärmel und wird mit dem Obi, einem Stoffgürtel, gebunden. Der Yukata ist eine leichtere Variante für den Sommer. Früher war traditionelle Kleidung im Alltag verbreiteter. Heute wird sie oft zu besonderen Anlässen getragen."
       },
       {
-        "heading": "Yukar",
-        "text": "Yukar sind lange, oft gesungene Geschichten, zum Beispiel über Helden."
+        "heading": "Samurai und Edo-Zeit",
+        "text": "Japan hatte zwar Kaiser, aber lange Zeit regierten häufig Shogune. Samurai gehörten zum Kriegerstand. In der Edo-Zeit von 1603 bis 1868 wuchsen die Städte und der Handel. Der Kontakt zu anderen Ländern war eingeschränkt."
       },
       {
-        "heading": "Handwerk",
-        "text": "Die Ainu sind für Holzschnitzerei, Weben und schöne Stickereien bekannt."
+        "heading": "Modernisierung",
+        "text": "1868 begann die Meiji-Zeit. Die Herrschaft der Shogune endete. Japan baute Fabriken, Eisenbahnen und Schulen aus. Westliche Kleidung verbreitete sich und die Samurai verloren ihre besonderen Vorrechte."
       },
       {
-        "heading": "Früher und heute: Bräuche",
-        "text": "Früher lernten Kinder viele Geschichten, Lieder und Tänze in ihren Familien. Heute helfen auch Kulturzentren, Schulen, Künstler und das Internet dabei, diese Traditionen bekannt zu machen. Im Jahr 2020 eröffnete auf Hokkaidō das nationale Ainu-Museum Upopoy."
+        "heading": "Wiederaufbau",
+        "text": "Japan nahm am Zweiten Weltkrieg teil und kapitulierte 1945. Viele Städte waren zerstört. Das Land wurde wieder aufgebaut und erhielt 1947 eine neue Verfassung."
+      },
+      {
+        "heading": "Heute und Schluss",
+        "text": "Heute ist Japan für seine Industrie, Technik und schnellen Züge bekannt. Die meisten Menschen tragen moderne Kleidung, aber Kimono und Yukata sieht man weiterhin bei Festen. Japan hat sich also stark verändert und gleichzeitig Traditionen bewahrt."
       }
     ],
-    "memory": "Traditionen merken: Tänze – Yukar – Schnitzereien – UNESCO 2009."
+    "memory": "Sprich langsam, schaue zur Klasse und zeige auf passende Bilder."
   },
   {
-    "id": "g2-ainu-frueher-heute",
+    "id": "g2-japan-religion-wissen",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "lesson",
     "type": "lesson",
-    "title": "Früher und heute – Was hat sich verändert?",
-    "summary": "Für das Plakat: Wie leben die Ainu heute und welche Traditionen bleiben?",
+    "title": "Religion – Hintergrundwissen",
+    "summary": "Hier findest du Informationen für deine Präsentation.",
     "sections": [
       {
-        "heading": "Das Wichtigste",
-        "text": "Die Ainu sind nicht nur ein Volk aus der Vergangenheit. Sie leben auch heute in Japan. Viele nutzen Handys, Computer und andere moderne Dinge. Manche bewahren gleichzeitig ihre Traditionen."
+        "heading": "Überblick",
+        "text": "Shintoismus und Buddhismus prägen Japan seit vielen Jahrhunderten. Sie sind unterschiedliche religiöse Traditionen, haben sich aber beeinflusst. Viele Menschen nehmen an Bräuchen beider teil. Andere haben eine andere Religion oder sind nicht religiös."
       },
       {
-        "heading": "Essen und Musik",
-        "text": "Früher: Lachs fangen, sammeln, Ohaw kochen und traditionelle Lieder singen. Heute: auch Supermarkt-Essen und moderne Musik; Ohaw, Mukkuri und Tonkori gibt es weiterhin."
+        "heading": "Shintoismus",
+        "text": "Shinto entstand aus religiösen Traditionen Japans. Kami sind heilige Wesen oder Kräfte, die zum Beispiel mit Bergen, Bäumen, Wasserfällen oder besonderen Personen verbunden sein können. Reinheit, Dankbarkeit und Respekt spielen in vielen Bräuchen eine wichtige Rolle."
       },
       {
-        "heading": "Kleidung und Geschichte",
-        "text": "Früher: selbst gemachte Kleidung aus Baumfasern, Fell und Baumwolle. Heute: oft moderne Alltagskleidung; traditionelle Muster und Kleidung werden bei Festen und im Kunsthandwerk weitergegeben."
+        "heading": "Schreine",
+        "text": "Shinto-Schreine sind religiöse Orte. Ein Torii markiert oft den Eingang zum heiligen Bereich. Besucher reinigen an manchen Schreinen symbolisch ihre Hände und ihren Mund. Manche beten oder hängen kleine Holztafeln mit Wünschen auf. Diese heißen Ema."
       },
       {
-        "heading": "Religion",
-        "text": "Früher: Der Glaube an Kamuy war im täglichen Leben wichtig. Heute: Ainu haben unterschiedliche Glaubensvorstellungen. Manche pflegen weiterhin traditionelle Zeremonien."
+        "heading": "Buddhismus",
+        "text": "Der Buddhismus entstand in Indien und gelangte über andere Teile Asiens etwa im 6. Jahrhundert nach Japan. Er geht auf die Lehren Buddhas zurück. Wichtige Themen sind der Umgang mit Leid, Mitgefühl und geistige Entwicklung. In Japan gibt es verschiedene buddhistische Schulen, darunter Zen."
       },
       {
-        "heading": "Traditionen und Bräuche",
-        "text": "Früher: Geschichten und Tänze wurden von Generation zu Generation weitergegeben. Heute: Das geschieht auch durch Museen, Kulturzentren und Aufführungen. Die traditionellen Tänze gehören seit 2009 zum UNESCO-Kulturerbe."
+        "heading": "Tempel",
+        "text": "Buddhistische Tempel sind Orte für religiöse Handlungen, Gebete und teilweise Meditation. Dort findet man häufig Buddha-Statuen und Weihrauch. Buddhistische Traditionen spielen auch bei vielen Beerdigungen und Gedenkfeiern eine Rolle. Ein bekannter großer Buddha steht in Kamakura."
       },
       {
-        "heading": "Was wurde übernommen?",
-        "text": "Zum Beispiel moderne Kleidung, Schule, Handys, Verkehrsmittel und neue Berufe. Die Ainu entscheiden selbst, welche Traditionen sie leben und weitergeben."
+        "heading": "Früher und heute",
+        "text": "Shinto und Buddhismus waren lange eng verbunden. Ab 1868 trennte die Regierung beide stärker und förderte staatliche Shinto-Rituale. Nach dem Zweiten Weltkrieg wurden Staat und Religion getrennt. Die Verfassung schützt die Religionsfreiheit. Heute besuchen manche Menschen zum Neujahr einen Schrein oder Tempel, ohne im Alltag besonders religiös zu sein."
       },
       {
-        "heading": "Was kann auf das Plakat?",
-        "text": "Für jedes der vier Themen je zwei kurze Sätze: 'Früher ...' und 'Heute ...'. Dazu je ein Bild. Am Schluss: 'Modern leben und Traditionen bewahren – beides geht.'"
+        "heading": "Quellen",
+        "text": "https://web-japan.org/kidsweb/explore/culture/q6.html | https://www.japan.travel/de/de/japan-reise-blog/japanischer-tempel-oder-schrein-unterschied/"
       }
     ],
-    "memory": "Merke: Moderne Technik und eigene Traditionen schließen sich nicht aus."
+    "memory": "Shinto: Kami und Schreine. Buddhismus: Buddha und Tempel."
   },
   {
-    "id": "g2-ainu-karte-lebensraum",
+    "id": "g2-japan-religion-plakat",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Religion – PLAKAT",
+    "summary": "Diese kurzen Texte kannst du auf dein Plakat schreiben.",
+    "sections": [
+      {
+        "heading": "Shintoismus",
+        "text": "Entstand in Japan. Kami: heilige Wesen oder Kräfte. Religiöser Ort: Schrein mit Torii."
+      },
+      {
+        "heading": "Buddhismus",
+        "text": "Kam etwa im 6. Jahrhundert nach Japan. Lehren Buddhas: Mitgefühl und Umgang mit Leid. Religiöser Ort: Tempel."
+      },
+      {
+        "heading": "Religiöse Bräuche",
+        "text": "Schreinbesuche, Wünsche auf Ema-Holztafeln, Gebete, Meditation und Gedenkfeiern."
+      },
+      {
+        "heading": "Früher und heute",
+        "text": "Beide Religionen haben eine lange Geschichte. Heute gilt Religionsfreiheit. Menschen glauben unterschiedlich."
+      },
+      {
+        "heading": "Bilder",
+        "text": "Torii, Shinto-Schrein, buddhistischer Tempel, Buddha-Statue und Ema-Holztafeln. Stelle beide Religionen nebeneinander dar."
+      }
+    ],
+    "memory": "Nutze große Überschriften, kurze Texte und passende Bilder."
+  },
+  {
+    "id": "g2-japan-religion-vortrag",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Religion – VORTRAG",
+    "summary": "Diesen Text kannst du laut üben und beim Vortrag erzählen.",
+    "sections": [
+      {
+        "heading": "Einleitung",
+        "text": "Ich erkläre euch zwei religiöse Traditionen, die Japan besonders geprägt haben: Shintoismus und Buddhismus."
+      },
+      {
+        "heading": "Shinto",
+        "text": "Shinto entstand in Japan. Im Mittelpunkt stehen Kami. Das sind heilige Wesen oder Kräfte, die zum Beispiel mit der Natur verbunden sein können. Viele Schreine erkennt man an einem Torii, einem traditionellen Tor."
+      },
+      {
+        "heading": "Brauch am Schrein",
+        "text": "An manchen Schreinen reinigen Menschen zuerst symbolisch ihre Hände und ihren Mund. Danach beten sie oder schreiben Wünsche auf kleine Holztafeln, die Ema heißen."
+      },
+      {
+        "heading": "Buddhismus",
+        "text": "Der Buddhismus entstand in Indien und kam etwa im 6. Jahrhundert nach Japan. Er beschäftigt sich unter anderem mit Mitgefühl und dem Umgang mit Leid. Buddhistische Tempel erkennt man häufig an Buddha-Statuen. Manche Menschen meditieren dort."
+      },
+      {
+        "heading": "Verbindung und Geschichte",
+        "text": "Beide religiösen Traditionen beeinflussten sich lange gegenseitig. Ab 1868 wurden sie durch die Regierung stärker getrennt. Heute sind Staat und Religion getrennt und jeder darf selbst entscheiden, woran er glaubt."
+      },
+      {
+        "heading": "Schluss",
+        "text": "Viele Menschen nehmen an Bräuchen beider Traditionen teil, zum Beispiel beim Neujahrsbesuch oder beim Gedenken an Verstorbene. Aber nicht alle Japaner sind religiös oder glauben dasselbe."
+      }
+    ],
+    "memory": "Sprich langsam, schaue zur Klasse und zeige auf passende Bilder."
+  },
+  {
+    "id": "g2-japan-traditionen-wissen",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Traditionen und Bräuche – Hintergrundwissen",
+    "summary": "Hier findest du Informationen für deine Präsentation.",
+    "sections": [
+      {
+        "heading": "Hanami",
+        "text": "Hanami bedeutet Blütenbetrachtung. Besonders bekannt ist das Betrachten der Kirschblüten, Sakura. Die Blütezeit ist je nach Region unterschiedlich. Viele Menschen treffen sich in Parks, machen ein Picknick oder fotografieren die Bäume. Kirschblüten können an die Vergänglichkeit erinnern, weil sie nur kurze Zeit blühen."
+      },
+      {
+        "heading": "Neujahr",
+        "text": "Neujahr ist eines der wichtigsten Feste. Viele Familien reinigen vorher das Haus, verbringen Zeit miteinander und essen besondere Gerichte, die Osechi genannt werden. Manche besuchen beim ersten Schrein- oder Tempelbesuch des Jahres (Hatsumode) einen religiösen Ort und wünschen sich Glück. Kinder bekommen in manchen Familien Geldgeschenke."
+      },
+      {
+        "heading": "Obon",
+        "text": "Obon hat buddhistische Wurzeln. Familien erinnern sich an verstorbene Angehörige und Vorfahren. Manche besuchen Gräber, andere nehmen an Bon-Odori-Tänzen teil. Je nach Region findet Obon im Juli oder August statt."
+      },
+      {
+        "heading": "Matsuri und Kindertag",
+        "text": "Matsuri sind Feste, die häufig mit Schreinen, Tempeln oder Jahreszeiten verbunden sind. Je nach Ort gibt es Umzüge, tragbare Schreine, Musik und Essensstände. Feuerwerksfeste sind im Sommer beliebt. Am Kindertag am 5. Mai werden unter anderem Karpfenfahnen (Koinobori) aufgehängt."
+      },
+      {
+        "heading": "Teezeremonie",
+        "text": "Bei einer traditionellen Teezeremonie wird Matcha, fein gemahlener grüner Tee, mit heißem Wasser und einem Bambusbesen zubereitet. Bewegungen und Umgang mit den Gästen folgen bestimmten Regeln. Die Zeremonie betont Aufmerksamkeit, Respekt und Gastfreundschaft."
+      },
+      {
+        "heading": "Früher und heute",
+        "text": "Viele Bräuche werden seit langer Zeit weitergegeben. Heute verändern sie sich auch: Bei manchen Festen gibt es moderne Musik, Fotos werden mit dem Handy gemacht und Veranstaltungen werden im Internet angekündigt. Nicht alle Menschen feiern jeden Brauch."
+      },
+      {
+        "heading": "Quellen",
+        "text": "https://www.japan.travel/de/de/japanische-kultur/ | https://www.japan.travel/de/de/guide/teezeremonie/ | https://web-japan.org/kidsweb/manga/0708/index.html"
+      }
+    ],
+    "memory": "Hanami, Neujahr, Obon, Matsuri, Teezeremonie."
+  },
+  {
+    "id": "g2-japan-traditionen-plakat",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Traditionen und Bräuche – PLAKAT",
+    "summary": "Diese kurzen Texte kannst du auf dein Plakat schreiben.",
+    "sections": [
+      {
+        "heading": "Frühling: Hanami",
+        "text": "Kirschblüten anschauen, gemeinsam Zeit verbringen."
+      },
+      {
+        "heading": "Neujahr",
+        "text": "Familienfest, besondere Gerichte und erster Schrein- oder Tempelbesuch."
+      },
+      {
+        "heading": "Sommer: Obon und Matsuri",
+        "text": "An Verstorbene erinnern, traditionelle Tänze, Umzüge und Feststände."
+      },
+      {
+        "heading": "Kindertag: 5. Mai",
+        "text": "Karpfenfahnen stehen unter anderem für Kraft und gesundes Aufwachsen."
+      },
+      {
+        "heading": "Teezeremonie",
+        "text": "Matcha nach bestimmten Regeln zubereiten. Respekt und Gastfreundschaft."
+      },
+      {
+        "heading": "Früher und heute",
+        "text": "Alte Bräuche bleiben erhalten. Moderne Musik und Technik kommen hinzu."
+      },
+      {
+        "heading": "Bilder",
+        "text": "Kirschblüten, Neujahrsessen, Bon-Tanz, Karpfenfahnen und Matcha. Ordne die Feste nach Jahreszeiten."
+      }
+    ],
+    "memory": "Nutze große Überschriften, kurze Texte und passende Bilder."
+  },
+  {
+    "id": "g2-japan-traditionen-vortrag",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Traditionen und Bräuche – VORTRAG",
+    "summary": "Diesen Text kannst du laut üben und beim Vortrag erzählen.",
+    "sections": [
+      {
+        "heading": "Einleitung",
+        "text": "Ich stelle euch einige Traditionen und Bräuche aus Japan vor. Viele werden bis heute gepflegt, haben sich aber auch verändert."
+      },
+      {
+        "heading": "Hanami",
+        "text": "Im Frühling blühen die Kirschbäume. Viele Menschen treffen sich in Parks und betrachten die Blüten. Sie machen Picknicks oder Fotos. Weil die Blüten nur kurz zu sehen sind, erinnern sie auch daran, dass schöne Dinge vergänglich sind."
+      },
+      {
+        "heading": "Neujahr",
+        "text": "Neujahr ist ein wichtiges Familienfest. Viele Menschen bereiten besondere Speisen vor und wünschen sich ein glückliches neues Jahr. Manche besuchen einen Schrein oder Tempel."
+      },
+      {
+        "heading": "Obon und Matsuri",
+        "text": "Bei Obon erinnern sich Familien an verstorbene Angehörige. Je nach Region findet das Fest im Juli oder August statt. Bei manchen Festen gibt es traditionelle Tänze, Umzüge, Musik und Essensstände."
+      },
+      {
+        "heading": "Kindertag und Teezeremonie",
+        "text": "Am 5. Mai ist Kindertag. Man sieht Karpfenfahnen, die unter anderem für Kraft stehen. Eine weitere Tradition ist die Teezeremonie. Matcha wird dabei nach bestimmten Regeln zubereitet und den Gästen gereicht."
+      },
+      {
+        "heading": "Heute und Schluss",
+        "text": "Viele dieser Bräuche gibt es noch heute. Gleichzeitig nutzen Menschen Handys, hören moderne Musik und teilen Fotos im Internet. Japanische Traditionen sind also nicht verschwunden, sondern werden auf unterschiedliche Weise weitergelebt."
+      }
+    ],
+    "memory": "Sprich langsam, schaue zur Klasse und zeige auf passende Bilder."
+  },
+  {
+    "id": "g2-japan-karte-0",
+    "subject": "gsel2",
+    "topic": "Japan",
     "kind": "practice",
     "type": "flashcard",
-    "title": "Lernkarte: lebensraum",
-    "question": "Wo leben die Ainu vor allem?",
-    "answer": "Auf Hokkaidō im Norden Japans."
+    "title": "Lernkarte: Lage",
+    "question": "Wo liegt Japan?",
+    "answer": "Ostasien"
   },
   {
-    "id": "g2-ainu-karte-indigen",
+    "id": "g2-japan-uebung-0",
     "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: indigen",
-    "question": "Was bedeutet indigen?",
-    "answer": "Die Vorfahren eines Volkes lebten bereits seit langer Zeit in einer Region."
-  },
-  {
-    "id": "g2-ainu-karte-essen",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: essen",
-    "question": "Welche drei Lebensmittel waren früher wichtig?",
-    "answer": "Lachs, Hirschfleisch und Beeren bzw. Wildpflanzen."
-  },
-  {
-    "id": "g2-ainu-karte-ohaw",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: ohaw",
-    "question": "Was ist Ohaw?",
-    "answer": "Eine traditionelle Suppe, zum Beispiel mit Fisch oder Fleisch und Gemüse."
-  },
-  {
-    "id": "g2-ainu-karte-mukkuri",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: mukkuri",
-    "question": "Was ist eine Mukkuri?",
-    "answer": "Eine kleine Maultrommel, meist aus Bambus."
-  },
-  {
-    "id": "g2-ainu-karte-tonkori",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: tonkori",
-    "question": "Was ist eine Tonkori?",
-    "answer": "Ein langes Saiteninstrument mit meist fünf Saiten."
-  },
-  {
-    "id": "g2-ainu-karte-kleidung",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: kleidung",
-    "question": "Woraus machten die Ainu früher Kleidung?",
-    "answer": "Zum Beispiel aus Baumfasern, Tierfellen oder gehandelter Baumwolle."
-  },
-  {
-    "id": "g2-ainu-karte-geschichte",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: geschichte",
-    "question": "Was passierte auf Hokkaidō ab 1869?",
-    "answer": "Stärkere japanische Besiedlung; viele Ainu verloren Land und Rechte."
-  },
-  {
-    "id": "g2-ainu-karte-anerkennung",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: anerkennung",
-    "question": "Wann wurden die Ainu im japanischen Parlament als indigenes Volk anerkannt?",
-    "answer": "2008. Ein Gesetz von 2019 schrieb dies ausdrücklich fest."
-  },
-  {
-    "id": "g2-ainu-karte-kamuy",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: kamuy",
-    "question": "Was sind Kamuy?",
-    "answer": "Mächtige Geistwesen oder Gottheiten der traditionellen Ainu-Vorstellungen."
-  },
-  {
-    "id": "g2-ainu-karte-inaw",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: inaw",
-    "question": "Was sind Inaw?",
-    "answer": "Besonders bearbeitete Holzstäbe für religiöse Zeremonien."
-  },
-  {
-    "id": "g2-ainu-karte-yukar",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: yukar",
-    "question": "Was sind Yukar?",
-    "answer": "Lange, oft gesungene Geschichten."
-  },
-  {
-    "id": "g2-ainu-karte-unesco",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: unesco",
-    "question": "Was wurde 2009 UNESCO-Kulturerbe?",
-    "answer": "Die traditionellen Ainu-Tänze."
-  },
-  {
-    "id": "g2-ainu-uebung-1",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "practice",
     "type": "mcq",
-    "title": "Übung: Ort der Ainu",
-    "question": "Wo leben die Ainu vor allem?",
+    "title": "Übung: Lage",
+    "question": "Wo liegt Japan?",
     "options": [
-      "In Nordjapan auf Hokkaidō",
-      "In Südamerika",
-      "In Australien",
-      "Auf Island"
+      "Ostasien",
+      "Südamerika",
+      "Nordeuropa",
+      "Afrika"
     ],
     "correct": 0
   },
   {
-    "id": "g2-ainu-uebung-2",
+    "id": "g2-japan-test-0",
     "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Traditionelles Essen",
-    "question": "Welcher Fisch war für die Ainu besonders wichtig?",
-    "options": [
-      "Hering",
-      "Lachs",
-      "Thunfisch",
-      "Kabeljau"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-3",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Gericht",
-    "question": "Was ist Ohaw?",
-    "options": [
-      "Ein Tanz",
-      "Ein Fest",
-      "Eine Suppe",
-      "Ein Boot"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "g2-ainu-uebung-4",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Instrument",
-    "question": "Was ist eine Mukkuri?",
-    "options": [
-      "Eine Maultrommel",
-      "Eine Trompete",
-      "Eine Flöte",
-      "Eine Glocke"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-uebung-5",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Saiten",
-    "question": "Wie viele Saiten hat die Tonkori meistens?",
-    "options": [
-      "Zwei",
-      "Drei",
-      "Fünf",
-      "Zwölf"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "g2-ainu-uebung-6",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Kleidung",
-    "question": "Welche Materialien nutzten die Ainu traditionell?",
-    "options": [
-      "Nur Plastik",
-      "Baumfasern und Tierfelle",
-      "Nur Metall",
-      "Papier aus Schulheften"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-7",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Geschichte",
-    "question": "Was nahm ab 1869 auf Hokkaidō zu?",
-    "options": [
-      "Japanische Besiedlung",
-      "Vulkanausbrüche",
-      "Ritterturniere",
-      "Weltraumflüge"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-uebung-8",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Anerkennung",
-    "question": "In welchem Jahr erkannte das japanische Parlament die Ainu als indigenes Volk an?",
-    "options": [
-      "1899",
-      "1997",
-      "2008",
-      "2019"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "g2-ainu-uebung-9",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Glauben",
-    "question": "Was sind Kamuy?",
-    "options": [
-      "Fischernetze",
-      "Geistwesen oder Gottheiten",
-      "Nudelgerichte",
-      "Boote"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-10",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Ritualgegenstände",
-    "question": "Was sind Inaw?",
-    "options": [
-      "Religiöse Holzstäbe",
-      "Musikinstrumente",
-      "Fischgerichte",
-      "Hüte"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-uebung-11",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Geschichten",
-    "question": "Was sind Yukar?",
-    "options": [
-      "Waffen",
-      "Lange gesungene Geschichten",
-      "Schuhe",
-      "Berge"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-12",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: UNESCO",
-    "question": "Was wurde 2009 zum UNESCO-Kulturerbe erklärt?",
-    "options": [
-      "Die gesamte Insel Hokkaidō",
-      "Traditionelle Ainu-Tänze",
-      "Alle Ainu-Kleidungsstücke",
-      "Alle Häuser Japans"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-test-1",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "quiz",
     "type": "mcq",
     "title": "Test: Lage",
-    "question": "Die Ainu leben vor allem auf ...",
+    "question": "Wo liegt Japan?",
     "options": [
-      "Hokkaidō",
-      "Madagaskar",
-      "Grönland",
-      "Sizilien"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-2",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Ernährung",
-    "question": "Was gehört zur traditionellen Ernährung der Ainu?",
-    "options": [
-      "Lachs und gesammelte Pflanzen",
-      "Nur Brot",
-      "Nur Schokolade",
-      "Nur Nudeln"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-3",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Ohaw",
-    "question": "Ohaw ist ...",
-    "options": [
-      "ein Holzstab",
-      "eine Suppe",
-      "ein besonderer Hut",
-      "ein Tanz"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-test-4",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Musik",
-    "question": "Was ist die Tonkori?",
-    "options": [
-      "Eine Trommel",
-      "Ein Saiteninstrument",
-      "Ein Horn",
-      "Eine Pfeife"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-test-5",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Naturmaterial",
-    "question": "Was passt zur traditionellen Ainu-Kleidung?",
-    "options": [
-      "Fasern aus Baumrinde",
-      "Kunststofffolien",
-      "Raumanzüge",
-      "Metallplatten"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-6",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Geschichte",
-    "question": "Wofür steht das Jahr 1997?",
-    "options": [
-      "Gesetz zur Förderung der Ainu-Kultur",
-      "Ainu-Tänze werden UNESCO-Kulturerbe",
-      "Start der japanischen Besiedlung",
-      "Gesetzliche Anerkennung als indigenes Volk"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-7",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Geschichte",
-    "question": "Wofür steht 2019?",
-    "options": [
-      "Erfindung der Mukkuri",
-      "Gesetzliche Anerkennung als indigenes Volk",
-      "Erfindung der Tonkori",
-      "Gründung der Insel Hokkaidō"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-test-8",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Religion",
-    "question": "Ein Kamuy ist in der traditionellen Religion ...",
-    "options": [
-      "ein Geistwesen oder eine Gottheit",
-      "eine Suppe",
-      "ein Musikinstrument",
-      "ein Kleidungsstück"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-9",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Religion",
-    "question": "Wozu wurden Inaw genutzt?",
-    "options": [
-      "Zu religiösen Zeremonien",
-      "Als Regenschirme",
-      "Als Fischernetze",
-      "Zum Schreiben"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-10",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Bräuche",
-    "question": "Was sind Yukar?",
-    "options": [
-      "Gesungene Erzählungen",
-      "Fischarten",
-      "Bauernhöfe",
-      "Muscheln"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-11",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Tanz",
-    "question": "Was zeichnet manche Ainu-Tänze aus?",
-    "options": [
-      "Sie ahmen Tiere nach",
-      "Sie werden nur allein getanzt",
-      "Sie benutzen immer Klaviere",
-      "Sie haben nie Gesang"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-12",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Gegenwart",
-    "question": "Welche Aussage ist richtig?",
-    "options": [
-      "Die Ainu gibt es nicht mehr",
-      "Alle Ainu leben exakt wie vor 300 Jahren",
-      "Die Ainu leben auch heute und pflegen ihre Kultur",
-      "Alle Ainu leben auf einem einzigen Dorfplatz"
+      "Südamerika",
+      "Nordeuropa",
+      "Ostasien",
+      "Afrika"
     ],
     "correct": 2
   },
   {
-    "id": "g2-ainu-karte-essen-heute",
+    "id": "g2-japan-karte-1",
     "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "practice",
     "type": "flashcard",
-    "title": "Lernkarte: Früher und heute",
-    "question": "Was ist bei der Ernährung der Ainu heute anders?",
-    "answer": "Viele kaufen Lebensmittel im Supermarkt. Traditionelle Gerichte wie Ohaw werden weiter gekocht."
+    "title": "Lernkarte: Hauptstadt",
+    "question": "Wie heißt die Hauptstadt?",
+    "answer": "Tokio"
   },
   {
-    "id": "g2-ainu-karte-musik-heute",
+    "id": "g2-japan-uebung-1",
     "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: Früher und heute",
-    "question": "Gibt es die Musik der Ainu heute noch?",
-    "answer": "Ja. Manche spielen Mukkuri oder Tonkori und verbinden alte Klänge mit neuer Musik."
-  },
-  {
-    "id": "g2-ainu-karte-kleidung-heute",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: Früher und heute",
-    "question": "Welche Kleidung tragen Ainu heute?",
-    "answer": "Im Alltag oft moderne Kleidung. Traditionelle Kleidung wird zum Beispiel bei Festen getragen."
-  },
-  {
-    "id": "g2-ainu-karte-glauben-heute",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: Früher und heute",
-    "question": "Glauben alle Ainu heute das Gleiche?",
-    "answer": "Nein. Es gibt unterschiedliche Glaubensvorstellungen; manche halten traditionelle Zeremonien ab."
-  },
-  {
-    "id": "g2-ainu-karte-moderne",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "flashcard",
-    "title": "Lernkarte: Früher und heute",
-    "question": "Was bedeutet 'Tradition und Moderne' bei den Ainu?",
-    "answer": "Sie können moderne Technik nutzen und trotzdem Sprache, Musik oder Bräuche bewahren."
-  },
-  {
-    "id": "g2-ainu-uebung-heute-essen",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "practice",
     "type": "mcq",
-    "title": "Übung: Essen heute",
+    "title": "Übung: Hauptstadt",
+    "question": "Wie heißt die Hauptstadt?",
+    "options": [
+      "Peking",
+      "Tokio",
+      "Seoul",
+      "Berlin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-test-1",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Hauptstadt",
+    "question": "Wie heißt die Hauptstadt?",
+    "options": [
+      "Peking",
+      "Seoul",
+      "Berlin",
+      "Tokio"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-karte-2",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Sushi",
+    "question": "Was gehört zu Sushi?",
+    "answer": "Mit Essig gewürzter Reis"
+  },
+  {
+    "id": "g2-japan-uebung-2",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Sushi",
+    "question": "Was gehört zu Sushi?",
+    "options": [
+      "Immer roher Fisch",
+      "Nur Nudeln",
+      "Mit Essig gewürzter Reis",
+      "Nur Brot"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-test-2",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Sushi",
+    "question": "Was gehört zu Sushi?",
+    "options": [
+      "Mit Essig gewürzter Reis",
+      "Immer roher Fisch",
+      "Nur Nudeln",
+      "Nur Brot"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-karte-3",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Ramen",
+    "question": "Was ist Ramen?",
+    "answer": "Nudelsuppe"
+  },
+  {
+    "id": "g2-japan-uebung-3",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Ramen",
+    "question": "Was ist Ramen?",
+    "options": [
+      "Gürtel",
+      "Trommel",
+      "Tanz",
+      "Nudelsuppe"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-test-3",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Ramen",
+    "question": "Was ist Ramen?",
+    "options": [
+      "Gürtel",
+      "Nudelsuppe",
+      "Trommel",
+      "Tanz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-karte-4",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Taiko",
+    "question": "Was sind Taiko?",
+    "answer": "Trommeln"
+  },
+  {
+    "id": "g2-japan-uebung-4",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Taiko",
+    "question": "Was sind Taiko?",
+    "options": [
+      "Trommeln",
+      "Schuhe",
+      "Züge",
+      "Tempel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-test-4",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Taiko",
+    "question": "Was sind Taiko?",
+    "options": [
+      "Schuhe",
+      "Züge",
+      "Trommeln",
+      "Tempel"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-karte-5",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Shamisen",
+    "question": "Wie viele Saiten hat die Shamisen?",
+    "answer": "Drei"
+  },
+  {
+    "id": "g2-japan-uebung-5",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Shamisen",
+    "question": "Wie viele Saiten hat die Shamisen?",
+    "options": [
+      "Zwei",
+      "Drei",
+      "Sieben",
+      "Keine"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-test-5",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Shamisen",
+    "question": "Wie viele Saiten hat die Shamisen?",
+    "options": [
+      "Zwei",
+      "Sieben",
+      "Keine",
+      "Drei"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-karte-6",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: J-Pop",
+    "question": "Was bedeutet J-Pop?",
+    "answer": "Japanische Popmusik"
+  },
+  {
+    "id": "g2-japan-uebung-6",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: J-Pop",
+    "question": "Was bedeutet J-Pop?",
+    "options": [
+      "Ein Tempel",
+      "Ein Fest",
+      "Japanische Popmusik",
+      "Eine Suppe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-test-6",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: J-Pop",
+    "question": "Was bedeutet J-Pop?",
+    "options": [
+      "Japanische Popmusik",
+      "Ein Tempel",
+      "Ein Fest",
+      "Eine Suppe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-karte-7",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Kimono",
+    "question": "Was ist ein Kimono?",
+    "answer": "Ein traditionelles Gewand"
+  },
+  {
+    "id": "g2-japan-uebung-7",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Kimono",
+    "question": "Was ist ein Kimono?",
+    "options": [
+      "Ein Instrument",
+      "Ein Krieger",
+      "Ein Gericht",
+      "Ein traditionelles Gewand"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-test-7",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Kimono",
+    "question": "Was ist ein Kimono?",
+    "options": [
+      "Ein Instrument",
+      "Ein traditionelles Gewand",
+      "Ein Krieger",
+      "Ein Gericht"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-karte-8",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Yukata",
+    "question": "Was ist ein Yukata?",
+    "answer": "Ein leichter Kimono"
+  },
+  {
+    "id": "g2-japan-uebung-8",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Yukata",
+    "question": "Was ist ein Yukata?",
+    "options": [
+      "Ein leichter Kimono",
+      "Eine Trommel",
+      "Ein Baum",
+      "Eine Stadt"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-test-8",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Yukata",
+    "question": "Was ist ein Yukata?",
+    "options": [
+      "Eine Trommel",
+      "Ein Baum",
+      "Ein leichter Kimono",
+      "Eine Stadt"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-karte-9",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Samurai",
+    "question": "Wer waren Samurai?",
+    "answer": "Angehörige des Kriegerstandes"
+  },
+  {
+    "id": "g2-japan-uebung-9",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Samurai",
+    "question": "Wer waren Samurai?",
+    "options": [
+      "Zugführer",
+      "Angehörige des Kriegerstandes",
+      "Eine Musikgruppe",
+      "Eine Nudelsorte"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-test-9",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Samurai",
+    "question": "Wer waren Samurai?",
+    "options": [
+      "Zugführer",
+      "Eine Musikgruppe",
+      "Eine Nudelsorte",
+      "Angehörige des Kriegerstandes"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-karte-10",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Meiji",
+    "question": "Was begann ab 1868?",
+    "answer": "Eine starke Modernisierung"
+  },
+  {
+    "id": "g2-japan-uebung-10",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Meiji",
+    "question": "Was begann ab 1868?",
+    "options": [
+      "Das Ende aller Feste",
+      "Die Erfindung von Reis",
+      "Eine starke Modernisierung",
+      "Der Bau aller Tempel"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-test-10",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Meiji",
+    "question": "Was begann ab 1868?",
+    "options": [
+      "Eine starke Modernisierung",
+      "Das Ende aller Feste",
+      "Die Erfindung von Reis",
+      "Der Bau aller Tempel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-karte-11",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Wiederaufbau",
+    "question": "Wann endete der Zweite Weltkrieg für Japan?",
+    "answer": "1945"
+  },
+  {
+    "id": "g2-japan-uebung-11",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Wiederaufbau",
+    "question": "Wann endete der Zweite Weltkrieg für Japan?",
+    "options": [
+      "1603",
+      "1868",
+      "1964",
+      "1945"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-test-11",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Wiederaufbau",
+    "question": "Wann endete der Zweite Weltkrieg für Japan?",
+    "options": [
+      "1603",
+      "1945",
+      "1868",
+      "1964"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-karte-12",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Religion",
+    "question": "Welche Religionen prägen Japan besonders?",
+    "answer": "Shintoismus und Buddhismus"
+  },
+  {
+    "id": "g2-japan-uebung-12",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Religion",
+    "question": "Welche Religionen prägen Japan besonders?",
+    "options": [
+      "Shintoismus und Buddhismus",
+      "Nur Christentum",
+      "Nur Islam",
+      "Keine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-test-12",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Religion",
+    "question": "Welche Religionen prägen Japan besonders?",
+    "options": [
+      "Nur Christentum",
+      "Nur Islam",
+      "Shintoismus und Buddhismus",
+      "Keine"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-karte-13",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Torii",
+    "question": "Was ist ein Torii?",
+    "answer": "Ein Tor an vielen Shinto-Schreinen"
+  },
+  {
+    "id": "g2-japan-uebung-13",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Torii",
+    "question": "Was ist ein Torii?",
+    "options": [
+      "Eine Suppe",
+      "Ein Tor an vielen Shinto-Schreinen",
+      "Eine Trommel",
+      "Ein Gewand"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-test-13",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Torii",
+    "question": "Was ist ein Torii?",
+    "options": [
+      "Eine Suppe",
+      "Eine Trommel",
+      "Ein Gewand",
+      "Ein Tor an vielen Shinto-Schreinen"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-karte-14",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Buddhismus",
+    "question": "Woher kam der Buddhismus ursprünglich?",
+    "answer": "Indien"
+  },
+  {
+    "id": "g2-japan-uebung-14",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Buddhismus",
+    "question": "Woher kam der Buddhismus ursprünglich?",
+    "options": [
+      "Japan",
+      "Deutschland",
+      "Indien",
+      "Australien"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-test-14",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Buddhismus",
+    "question": "Woher kam der Buddhismus ursprünglich?",
+    "options": [
+      "Indien",
+      "Japan",
+      "Deutschland",
+      "Australien"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-karte-15",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Hanami",
+    "question": "Was betrachten Menschen bei Hanami?",
+    "answer": "Kirschblüten"
+  },
+  {
+    "id": "g2-japan-uebung-15",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Hanami",
+    "question": "Was betrachten Menschen bei Hanami?",
+    "options": [
+      "Schneemänner",
+      "Autos",
+      "Schuhe",
+      "Kirschblüten"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-test-15",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Hanami",
+    "question": "Was betrachten Menschen bei Hanami?",
+    "options": [
+      "Schneemänner",
+      "Kirschblüten",
+      "Autos",
+      "Schuhe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-karte-16",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Obon",
+    "question": "An wen wird bei Obon erinnert?",
+    "answer": "Verstorbene und Vorfahren"
+  },
+  {
+    "id": "g2-japan-uebung-16",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Obon",
+    "question": "An wen wird bei Obon erinnert?",
+    "options": [
+      "Verstorbene und Vorfahren",
+      "Nur Sänger",
+      "Nur Sportler",
+      "Nur Samurai"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "g2-japan-test-16",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Obon",
+    "question": "An wen wird bei Obon erinnert?",
+    "options": [
+      "Nur Sänger",
+      "Nur Sportler",
+      "Verstorbene und Vorfahren",
+      "Nur Samurai"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "g2-japan-karte-17",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Tee",
+    "question": "Welcher Tee gehört zur Teezeremonie?",
+    "answer": "Matcha"
+  },
+  {
+    "id": "g2-japan-uebung-17",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Tee",
+    "question": "Welcher Tee gehört zur Teezeremonie?",
+    "options": [
+      "Kamillentee",
+      "Matcha",
+      "Früchtetee",
+      "Kakao"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "g2-japan-test-17",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Test: Tee",
+    "question": "Welcher Tee gehört zur Teezeremonie?",
+    "options": [
+      "Kamillentee",
+      "Früchtetee",
+      "Kakao",
+      "Matcha"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "g2-japan-karte-18",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Lernkarte: Heute",
+    "question": "Welche Aussage stimmt?",
+    "answer": "Tradition und modernes Leben bestehen nebeneinander"
+  },
+  {
+    "id": "g2-japan-uebung-18",
+    "subject": "gsel2",
+    "topic": "Japan",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Übung: Heute",
     "question": "Welche Aussage stimmt?",
     "options": [
-      "Ainu kaufen heute auch Lebensmittel im Supermarkt.",
-      "Ainu dürfen nie anderes Essen essen.",
-      "Alle Ainu ernähren sich nur von Lachs.",
-      "Ohaw wird heute nicht mehr gekocht."
+      "Alle tragen täglich Kimono",
+      "Niemand hört moderne Musik",
+      "Tradition und modernes Leben bestehen nebeneinander",
+      "Alle glauben genau dasselbe"
     ],
-    "correct": 0
+    "correct": 2
   },
   {
-    "id": "g2-ainu-uebung-heute-kleidung",
+    "id": "g2-japan-test-18",
     "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Kleidung heute",
-    "question": "Wann kann man traditionelle Ainu-Kleidung heute sehen?",
-    "options": [
-      "Nur vor 200 Jahren",
-      "Bei Festen und Kulturveranstaltungen",
-      "Nie mehr",
-      "Nur beim Schwimmen"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-heute-religion",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Glaube heute",
-    "question": "Welche Aussage ist richtig?",
-    "options": [
-      "Alle Ainu glauben genau das Gleiche.",
-      "Es gibt heute unterschiedliche Glaubensvorstellungen.",
-      "Niemand kennt Kamuy mehr.",
-      "Jeder Ainu muss Mönch sein."
-    ],
-    "correct": 1
-  },
-  {
-    "id": "g2-ainu-uebung-heute-bräuche",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "practice",
-    "type": "mcq",
-    "title": "Übung: Bräuche heute",
-    "question": "Wie werden Ainu-Traditionen heute weitergegeben?",
-    "options": [
-      "Durch Familien, Künstler und Kulturzentren",
-      "Gar nicht mehr",
-      "Nur durch Computerspiele",
-      "Nur durch Supermärkte"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-moderne-1",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
+    "topic": "Japan",
     "kind": "quiz",
     "type": "mcq",
-    "title": "Test: Früher und heute",
-    "question": "Was zeigt das Leben der Ainu heute?",
+    "title": "Test: Heute",
+    "question": "Welche Aussage stimmt?",
     "options": [
-      "Moderne Technik und Tradition können zusammengehören.",
-      "Alle leben noch genau wie vor 300 Jahren.",
-      "Traditionen sind immer verboten.",
-      "Handys dürfen nicht benutzt werden."
-    ],
-    "correct": 0
-  },
-  {
-    "id": "g2-ainu-test-moderne-2",
-    "subject": "gsel2",
-    "topic": "Die Ainu",
-    "kind": "quiz",
-    "type": "mcq",
-    "title": "Test: Früher und heute",
-    "question": "Was wurde 2020 auf Hokkaidō eröffnet?",
-    "options": [
-      "Das nationale Ainu-Museum Upopoy",
-      "Die erste Eisenbahn Japans",
-      "Ein neues Königreich",
-      "Das erste Dorf der Ainu"
+      "Tradition und modernes Leben bestehen nebeneinander",
+      "Alle tragen täglich Kimono",
+      "Niemand hört moderne Musik",
+      "Alle glauben genau dasselbe"
     ],
     "correct": 0
   }
 ];
-DEFAULT_CONTENT.push(...AINU_CONTENT);
+DEFAULT_CONTENT.push(...JAPAN_CONTENT);
 
 // Natur: Bio – Ökosysteme, Ökosystem Wald und Arbeitsblatt 12 zu Frühblühern.
 const BIO_OEKOSYSTEM_CONTENT = [
@@ -5368,13 +5721,14 @@ function withCurrentGsel2SomaliaPiracy(items){
     if(at<0)arr.push(structuredClone(item));
     else if(item.id.startsWith("g2-exam-"))arr[at]=structuredClone(item);
   });
-  // Make the new Ainu unit available in existing GSEL 2 classrooms without
-  // changing their older lessons or needing a manual Supabase import.
-  AINU_CONTENT.forEach(item=>{
+  // Replace obsolete Ainu items in existing classrooms; new IDs keep progress separate.
+  for(let n=arr.length-1;n>=0;n--){
+    if(arr[n].id?.startsWith("g2-ainu-"))arr.splice(n,1);
+  }
+  JAPAN_CONTENT.forEach(item=>{
     const at=arr.findIndex(i=>i.id===item.id);
     if(at<0)arr.push(structuredClone(item));
-    // Built-in lesson changes must appear in classes that already loaded an older version.
-    else if(item.kind==="lesson")arr[at]=structuredClone(item);
+    else arr[at]=structuredClone(item);
   });
   return arr
 }
@@ -5414,9 +5768,9 @@ function restoreSomaliaPiracyProgress(){
     for(const item of SOMALIA_PIRACY_CONTENT)if(!state.progress[item.id]&&saved[item.id])state.progress[item.id]=saved[item.id];
   }catch{}
   try{
-    const k=`lerninsel_gsel2_ainu_${studentSession.roomCode}_${studentSession.studentCode}`;
+    const k=`lerninsel_gsel2_japan_${studentSession.roomCode}_${studentSession.studentCode}`;
     const saved=JSON.parse(localStorage.getItem(k)||"{}");
-    for(const item of AINU_CONTENT)if(!state.progress[item.id]&&saved[item.id])state.progress[item.id]=saved[item.id];
+    for(const item of JAPAN_CONTENT)if(!state.progress[item.id]&&saved[item.id])state.progress[item.id]=saved[item.id];
   }catch{}
 }
 function withCurrentSandokan(items){
@@ -5627,9 +5981,9 @@ function saveLocal(){
     const somaliaKey=`lerninsel_gsel2_somalia_piracy_${studentSession.roomCode}_${studentSession.studentCode}`;
     const onlySomaliaPiracy=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-somalia-piracy-")||id.startsWith("g2-exam-")));
     localStorage.setItem(somaliaKey,JSON.stringify(onlySomaliaPiracy));
-    const ainuKey=`lerninsel_gsel2_ainu_${studentSession.roomCode}_${studentSession.studentCode}`;
-    const onlyAinu=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-ainu-")));
-    localStorage.setItem(ainuKey,JSON.stringify(onlyAinu));
+    const japanKey=`lerninsel_gsel2_japan_${studentSession.roomCode}_${studentSession.studentCode}`;
+    const onlyJapan=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-japan-")));
+    localStorage.setItem(japanKey,JSON.stringify(onlyJapan));
   }
   if(state.profile)localStorage.setItem(KEYS.localProfile,JSON.stringify(state.profile));
 }
