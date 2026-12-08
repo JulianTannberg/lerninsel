@@ -5651,6 +5651,848 @@ const JEWISH_LIFE_CONTENT = [
 ];
 DEFAULT_CONTENT.push(...JEWISH_LIFE_CONTENT);
 
+// GSEL 1 – Buch S. 26–27, Migration und Flucht (08.12.2026).
+const MIGRATION_CONTENT = [
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-grundlagen",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Migration und Flucht",
+    "summary": "Buch S. 26–27 · Warum Menschen ihre Heimat verlassen.",
+    "sections": [
+      {
+        "heading": "Migration – was bedeutet das?",
+        "text": "Migration bedeutet Wanderung. Menschen ziehen für längere Zeit oder dauerhaft an einen anderen Ort. Wer umzieht, um dort zu leben, ist ein Migrant oder eine Migrantin."
+      },
+      {
+        "heading": "Freiwillig oder gezwungen?",
+        "text": "Manche Menschen ziehen freiwillig um, zum Beispiel für eine Arbeitsstelle, eine Ausbildung oder ihre Familie. Andere müssen ihre Heimat verlassen, weil dort Krieg, Gewalt, Verfolgung oder eine Naturkatastrophe drohen. Das nennt man Flucht. Flucht ist eine Form der Migration."
+      },
+      {
+        "heading": "Flüchtling",
+        "text": "Im Alltag meint man damit einen Menschen, der vor einer Gefahr fliehen muss. Nach der Genfer Flüchtlingskonvention von 1951 ist ein Flüchtling ein Mensch außerhalb seines Heimatlandes, der begründete Angst vor Verfolgung hat, zum Beispiel wegen seiner Religion, Herkunft, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Nicht alle Menschen, die vor einer Katastrophe fliehen, erfüllen diese rechtliche Definition."
+      },
+      {
+        "heading": "Asyl",
+        "text": "Asyl bedeutet Schutz vor Verfolgung. Menschen können in einem anderen Land Asyl beantragen. Dort wird geprüft, ob sie Schutz erhalten. Auch Menschen aus einem als sicher eingestuften Herkunftsland können Schutz bekommen, wenn ihnen persönlich Verfolgung oder eine entsprechende schwere Gefahr droht. Die Aussage im Buch ist hier zu allgemein."
+      },
+      {
+        "heading": "Ausländer und Migrationshintergrund",
+        "text": "Ein Ausländer ist aus Sicht Deutschlands ein Mensch ohne deutsche Staatsangehörigkeit. Ein Mensch mit Migrationshintergrund kann selbst eingewandert sein oder Eltern haben, die nicht mit deutscher Staatsangehörigkeit geboren wurden. Er kann auch die deutsche Staatsangehörigkeit besitzen. Die Zahl von 21,2 Millionen im Buch bezieht sich auf 2019, nicht auf heute."
+      },
+      {
+        "heading": "Arbeitsmigranten und Wanderungsstrom",
+        "text": "Arbeitsmigranten ziehen um, weil sie Arbeit suchen oder eine bessere Arbeitsstelle haben möchten. Das Buch nennt sie auch Wirtschaftsmigranten. Wenn viele Menschen in dieselbe Richtung oder zum selben Ziel ziehen, spricht man von einem Wanderungsstrom."
+      },
+      {
+        "heading": "Binnenmigration und internationale Migration",
+        "text": "Binnenmigration: Ein Mensch zieht innerhalb eines Landes um (z. B. von Leer nach Hamburg). Internationale Migration: Ein Mensch zieht in ein anderes Land (z. B. von Deutschland nach Frankreich). Flucht kann ebenfalls innerhalb eines Landes stattfinden."
+      }
+    ],
+    "memory": "Migration = längerfristiger Umzug. Flucht = erzwungenes Verlassen der Heimat wegen Gefahr."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Die Weltkarte M1 verstehen",
+    "summary": "Buch S. 26–27 · Farben, Pfeile und Wanderungsbewegungen.",
+    "sections": [
+      {
+        "heading": "Orange und grün",
+        "text": "Orange Flächen zeigen Herkunftsregionen von Flüchtlingen. Grüne Flächen zeigen Aufnahmeregionen von Flüchtlingen."
+      },
+      {
+        "heading": "Rote Pfeile",
+        "text": "Rote Pfeile zeigen internationale Fluchtbewegungen. Die Pfeilspitze zeigt, wohin die Menschen fliehen. Dickere Pfeile zeigen stärkere Bewegungen."
+      },
+      {
+        "heading": "Schwarze Pfeile und Kreise",
+        "text": "Schwarze Pfeile zeigen Wanderungsbewegungen von Arbeitsmigranten. Die grauen Kreise oder Ovale benennen Herkunftsregionen. Auch hier zeigt die Pfeilspitze die Richtung."
+      },
+      {
+        "heading": "Beispiele für Herkunftsregionen",
+        "text": "Auf der Karte sind zum Beispiel Teile der nördlichen Andenstaaten (Kolumbien), Zentralafrika, Sudan, Somalia, Afghanistan und Myanmar orange eingezeichnet."
+      },
+      {
+        "heading": "Beispiele für Aufnahmegebiete",
+        "text": "Grüne Flächen und rote Pfeile führen unter anderem nach Nordamerika, West- und Südeuropa, in den Nahen Osten sowie in Nachbarländer in Afrika und Asien."
+      },
+      {
+        "heading": "Wichtig",
+        "text": "Die Karte ist eine ältere Darstellung. Sie enthält keine konkreten Zahlen zu den Pfeilen und erlaubt keine sichere Rangliste. Wir werten sie so aus, wie sie im Buch abgebildet ist, nicht als aktuelle Weltkarte."
+      }
+    ],
+    "memory": "Orange = Herkunft. Grün = Aufnahme. Rot = Flucht. Schwarz = Arbeitsmigration."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-recherche",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Warum fliehen Menschen?",
+    "summary": "Zusatzwissen für Aufgabe 2b und 4 · recherchierte Beispiele (UNHCR).",
+    "sections": [
+      {
+        "heading": "Sudan",
+        "text": "Seit 2023 herrscht ein schwerer bewaffneter Konflikt. Menschen fliehen vor Kämpfen, Gewalt und Hunger. Viele suchen in Nachbarländern Schutz."
+      },
+      {
+        "heading": "Somalia",
+        "text": "Bewaffnete Konflikte, Gewalt, Dürren und Überschwemmungen zwingen Menschen, ihre Heimat zu verlassen."
+      },
+      {
+        "heading": "Afghanistan",
+        "text": "Jahrzehntelange Konflikte und die Einschränkung von Rechten, besonders von Frauen und Mädchen, sind wichtige Fluchtursachen. Auch Naturkatastrophen und Armut verschärfen die Not."
+      },
+      {
+        "heading": "Afrika",
+        "text": "Viele Menschen bleiben bei einer Flucht im eigenen Land oder suchen Schutz in einem Nachbarland. Andere ziehen für Arbeit in Länder wie Südafrika oder nach Nordafrika. Manche versuchen, Europa zu erreichen. Gründe können Krieg, Verfolgung, fehlende Arbeit oder Folgen von Dürren sein."
+      },
+      {
+        "heading": "Quellen zur Recherche",
+        "text": "UNHCR: https://www.unhcr.org/where-we-work/countries/sudan | https://www.unhcr.org/where-we-work/countries/somalia | https://www.unhcr.org/emergencies/afghanistan-emergency | https://www.unhcr.org/global-trends | Asylrecht: https://www.gesetze-im-internet.de/asylvfg_1992/__29a.html"
+      }
+    ],
+    "memory": "Menschen fliehen aus unterschiedlichen Gründen. Viele suchen Schutz in der Nähe ihrer Heimat."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-1",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 1 – Flucht und Migration",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Erkläre den Unterschied zwischen Flucht und Migration.",
+    "steps": [
+      {
+        "prompt": "Was bedeutet Migration?",
+        "options": [
+          "Eine längere Reise in den Urlaub",
+          "Ein längerfristiger Umzug an einen anderen Ort",
+          "Ein täglicher Schulweg"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Warum fliehen Menschen?",
+        "options": [
+          "Weil sie in Gefahr sind und ihre Heimat verlassen müssen",
+          "Weil sie Ferien machen möchten",
+          "Weil sie einkaufen möchten"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Kann Flucht auch Migration sein?",
+        "options": [
+          "Nein",
+          "Nur in Deutschland",
+          "Ja, Flucht ist eine Form von Migration"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Migration bedeutet, dass Menschen ihren Wohnort für längere Zeit wechseln. Das kann freiwillig oder erzwungen sein. Bei einer Flucht verlassen Menschen ihre Heimat, weil sie dort in Gefahr sind, zum Beispiel durch Krieg oder Verfolgung."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-2a",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 2a – Herkunftsregionen",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Nenne fünf Regionen, aus denen Flüchtlinge kommen. Benutze die Karte M1.",
+    "steps": [
+      {
+        "prompt": "Welche Farbe zeigt die Herkunftsregionen von Flüchtlingen?",
+        "options": [
+          "Grün",
+          "Orange",
+          "Blau"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Welche Regionen sind auf der Karte orange markiert?",
+        "options": [
+          "Australien und Kanada",
+          "Japan und Deutschland",
+          "Sudan, Somalia und Afghanistan"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Welche zwei weiteren Beispiele passen zur Karte?",
+        "options": [
+          "Nördliche Andenstaaten (Kolumbien) und Myanmar",
+          "Island und Norwegen",
+          "Neuseeland und Australien"
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "Fünf Herkunftsregionen laut Karte sind: 1. Nördliche Andenstaaten (Kolumbien), 2. Sudan, 3. Somalia, 4. Afghanistan, 5. Myanmar. Andere passende orange markierte Regionen sind ebenfalls möglich."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-2b",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 2b – Fluchtgründe recherchieren",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Recherchiere für drei dieser Regionen die Gründe für die Fluchtbewegungen.",
+    "steps": [
+      {
+        "prompt": "Warum fliehen Menschen aus dem Sudan?",
+        "options": [
+          "Wegen Krieg, Gewalt und Hunger",
+          "Wegen eines Sportfestes",
+          "Wegen besserer Ferien"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welche Gründe gibt es in Somalia?",
+        "options": [
+          "Nur der Wunsch zu reisen",
+          "Konflikte, Dürren und Überschwemmungen",
+          "Nur ein Umzug in eine größere Wohnung"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Welche Gründe gibt es in Afghanistan?",
+        "options": [
+          "Ein allgemeines Reiseverbot in Europa",
+          "Ein Schulwechsel in Deutschland",
+          "Frühere Kriege, Verfolgung und Einschränkungen von Rechten"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Sudan: Krieg, Gewalt und Hunger. Somalia: bewaffnete Konflikte, Dürren und Überschwemmungen. Afghanistan: langjährige Konflikte und Verfolgung sowie Einschränkungen von Menschenrechten, besonders von Frauen und Mädchen. Quelle: UNHCR; siehe Lernseite „Warum fliehen Menschen?“."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-2c",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 2c – Aufnahmeregionen",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Nenne Regionen, die laut Karte besonders viele Flüchtlinge aufnehmen.",
+    "steps": [
+      {
+        "prompt": "Welche Farbe zeigt Aufnahmeregionen?",
+        "options": [
+          "Orange",
+          "Grün",
+          "Rot"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Welche Pfeile zeigen Fluchtbewegungen?",
+        "options": [
+          "Rote Pfeile",
+          "Schwarze Pfeile",
+          "Keine"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welche Zielregionen erkennt man auf der Karte?",
+        "options": [
+          "Nur Australien",
+          "Nur die Antarktis",
+          "West- und Südeuropa, Nordamerika sowie Nachbarregionen in Afrika und Asien"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Auf der Karte sind vor allem West- und Südeuropa, Nordamerika (USA), Teile des Nahen Ostens und Nachbarländer in Afrika und Asien als Aufnahmegebiete erkennbar, zum Beispiel Iran und Pakistan. Die Karte nennt keine exakten Zahlen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-2d",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 2d – Ziele von Arbeitsmigranten",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Nenne drei Regionen, in denen besonders viele Migranten ankommen. Nenne Gründe.",
+    "steps": [
+      {
+        "prompt": "Welche Pfeile zeigen Arbeitsmigration?",
+        "options": [
+          "Schwarze",
+          "Rote",
+          "Blaue"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welche drei Zielregionen zeigen starke schwarze Pfeile?",
+        "options": [
+          "Grönland, Antarktis, Island",
+          "Nordamerika (USA), Westeuropa und Ostchina",
+          "Nur Südamerika"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Warum ziehen Arbeitsmigranten dorthin?",
+        "options": [
+          "Weil dort grundsätzlich niemand arbeitet",
+          "Weil alle Menschen gleich viel verdienen",
+          "Weil sie Arbeit, bessere Bezahlung oder bessere Lebensmöglichkeiten suchen"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Auf der Karte fallen Nordamerika (besonders die USA), Westeuropa und Ostchina als starke Ziele auf. Menschen suchen dort Arbeit, bessere Bezahlung und bessere Lebensmöglichkeiten. Nach Australien und in die Golfregion führen ebenfalls Pfeile. Ostchina zeigt auch Binnenmigration. Die Karte gibt keine exakte Rangfolge an."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-3a",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 3 (oben) – Europa und Nordamerika",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Vergleiche Europa und Nordamerika bezüglich der Herkunftsländer der Migranten.",
+    "steps": [
+      {
+        "prompt": "Woher kommen laut Karte viele Arbeitsmigranten nach Nordamerika?",
+        "options": [
+          "Mexiko, Mittelamerika/Karibik, Südamerika und Asien",
+          "Nur aus Deutschland",
+          "Nur aus Australien"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Woher kommen laut Karte viele Arbeitsmigranten nach Europa?",
+        "options": [
+          "Nur aus Kanada",
+          "Osteuropa, Russland, Türkei und Nord-/Westafrika sowie Teilen Asiens",
+          "Nur aus Japan"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Was haben die Regionen gemeinsam?",
+        "options": [
+          "Es zieht niemand dorthin",
+          "Sie liegen auf demselben Kontinent",
+          "Beide ziehen Menschen aus verschiedenen Regionen an, die Arbeit suchen"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Nach Europa kommen Arbeitsmigranten laut Karte vor allem aus Osteuropa, Russland, der Türkei, Nord- und Westafrika sowie Teilen Asiens. Nach Nordamerika kommen viele aus Mexiko, Mittelamerika und der Karibik, Südamerika sowie China, Südostasien und Russland. Beide Zielregionen bieten Arbeitsmöglichkeiten."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-3b",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 3 (unten) – Zwei Arten von Migration",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Vergleiche Binnenmigration und internationale Migration.",
+    "steps": [
+      {
+        "prompt": "Jemand zieht von Leer nach Hamburg. Was ist das?",
+        "options": [
+          "Internationale Migration",
+          "Binnenmigration",
+          "Keine Wanderung, weil es Städte sind"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Jemand zieht von Deutschland nach Frankreich. Was ist das?",
+        "options": [
+          "Internationale Migration",
+          "Binnenmigration",
+          "Ein Schulweg"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was ist der wichtigste Unterschied?",
+        "options": [
+          "Das Alter der Menschen",
+          "Das Verkehrsmittel",
+          "Ob eine Staatsgrenze überschritten wird"
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Bei der Binnenmigration ziehen Menschen innerhalb eines Landes um. Bei der internationalen Migration ziehen sie über eine Staatsgrenze in ein anderes Land. Beide sind Formen von Migration."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-aufgabe-4",
+    "kind": "homework",
+    "type": "guided",
+    "title": "Aufgabe 4 (Extra) – Wanderungsbewegungen in Afrika",
+    "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Untersuche die Flucht- und Migrationsbewegungen in Afrika und recherchiere die Gründe.",
+    "steps": [
+      {
+        "prompt": "Welche Arbeitsmigration zeigt die Karte innerhalb Afrikas?",
+        "options": [
+          "Von Südostafrika sowie Angola/Namibia nach Südafrika",
+          "Von Australien nach Japan",
+          "Von Kanada nach Mexiko"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Wohin ziehen andere Menschen aus Nord- und Westafrika?",
+        "options": [
+          "Nur zum Südpol",
+          "Unter anderem nach Europa oder in andere afrikanische Regionen",
+          "Ausschließlich nach Japan"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Warum verlassen manche Menschen ihre Heimat?",
+        "options": [
+          "Alle haben denselben Grund",
+          "Nur wegen Urlaubsreisen",
+          "Wegen Krieg, Verfolgung, Naturkatastrophen oder für Arbeit"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Wo finden viele Flüchtlinge Schutz?",
+        "options": [
+          "In einem Nachbarland oder nahe der Heimat",
+          "Immer in Europa",
+          "Immer in den USA"
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "In Afrika finden viele Wanderungen innerhalb des Kontinents statt. Menschen aus Südostafrika sowie Angola/Namibia ziehen laut Karte nach Südafrika, andere aus Westafrika in weitere afrikanische Regionen. Von Nord- und Westafrika führen Pfeile auch nach Europa. Fluchtursachen sind zum Beispiel Krieg im Sudan und Gewalt oder Dürren in Somalia. Arbeitsmigranten suchen Arbeit und bessere Lebensbedingungen. Viele Flüchtlinge suchen Schutz in Nachbarländern."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-migration",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Migration?",
+    "question": "Was bedeutet Migration?",
+    "answer": "Ein längerfristiger Umzug an einen anderen Ort."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-migration",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Migration?",
+    "question": "Was bedeutet Migration?",
+    "options": [
+      "Ein kurzer Urlaub",
+      "Ein längerfristiger Umzug an einen anderen Ort.",
+      "Der tägliche Schulweg"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-migration",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Migration?",
+    "question": "Was bedeutet Migration?",
+    "options": [
+      "Ein kurzer Urlaub",
+      "Ein längerfristiger Umzug an einen anderen Ort.",
+      "Der tägliche Schulweg"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-flucht",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Flucht?",
+    "question": "Was bedeutet Flucht?",
+    "answer": "Menschen müssen wegen einer Gefahr ihre Heimat verlassen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-flucht",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Flucht?",
+    "question": "Was bedeutet Flucht?",
+    "options": [
+      "Menschen fahren freiwillig in den Urlaub.",
+      "Menschen kaufen ein.",
+      "Menschen müssen wegen einer Gefahr ihre Heimat verlassen."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-flucht",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Flucht?",
+    "question": "Was bedeutet Flucht?",
+    "options": [
+      "Menschen fahren freiwillig in den Urlaub.",
+      "Menschen kaufen ein.",
+      "Menschen müssen wegen einer Gefahr ihre Heimat verlassen."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-asyl",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Asyl?",
+    "question": "Was bedeutet Asyl?",
+    "answer": "Schutz vor Verfolgung."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-asyl",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Asyl?",
+    "question": "Was bedeutet Asyl?",
+    "options": [
+      "Schutz vor Verfolgung.",
+      "Eine Arbeitsstelle",
+      "Eine Staatsangehörigkeit"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-asyl",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Asyl?",
+    "question": "Was bedeutet Asyl?",
+    "options": [
+      "Schutz vor Verfolgung.",
+      "Eine Arbeitsstelle",
+      "Eine Staatsangehörigkeit"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-binnen",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Binnenmigration?",
+    "question": "Was bedeutet Binnenmigration?",
+    "answer": "Umzug innerhalb eines Landes."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-binnen",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Binnenmigration?",
+    "question": "Was bedeutet Binnenmigration?",
+    "options": [
+      "Umzug in ein anderes Land",
+      "Umzug innerhalb eines Landes.",
+      "Ein Besuch beim Nachbarn"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-binnen",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Binnenmigration?",
+    "question": "Was bedeutet Binnenmigration?",
+    "options": [
+      "Umzug in ein anderes Land",
+      "Umzug innerhalb eines Landes.",
+      "Ein Besuch beim Nachbarn"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-international",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet internationale Migration?",
+    "question": "Was bedeutet internationale Migration?",
+    "answer": "Umzug über eine Staatsgrenze in ein anderes Land."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-international",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet internationale Migration?",
+    "question": "Was bedeutet internationale Migration?",
+    "options": [
+      "Umzug innerhalb einer Stadt",
+      "Ein Tagesausflug",
+      "Umzug über eine Staatsgrenze in ein anderes Land."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-international",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet internationale Migration?",
+    "question": "Was bedeutet internationale Migration?",
+    "options": [
+      "Umzug innerhalb einer Stadt",
+      "Ein Tagesausflug",
+      "Umzug über eine Staatsgrenze in ein anderes Land."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-arbeit",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Warum ziehen Arbeitsmigranten um?",
+    "question": "Warum ziehen Arbeitsmigranten um?",
+    "answer": "Sie suchen Arbeit oder eine bessere Arbeitsstelle."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-arbeit",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum ziehen Arbeitsmigranten um?",
+    "question": "Warum ziehen Arbeitsmigranten um?",
+    "options": [
+      "Sie suchen Arbeit oder eine bessere Arbeitsstelle.",
+      "Sie suchen immer Schutz vor Krieg.",
+      "Sie machen nur Urlaub."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-arbeit",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum ziehen Arbeitsmigranten um?",
+    "question": "Warum ziehen Arbeitsmigranten um?",
+    "options": [
+      "Sie suchen Arbeit oder eine bessere Arbeitsstelle.",
+      "Sie suchen immer Schutz vor Krieg.",
+      "Sie machen nur Urlaub."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-orange",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Orange auf der Karte M1?",
+    "question": "Was bedeutet Orange auf der Karte M1?",
+    "answer": "Herkunftsregionen von Flüchtlingen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-orange",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Orange auf der Karte M1?",
+    "question": "Was bedeutet Orange auf der Karte M1?",
+    "options": [
+      "Aufnahmeregionen",
+      "Herkunftsregionen von Flüchtlingen.",
+      "Arbeitsplätze"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-orange",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Orange auf der Karte M1?",
+    "question": "Was bedeutet Orange auf der Karte M1?",
+    "options": [
+      "Aufnahmeregionen",
+      "Herkunftsregionen von Flüchtlingen.",
+      "Arbeitsplätze"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-gruen",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was bedeutet Grün auf der Karte M1?",
+    "question": "Was bedeutet Grün auf der Karte M1?",
+    "answer": "Aufnahmeregionen von Flüchtlingen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-gruen",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Grün auf der Karte M1?",
+    "question": "Was bedeutet Grün auf der Karte M1?",
+    "options": [
+      "Herkunftsregionen",
+      "Länder ohne Menschen",
+      "Aufnahmeregionen von Flüchtlingen."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-gruen",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Grün auf der Karte M1?",
+    "question": "Was bedeutet Grün auf der Karte M1?",
+    "options": [
+      "Herkunftsregionen",
+      "Länder ohne Menschen",
+      "Aufnahmeregionen von Flüchtlingen."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-pfeile",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "question": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "answer": "Wanderungsbewegungen von Arbeitsmigranten."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-pfeile",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "question": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "options": [
+      "Wanderungsbewegungen von Arbeitsmigranten.",
+      "Ländergrenzen",
+      "Fluchtbewegungen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-pfeile",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "question": "Was zeigen schwarze Pfeile auf der Karte M1?",
+    "options": [
+      "Wanderungsbewegungen von Arbeitsmigranten.",
+      "Ländergrenzen",
+      "Fluchtbewegungen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-strom",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was ist ein Wanderungsstrom?",
+    "question": "Was ist ein Wanderungsstrom?",
+    "answer": "Viele Menschen ziehen zum gleichen Ziel oder in dieselbe Richtung."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-strom",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was ist ein Wanderungsstrom?",
+    "question": "Was ist ein Wanderungsstrom?",
+    "options": [
+      "Ein Fluss",
+      "Viele Menschen ziehen zum gleichen Ziel oder in dieselbe Richtung.",
+      "Ein Verkehrsschild"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-strom",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was ist ein Wanderungsstrom?",
+    "question": "Was ist ein Wanderungsstrom?",
+    "options": [
+      "Ein Fluss",
+      "Viele Menschen ziehen zum gleichen Ziel oder in dieselbe Richtung.",
+      "Ein Verkehrsschild"
+    ],
+    "correct": 1
+  }
+];
+DEFAULT_CONTENT.push(...MIGRATION_CONTENT);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
@@ -5693,7 +6535,7 @@ function withCurrentNatureLessons(items){
 // The new GSEL 1 schoolbook unit is also part of the app version. Existing
 // online classes may still only contain the older Stände topic. Overlay the
 // current Grundherrschaft unit locally whenever GSEL 1 is enabled.
-const GRUNDHERRSCHAFT_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-"));
+const GRUNDHERRSCHAFT_CONTENT = DEFAULT_CONTENT.filter(item=>item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-")||item.id.startsWith("g1-migration-"));
 function withCurrentGsel1Grundherrschaft(items){
   const arr=items||[];
   const hasGsel1=arr.some(i=>i.subject==="gsel1");
@@ -5701,7 +6543,7 @@ function withCurrentGsel1Grundherrschaft(items){
   GRUNDHERRSCHAFT_CONTENT.forEach(item=>{
     const at=arr.findIndex(i=>i.id===item.id);
     if(at<0)arr.push(structuredClone(item));
-    else if(item.id.startsWith("g1-juedisch-"))arr[at]=structuredClone(item);
+    else if(item.id.startsWith("g1-juedisch-")||item.id.startsWith("g1-migration-"))arr[at]=structuredClone(item);
   });
   return arr
 }
@@ -5976,7 +6818,7 @@ function saveLocal(){
     const onlyCurrentNature=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("n-material-")||id.startsWith("n-lens-")||id.startsWith("n-eco-")||id.startsWith("m-zeit-mal-")));
     localStorage.setItem(natureKey,JSON.stringify(onlyCurrentNature));
     const grundherrschaftKey=`lerninsel_gsel1_grundherrschaft_${studentSession.roomCode}_${studentSession.studentCode}`;
-    const onlyGrundherrschaft=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g1-grundherrschaft-")||id.startsWith("g1-juedisch-")));
+    const onlyGrundherrschaft=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g1-grundherrschaft-")||id.startsWith("g1-juedisch-")||id.startsWith("g1-migration-")));
     localStorage.setItem(grundherrschaftKey,JSON.stringify(onlyGrundherrschaft));
     const somaliaKey=`lerninsel_gsel2_somalia_piracy_${studentSession.roomCode}_${studentSession.studentCode}`;
     const onlySomaliaPiracy=Object.fromEntries(Object.entries(state.progress).filter(([id])=>id.startsWith("g2-somalia-piracy-")||id.startsWith("g2-exam-")));
@@ -7346,7 +8188,7 @@ async function teacherSeedLibrary(){
 }
 async function teacherSeedNotebookOptics(){
   if(!teacherRoom)return;
-  const items=DEFAULT_CONTENT.filter(item=>item.subject==="natur"||item.id.startsWith("g1-staende-")||item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-")||item.id.startsWith("g2-sandokan-")||(item.id.startsWith("g2-somalia-piracy-")||item.id.startsWith("g2-exam-")));
+  const items=DEFAULT_CONTENT.filter(item=>item.subject==="natur"||item.id.startsWith("g1-staende-")||item.id.startsWith("g1-grundherrschaft-")||item.id.startsWith("g1-juedisch-")||item.id.startsWith("g1-migration-")||item.id.startsWith("g2-sandokan-")||(item.id.startsWith("g2-somalia-piracy-")||item.id.startsWith("g2-exam-")));
   try{
     await rpc("lerninsel_teacher_library_seed",{p_items:items,p_room_id:teacherRoom.roomId},true);
     await teacherPull();
