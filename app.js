@@ -5672,15 +5672,15 @@ const MIGRATION_CONTENT = [
       },
       {
         "heading": "Flüchtling",
-        "text": "Im Alltag meint man damit einen Menschen, der vor einer Gefahr fliehen muss. Nach der Genfer Flüchtlingskonvention von 1951 ist ein Flüchtling ein Mensch außerhalb seines Heimatlandes, der begründete Angst vor Verfolgung hat, zum Beispiel wegen seiner Religion, Herkunft, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Nicht alle Menschen, die vor einer Katastrophe fliehen, erfüllen diese rechtliche Definition."
+        "text": "Im Alltag meint man damit einen Menschen, der vor einer Gefahr fliehen muss. Nach der Genfer Flüchtlingskonvention von 1951 ist ein Flüchtling ein Mensch, der außerhalb seines Herkunftslandes lebt, weil er begründete Angst vor Verfolgung hat, zum Beispiel wegen seiner ethnischen Herkunft, Religion, Nationalität, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Er kann oder will wegen dieser Gefahr den Schutz seines Landes nicht in Anspruch nehmen. Auch Staatenlose können Flüchtlinge sein. Wer nur wegen einer Naturkatastrophe flieht, gilt deshalb nicht automatisch als Flüchtling im rechtlichen Sinn."
       },
       {
         "heading": "Asyl",
-        "text": "Asyl bedeutet Schutz vor Verfolgung. Menschen können in einem anderen Land Asyl beantragen. Dort wird geprüft, ob sie Schutz erhalten. Auch Menschen aus einem als sicher eingestuften Herkunftsland können Schutz bekommen, wenn ihnen persönlich Verfolgung oder eine entsprechende schwere Gefahr droht. Die Aussage im Buch ist hier zu allgemein."
+        "text": "Asyl bedeutet Schutz vor Verfolgung. Menschen können in einem anderen Land Asyl beantragen. Dort wird geprüft, ob sie Schutz erhalten. Auch Menschen aus einem als sicher eingestuften Herkunftsland können im Einzelfall Schutz bekommen, wenn sie begründen können, dass ihnen persönlich Verfolgung oder eine entsprechende schwere Gefahr droht. Die Aussage im Buch ist hier zu allgemein. Schutz kann enden, wenn die rechtlichen Voraussetzungen nicht mehr vorliegen. Das wird geprüft."
       },
       {
         "heading": "Ausländer und Migrationshintergrund",
-        "text": "Ein Ausländer ist aus Sicht Deutschlands ein Mensch ohne deutsche Staatsangehörigkeit. Ein Mensch mit Migrationshintergrund kann selbst eingewandert sein oder Eltern haben, die nicht mit deutscher Staatsangehörigkeit geboren wurden. Er kann auch die deutsche Staatsangehörigkeit besitzen. Die Zahl von 21,2 Millionen im Buch bezieht sich auf 2019, nicht auf heute."
+        "text": "Ein Ausländer ist aus Sicht Deutschlands ein Mensch ohne deutsche Staatsangehörigkeit. Nach der Definition des Statistischen Bundesamts hat ein Mensch einen Migrationshintergrund, wenn er selbst oder mindestens ein Elternteil ohne deutsche Staatsangehörigkeit geboren wurde. Er kann in Deutschland geboren sein und heute die deutsche Staatsangehörigkeit besitzen. Die Zahl von 21,2 Millionen im Buch stimmt für das Jahr 2019, nicht für heute."
       },
       {
         "heading": "Arbeitsmigranten und Wanderungsstrom",
@@ -5689,6 +5689,10 @@ const MIGRATION_CONTENT = [
       {
         "heading": "Binnenmigration und internationale Migration",
         "text": "Binnenmigration: Ein Mensch zieht innerhalb eines Landes um (z. B. von Leer nach Hamburg). Internationale Migration: Ein Mensch zieht in ein anderes Land (z. B. von Deutschland nach Frankreich). Flucht kann ebenfalls innerhalb eines Landes stattfinden."
+      },
+      {
+        "heading": "Quellen zu den Fachbegriffen",
+        "text": "UNHCR – Genfer Flüchtlingskonvention: https://www.unhcr.org/about-unhcr/overview/1951-refugee-convention\nAsylgesetz § 29a: https://www.gesetze-im-internet.de/asylvfg_1992/__29a.html\nStatistisches Bundesamt – Migrationshintergrund: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Methoden/Erlauterungen/migrationshintergrund.html"
       }
     ],
     "memory": "Migration = längerfristiger Umzug. Flucht = erzwungenes Verlassen der Heimat wegen Gefahr."
@@ -5720,11 +5724,11 @@ const MIGRATION_CONTENT = [
       },
       {
         "heading": "Beispiele für Aufnahmegebiete",
-        "text": "Grüne Flächen und rote Pfeile führen unter anderem nach Nordamerika, West- und Südeuropa, in den Nahen Osten sowie in Nachbarländer in Afrika und Asien."
+        "text": "Grüne Flächen zeigen unter anderem die USA, West- und Südeuropa, Iran sowie Länder in Afrika und Asien. Rote Pfeile zeigen Fluchtrichtungen. Eine grüne Fläche allein sagt nicht, wie viele Menschen dort aufgenommen wurden."
       },
       {
         "heading": "Wichtig",
-        "text": "Die Karte ist eine ältere Darstellung. Sie enthält keine konkreten Zahlen zu den Pfeilen und erlaubt keine sichere Rangliste. Wir werten sie so aus, wie sie im Buch abgebildet ist, nicht als aktuelle Weltkarte."
+        "text": "Die Karte ist eine ältere Darstellung. Das genaue Bezugsjahr ist auf dem Foto nicht erkennbar. Sie enthält keine konkreten Zahlen zu den Pfeilen und erlaubt keine sichere Rangliste. Für die Buchaufgaben verwenden wir die Karte M1; heutige Fluchtgründe sind zusätzlich recherchiert. Halte die Buchseiten 26–27 zum Nachschauen bereit."
       }
     ],
     "memory": "Orange = Herkunft. Grün = Aufnahme. Rot = Flucht. Schwarz = Arbeitsmigration."
@@ -5739,16 +5743,20 @@ const MIGRATION_CONTENT = [
     "summary": "Zusatzwissen für Aufgabe 2b und 4 · recherchierte Beispiele (UNHCR).",
     "sections": [
       {
+        "heading": "Buchkarte und Recherche unterscheiden",
+        "text": "Die Karte M1 zeigt frühere Wanderungsbewegungen. Die folgenden Beispiele erklären sowohl ältere als auch neuere Gründe. Ereignisse von 2021 oder 2023 können nicht die früheren Pfeile auf der Karte erklären."
+      },
+      {
         "heading": "Sudan",
-        "text": "Seit 2023 herrscht ein schwerer bewaffneter Konflikt. Menschen fliehen vor Kämpfen, Gewalt und Hunger. Viele suchen in Nachbarländern Schutz."
+        "text": "Schon seit 2003 flohen viele Menschen vor Gewalt und Krieg in der Region Darfur. Im April 2023 begann ein weiterer schwerer bewaffneter Konflikt. Menschen fliehen vor Kämpfen und Gewalt; Hunger verschärft die Not. Viele suchen in Nachbarländern Schutz."
       },
       {
         "heading": "Somalia",
-        "text": "Bewaffnete Konflikte, Gewalt, Dürren und Überschwemmungen zwingen Menschen, ihre Heimat zu verlassen."
+        "text": "Seit vielen Jahren zwingen bewaffnete Konflikte und Gewalt Menschen zur Flucht. Dürren und Überschwemmungen führen ebenfalls dazu, dass Menschen ihre Wohnorte verlassen müssen. Ein Teil bleibt innerhalb Somalias, andere fliehen in Nachbarländer."
       },
       {
         "heading": "Afghanistan",
-        "text": "Jahrzehntelange Konflikte und die Einschränkung von Rechten, besonders von Frauen und Mädchen, sind wichtige Fluchtursachen. Auch Naturkatastrophen und Armut verschärfen die Not."
+        "text": "Jahrzehntelange Kriege und Verfolgung haben viele Menschen zur Flucht gezwungen. Seit der Machtübernahme der Taliban 2021 wurden die Rechte von Frauen und Mädchen besonders stark eingeschränkt. Auch Naturkatastrophen und Armut verschärfen die Not."
       },
       {
         "heading": "Afrika",
@@ -5756,7 +5764,7 @@ const MIGRATION_CONTENT = [
       },
       {
         "heading": "Quellen zur Recherche",
-        "text": "UNHCR: https://www.unhcr.org/where-we-work/countries/sudan | https://www.unhcr.org/where-we-work/countries/somalia | https://www.unhcr.org/emergencies/afghanistan-emergency | https://www.unhcr.org/global-trends | Asylrecht: https://www.gesetze-im-internet.de/asylvfg_1992/__29a.html"
+        "text": "UNHCR Sudan: https://www.unhcr.org/where-we-work/countries/sudan\nDarfur und Sudan: https://unrefugees.org.uk/where-help-is-needed/sudan-emergency/\nUNHCR Somalia: https://www.unhcr.org/somalia.html\nUNHCR Afghanistan: https://www.unhcr.org/where-we-work/countries/afghanistan\nUNHCR – weltweite Flucht: https://www.unhcr.org/global-trends\nAfrikanische Union – Arbeitsmigration: https://jlmp.au.int/en/migration-trends"
       }
     ],
     "memory": "Menschen fliehen aus unterschiedlichen Gründen. Viele suchen Schutz in der Nähe ihrer Heimat."
@@ -5879,7 +5887,7 @@ const MIGRATION_CONTENT = [
         "correct": 2
       }
     ],
-    "finalText": "Sudan: Krieg, Gewalt und Hunger. Somalia: bewaffnete Konflikte, Dürren und Überschwemmungen. Afghanistan: langjährige Konflikte und Verfolgung sowie Einschränkungen von Menschenrechten, besonders von Frauen und Mädchen. Quelle: UNHCR; siehe Lernseite „Warum fliehen Menschen?“."
+    "finalText": "Sudan: Seit 2003 flohen Menschen vor Gewalt und Krieg in Darfur. Seit 2023 gibt es einen weiteren schweren Krieg. Somalia: Bewaffnete Konflikte, Gewalt, Dürren und Überschwemmungen. Afghanistan: Langjährige Kriege und Verfolgung; seit 2021 auch besonders starke Einschränkungen der Rechte von Frauen und Mädchen. Die neueren Ereignisse sind eine Ergänzung zur älteren Karte. Quellen: siehe Lernseite „Warum fliehen Menschen?“."
   },
   {
     "subject": "gsel1",
@@ -5919,7 +5927,7 @@ const MIGRATION_CONTENT = [
         "correct": 2
       }
     ],
-    "finalText": "Auf der Karte sind vor allem West- und Südeuropa, Nordamerika (USA), Teile des Nahen Ostens und Nachbarländer in Afrika und Asien als Aufnahmegebiete erkennbar, zum Beispiel Iran und Pakistan. Die Karte nennt keine exakten Zahlen."
+    "finalText": "Auf der Karte erkennt man als Aufnahmegebiete die USA, West- und Südeuropa sowie Teile Afrikas und Asiens, zum Beispiel Iran und Pakistan. Auch Nachbarländer von Krisengebieten nehmen Flüchtlinge auf, zum Beispiel Tschad und Kenia. Die Karte nennt keine exakten Zahlen für eine Rangliste."
   },
   {
     "subject": "gsel1",
@@ -5929,7 +5937,7 @@ const MIGRATION_CONTENT = [
     "type": "guided",
     "title": "Aufgabe 2d – Ziele von Arbeitsmigranten",
     "summary": "Buch S. 27 · Schritt für Schritt zur eigenen Antwort.",
-    "question": "Nenne drei Regionen, in denen besonders viele Migranten ankommen. Nenne Gründe.",
+    "question": "Nenne drei Regionen, in denen laut Karte M1 die meisten Migranten ankommen. Nenne Gründe.",
     "steps": [
       {
         "prompt": "Welche Pfeile zeigen Arbeitsmigration?",
@@ -5959,7 +5967,7 @@ const MIGRATION_CONTENT = [
         "correct": 2
       }
     ],
-    "finalText": "Auf der Karte fallen Nordamerika (besonders die USA), Westeuropa und Ostchina als starke Ziele auf. Menschen suchen dort Arbeit, bessere Bezahlung und bessere Lebensmöglichkeiten. Nach Australien und in die Golfregion führen ebenfalls Pfeile. Ostchina zeigt auch Binnenmigration. Die Karte gibt keine exakte Rangfolge an."
+    "finalText": "Drei auffällige Ziele auf der Karte sind Nordamerika (besonders die USA), Westeuropa und Ostchina. Menschen suchen dort Arbeit, bessere Bezahlung und bessere Lebensmöglichkeiten. In Ostchina ziehen viele Menschen innerhalb Chinas um. Weitere Ziele sind Australien und die Golfregion. Eine genaue Reihenfolge der drei größten Ziele lässt sich ohne Zahlen nicht sicher bestimmen."
   },
   {
     "subject": "gsel1",
@@ -5990,16 +5998,16 @@ const MIGRATION_CONTENT = [
         "correct": 1
       },
       {
-        "prompt": "Was haben die Regionen gemeinsam?",
+        "prompt": "Was ist der wichtigste Unterschied und was ist ähnlich?",
         "options": [
-          "Es zieht niemand dorthin",
-          "Sie liegen auf demselben Kontinent",
-          "Beide ziehen Menschen aus verschiedenen Regionen an, die Arbeit suchen"
+          "Die Herkunftsregionen sind überall genau gleich.",
+          "Europa zieht viele Menschen aus benachbarten Regionen Europas und Afrikas an; Nordamerika viele aus Mittel- und Südamerika. Beide ziehen auch Menschen aus Asien an.",
+          "Europa und Nordamerika liegen auf demselben Kontinent."
         ],
-        "correct": 2
+        "correct": 1
       }
     ],
-    "finalText": "Nach Europa kommen Arbeitsmigranten laut Karte vor allem aus Osteuropa, Russland, der Türkei, Nord- und Westafrika sowie Teilen Asiens. Nach Nordamerika kommen viele aus Mexiko, Mittelamerika und der Karibik, Südamerika sowie China, Südostasien und Russland. Beide Zielregionen bieten Arbeitsmöglichkeiten."
+    "finalText": "Europa: Viele Arbeitsmigranten kommen aus Osteuropa, Russland, der Türkei, Nord- und Westafrika sowie Teilen Asiens. Nordamerika: Viele kommen aus Mexiko, Mittelamerika, der Karibik, Südamerika sowie China, Südostasien und Russland. Gemeinsamkeit: Beide Zielregionen ziehen Menschen aus Asien und Russland an. Unterschied: Für Europa sind Osteuropa und Afrika besonders wichtige Herkunftsregionen; für Nordamerika sind es Mittel- und Südamerika."
   },
   {
     "subject": "gsel1",
@@ -6088,7 +6096,7 @@ const MIGRATION_CONTENT = [
         "correct": 0
       }
     ],
-    "finalText": "In Afrika finden viele Wanderungen innerhalb des Kontinents statt. Menschen aus Südostafrika sowie Angola/Namibia ziehen laut Karte nach Südafrika, andere aus Westafrika in weitere afrikanische Regionen. Von Nord- und Westafrika führen Pfeile auch nach Europa. Fluchtursachen sind zum Beispiel Krieg im Sudan und Gewalt oder Dürren in Somalia. Arbeitsmigranten suchen Arbeit und bessere Lebensbedingungen. Viele Flüchtlinge suchen Schutz in Nachbarländern."
+    "finalText": "Arbeitsmigration (schwarze Pfeile): Menschen ziehen aus Südostafrika sowie Angola/Namibia nach Südafrika, aus den westlichen Sahelstaaten in weitere afrikanische Regionen und aus Nord- und Westafrika nach Europa. Flucht (rote Pfeile): Menschen fliehen innerhalb Afrikas über Staatsgrenzen, aber auch nach Europa oder auf die Arabische Halbinsel. Gründe: Krieg und Gewalt, zum Beispiel im Sudan und in Somalia. Auch Dürren und Überschwemmungen können Menschen zur Flucht zwingen. Arbeitsmigranten suchen Arbeit und bessere Lebensbedingungen. Viele Flüchtlinge suchen Schutz in Nachbarländern."
   },
   {
     "subject": "gsel1",
@@ -6487,6 +6495,166 @@ const MIGRATION_CONTENT = [
       "Ein Fluss",
       "Viele Menschen ziehen zum gleichen Ziel oder in dieselbe Richtung.",
       "Ein Verkehrsschild"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-fluechtling",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "question": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "answer": "Er ist außerhalb seines Herkunftslandes, fürchtet Verfolgung und kann oder will dort keinen Schutz suchen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-fluechtling",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "question": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "options": [
+      "Er macht Urlaub im Ausland.",
+      "Er ist außerhalb seines Herkunftslandes, fürchtet Verfolgung und kann oder will dort keinen Schutz suchen.",
+      "Er zieht nur für eine bessere Arbeitsstelle um."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-fluechtling",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "question": "Was kennzeichnet einen Flüchtling nach der Genfer Flüchtlingskonvention?",
+    "options": [
+      "Er macht Urlaub im Ausland.",
+      "Er ist außerhalb seines Herkunftslandes, fürchtet Verfolgung und kann oder will dort keinen Schutz suchen.",
+      "Er zieht nur für eine bessere Arbeitsstelle um."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-auslaender",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Wer gilt in Deutschland als Ausländer?",
+    "question": "Wer gilt in Deutschland als Ausländer?",
+    "answer": "Ein Mensch ohne deutsche Staatsangehörigkeit."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-auslaender",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wer gilt in Deutschland als Ausländer?",
+    "question": "Wer gilt in Deutschland als Ausländer?",
+    "options": [
+      "Jeder Mensch, der im Ausland geboren wurde.",
+      "Jeder Mensch, dessen Eltern eingewandert sind.",
+      "Ein Mensch ohne deutsche Staatsangehörigkeit."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-auslaender",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wer gilt in Deutschland als Ausländer?",
+    "question": "Wer gilt in Deutschland als Ausländer?",
+    "options": [
+      "Jeder Mensch, der im Ausland geboren wurde.",
+      "Jeder Mensch, dessen Eltern eingewandert sind.",
+      "Ein Mensch ohne deutsche Staatsangehörigkeit."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-hintergrund",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "question": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "answer": "Er selbst oder mindestens ein Elternteil wurde ohne deutsche Staatsangehörigkeit geboren."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-hintergrund",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "question": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "options": [
+      "Er selbst oder mindestens ein Elternteil wurde ohne deutsche Staatsangehörigkeit geboren.",
+      "Er war einmal im Urlaub im Ausland.",
+      "Er spricht zwei Sprachen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-hintergrund",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "question": "Wann hat ein Mensch nach Destatis einen Migrationshintergrund?",
+    "options": [
+      "Er selbst oder mindestens ein Elternteil wurde ohne deutsche Staatsangehörigkeit geboren.",
+      "Er war einmal im Urlaub im Ausland.",
+      "Er spricht zwei Sprachen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-karte-rot",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Was zeigen rote Pfeile auf der Karte M1?",
+    "question": "Was zeigen rote Pfeile auf der Karte M1?",
+    "answer": "Internationale Fluchtbewegungen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-practice-rot",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was zeigen rote Pfeile auf der Karte M1?",
+    "question": "Was zeigen rote Pfeile auf der Karte M1?",
+    "options": [
+      "Arbeitsmigration",
+      "Internationale Fluchtbewegungen.",
+      "Staatsgrenzen"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-quiz-rot",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was zeigen rote Pfeile auf der Karte M1?",
+    "question": "Was zeigen rote Pfeile auf der Karte M1?",
+    "options": [
+      "Arbeitsmigration",
+      "Internationale Fluchtbewegungen.",
+      "Staatsgrenzen"
     ],
     "correct": 1
   }
