@@ -3739,6 +3739,1237 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "correct": 1
   }
 ]);
+// Arbeitsblätter Stadtgrün und Stoffkreisläufe – 10.12.2026
+BIO_OEKOSYSTEM_CONTENT.push(...[
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Parks – grüne Lungen der Stadt",
+    "summary": "Arbeitsblatt: Stadt und Park vergleichen, Luftaustausch erklären und die Bedeutung der Parks begründen.",
+    "sections": [
+      {
+        "heading": "Aufgabe A1 – Vergleich im Sommer",
+        "text": "h = höher, n = niedriger. Reihenfolge: Innenstadt (City) / Park. Abgase und Staub: h / n. Sauerstoff: n / h. CO₂: h / n. Temperatur: h / n. Luftfeuchtigkeit: n / h. Das ist die vereinfachte Lösung des Arbeitsblatts. Sauerstoff- und CO₂-Werte können in Wirklichkeit je nach Ort, Tageszeit und Wetter unterschiedlich sein."
+      },
+      {
+        "heading": "A1 – Was sagt die Tabelle aus?",
+        "text": "Parks machen das Leben in der Stadt angenehmer. Dort ist es im Sommer oft kühler, die Luft ist feuchter und Pflanzen können Staub aus der Luft abfangen."
+      },
+      {
+        "heading": "Warum ist es im Park kühler?",
+        "text": "Bäume geben Schatten. Über ihre Blätter verdunstet Wasser. Diese Verdunstung kühlt die Umgebung. Straßen und Häuser speichern dagegen viel Wärme."
+      },
+      {
+        "heading": "Aufgabe A2 – Luftaustausch in der Nacht",
+        "text": "Die Innenstadt ist oft wärmer als der grüne Stadtrand. Warme Luft kann über der Stadt aufsteigen. Kühlere Luft aus Parks und vom Stadtrand kann am Boden in die Stadt strömen. So wird die Innenstadt abgekühlt. Merke: Warmluft steigt auf; Kaltluft strömt nach."
+      },
+      {
+        "heading": "Aufgabe A3 – Warum grüne Lungen?",
+        "text": "Bei der Fotosynthese nehmen Pflanzen mithilfe von Licht Kohlendioxid (CO₂) auf und geben Sauerstoff (O₂) ab. Blätter können außerdem Staub festhalten. Deshalb nennt man Parks bildlich die grünen Lungen der Stadt. Eine menschliche Lunge funktioniert anders: Sie nimmt Sauerstoff auf und gibt CO₂ ab. Pflanzen atmen ebenfalls, auch nachts."
+      }
+    ],
+    "memory": "Parks spenden Schatten, kühlen durch Verdunstung, fangen Staub ab und betreiben bei Licht Fotosynthese."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wie unterscheiden sich Park und Innenstadt im Sommer?",
+    "question": "Wie unterscheiden sich Park und Innenstadt im Sommer?",
+    "answer": "Im Park ist es oft kühler und feuchter. Meist gibt es dort weniger Staub und Abgase."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wie funktioniert der Luftaustausch nachts?",
+    "question": "Wie funktioniert der Luftaustausch nachts?",
+    "answer": "Warme Luft kann über der Innenstadt aufsteigen. Kühle Luft kann vom grünen Stadtrand in die Stadt nachströmen."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Warum heißen Parks grüne Lungen?",
+    "question": "Warum heißen Parks grüne Lungen?",
+    "answer": "Pflanzen nehmen bei der Fotosynthese CO₂ auf und geben Sauerstoff ab. Sie können auch Staub festhalten."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Warum kühlen Bäume?",
+    "question": "Warum kühlen Bäume?",
+    "answer": "Sie spenden Schatten und verdunsten Wasser über ihre Blätter."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wo ist die Temperatur an einem heißen Sommertag meistens niedriger?",
+    "question": "Wo ist die Temperatur an einem heißen Sommertag meistens niedriger?",
+    "options": [
+      "Im Park.",
+      "Auf einer stark aufgeheizten Straße.",
+      "Überall gleich."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie ist die Luftfeuchtigkeit laut Arbeitsblatt im Park?",
+    "question": "Wie ist die Luftfeuchtigkeit laut Arbeitsblatt im Park?",
+    "options": [
+      "Niedriger.",
+      "Höher.",
+      "Immer null."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wo gibt es laut Tabelle mehr Staub und Abgase?",
+    "question": "Wo gibt es laut Tabelle mehr Staub und Abgase?",
+    "options": [
+      "Im Park.",
+      "Überall exakt gleich.",
+      "In der Innenstadt."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Luft steigt über der Innenstadt auf?",
+    "question": "Welche Luft steigt über der Innenstadt auf?",
+    "options": [
+      "Warme Luft.",
+      "Kalte Luft.",
+      "Nur Sauerstoff."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wohin kann kühlere Luft vom Stadtrand strömen?",
+    "question": "Wohin kann kühlere Luft vom Stadtrand strömen?",
+    "options": [
+      "Nur ins Weltall.",
+      "In die Innenstadt.",
+      "In die Sonne."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum nennt man Parks grüne Lungen?",
+    "question": "Warum nennt man Parks grüne Lungen?",
+    "options": [
+      "Bäume haben menschliche Lungen.",
+      "Parks erzeugen Abgase.",
+      "Pflanzen nehmen bei Licht CO₂ auf und geben Sauerstoff ab."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum können Parks die Stadt kühlen?",
+    "question": "Warum können Parks die Stadt kühlen?",
+    "options": [
+      "Durch Schatten und Verdunstung.",
+      "Durch Streusalz.",
+      "Durch mehr Asphalt."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wo ist die Temperatur an einem heißen Sommertag meistens niedriger?",
+    "question": "Wo ist die Temperatur an einem heißen Sommertag meistens niedriger?",
+    "options": [
+      "Im Park.",
+      "Auf einer stark aufgeheizten Straße.",
+      "Überall gleich."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie ist die Luftfeuchtigkeit laut Arbeitsblatt im Park?",
+    "question": "Wie ist die Luftfeuchtigkeit laut Arbeitsblatt im Park?",
+    "options": [
+      "Niedriger.",
+      "Höher.",
+      "Immer null."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wo gibt es laut Tabelle mehr Staub und Abgase?",
+    "question": "Wo gibt es laut Tabelle mehr Staub und Abgase?",
+    "options": [
+      "Im Park.",
+      "Überall exakt gleich.",
+      "In der Innenstadt."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Luft steigt über der Innenstadt auf?",
+    "question": "Welche Luft steigt über der Innenstadt auf?",
+    "options": [
+      "Warme Luft.",
+      "Kalte Luft.",
+      "Nur Sauerstoff."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wohin kann kühlere Luft vom Stadtrand strömen?",
+    "question": "Wohin kann kühlere Luft vom Stadtrand strömen?",
+    "options": [
+      "Nur ins Weltall.",
+      "In die Innenstadt.",
+      "In die Sonne."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum nennt man Parks grüne Lungen?",
+    "question": "Warum nennt man Parks grüne Lungen?",
+    "options": [
+      "Bäume haben menschliche Lungen.",
+      "Parks erzeugen Abgase.",
+      "Pflanzen nehmen bei Licht CO₂ auf und geben Sauerstoff ab."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum können Parks die Stadt kühlen?",
+    "question": "Warum können Parks die Stadt kühlen?",
+    "options": [
+      "Durch Schatten und Verdunstung.",
+      "Durch Streusalz.",
+      "Durch mehr Asphalt."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Straßenbäume leisten viel – aber sie haben es nicht leicht",
+    "summary": "Arbeitsblatt: 14 Fachbegriffe am Baum zuordnen und Belastungen erklären.",
+    "sections": [
+      {
+        "heading": "Aufgabe A1 – Wasser und Wetter (1–5)",
+        "text": "1 Luftfeuchtigkeit/Wolkenbildung: Wasser ist als Wasserdampf in der Luft; daraus können Wolken entstehen. 2 Niederschlag: z. B. Regen. 3 Grundwasser: Wasser unter der Erde. 4 Wasseraufnahme: Wurzeln nehmen Wasser auf. 5 Transpiration: Wasser verdunstet über die Blätter und kühlt die Umgebung."
+      },
+      {
+        "heading": "A1 – Wachstum und Laub (6–11)",
+        "text": "6 Mineralstoffaufnahme: Wurzeln nehmen gelöste Mineralstoffe auf. 7 Aufbau von Biomasse: Der Baum bildet neue Blätter, Holz und Wurzeln. 8 Laubfall: Blätter fallen ab. 9 Abbau der Laubstreu: Bodentiere, Pilze und Bakterien zersetzen die Blätter. 10 Humusbildung: Aus einem Teil der Reste entsteht Humus. 11 Mineralstoffe: Beim weiteren Abbau werden Mineralstoffe freigesetzt, die Pflanzen wieder aufnehmen können."
+      },
+      {
+        "heading": "A1 – Luft (12–14)",
+        "text": "12 Staubfilter: Blätter halten Staub fest. 13 Sauerstoffabgabe: Bei der Fotosynthese gibt der Baum Sauerstoff ab. 14 Kohlendioxidaufnahme: Bei der Fotosynthese nimmt der Baum CO₂ auf."
+      },
+      {
+        "heading": "Aufgabe A2 – Pflaster und Schadstoffe",
+        "text": "Bodenversiegelung durch Pflaster oder Asphalt: Weniger Regenwasser gelangt zu den Wurzeln. Der Baum kann zu wenig Wasser bekommen. Luftschadstoffe und Streusalz können den Baum schädigen. Er wird schwächer, kann krank werden und im schlimmsten Fall absterben."
+      },
+      {
+        "heading": "A2 – Rinde, Laub und Boden",
+        "text": "Verletzte Rinde (z. B. durch Nägel): Pilze können eindringen; bei starken Schäden kann der Stofftransport gestört werden. Entferntes Laub: Es bleibt weniger Material für die Humusbildung. Öl oder andere Schadstoffe im Boden können Wurzeln schädigen und den Baum schwächen."
+      },
+      {
+        "heading": "Wie helfen Straßenbäume der Stadt?",
+        "text": "Sie spenden Schatten, kühlen durch Verdunstung, fangen Staub ab und betreiben Fotosynthese."
+      }
+    ],
+    "memory": "Straßenbäume brauchen Wasser, Mineralstoffe, Platz für ihre Wurzeln und eine gesunde Rinde."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was ist Transpiration?",
+    "question": "Was ist Transpiration?",
+    "answer": "Wasser verdunstet über die Blätter."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was bedeutet Biomasse?",
+    "question": "Was bedeutet Biomasse?",
+    "answer": "Die Masse lebender oder aus Lebewesen stammender organischer Stoffe. Beim Baum z. B. Holz, Blätter und Wurzeln."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was ist Bodenversiegelung?",
+    "question": "Was ist Bodenversiegelung?",
+    "answer": "Der Boden ist z. B. mit Asphalt oder Pflaster bedeckt. Wasser kann schlechter versickern."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Warum sind Nägel in der Rinde schädlich?",
+    "question": "Warum sind Nägel in der Rinde schädlich?",
+    "answer": "Durch Verletzungen können Pilze eindringen. Bei starken Schäden kann der Stofftransport gestört werden."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Warum ist Laub für den Boden wichtig?",
+    "question": "Warum ist Laub für den Boden wichtig?",
+    "answer": "Es liefert Material für Humus und für die Rückführung von Mineralstoffen."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-card-6",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was nehmen Wurzeln auf?",
+    "question": "Was nehmen Wurzeln auf?",
+    "answer": "Wasser und darin gelöste Mineralstoffe."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Nummer steht auf dem Blatt für Transpiration?",
+    "question": "Welche Nummer steht auf dem Blatt für Transpiration?",
+    "options": [
+      "4",
+      "5",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeutet Transpiration?",
+    "question": "Was bedeutet Transpiration?",
+    "options": [
+      "Wasser verdunstet über die Blätter.",
+      "Der Baum nimmt Staub über die Wurzeln auf.",
+      "Blätter fallen im Herbst."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was ist Nummer 7 auf dem Arbeitsblatt?",
+    "question": "Was ist Nummer 7 auf dem Arbeitsblatt?",
+    "options": [
+      "Grundwasser.",
+      "Niederschlag.",
+      "Aufbau von Biomasse."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was ist Nummer 12?",
+    "question": "Was ist Nummer 12?",
+    "options": [
+      "Staubfilter.",
+      "Laubfall.",
+      "Humusbildung."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was bedeuten Nummer 13 und 14?",
+    "question": "Was bedeuten Nummer 13 und 14?",
+    "options": [
+      "Laubfall und Humusbildung.",
+      "Sauerstoffabgabe und Kohlendioxidaufnahme.",
+      "Wasseraufnahme und Niederschlag."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum schadet Bodenversiegelung?",
+    "question": "Warum schadet Bodenversiegelung?",
+    "options": [
+      "Der Baum bekommt zu viel Sonnenlicht.",
+      "Der Baum wächst schneller.",
+      "Weniger Regenwasser erreicht die Wurzeln."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was kann bei beschädigter Rinde passieren?",
+    "question": "Was kann bei beschädigter Rinde passieren?",
+    "options": [
+      "Pilze können eindringen.",
+      "Die Rinde wird zu Pflaster.",
+      "Der Baum bekommt mehr Wasser."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum kann das Entfernen von Laub schaden?",
+    "question": "Warum kann das Entfernen von Laub schaden?",
+    "options": [
+      "Es entsteht mehr Humus.",
+      "Es bleibt weniger Material zur Humusbildung.",
+      "Der Baum erhält dadurch mehr Mineralstoffe."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-practice-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Stoffe können Straßenbäume schädigen?",
+    "question": "Welche Stoffe können Straßenbäume schädigen?",
+    "options": [
+      "Sonnenlicht und Regen.",
+      "Sauerstoff und Schatten.",
+      "Streusalz und Öl im Boden."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Nummer steht auf dem Blatt für Transpiration?",
+    "question": "Welche Nummer steht auf dem Blatt für Transpiration?",
+    "options": [
+      "4",
+      "5",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeutet Transpiration?",
+    "question": "Was bedeutet Transpiration?",
+    "options": [
+      "Wasser verdunstet über die Blätter.",
+      "Der Baum nimmt Staub über die Wurzeln auf.",
+      "Blätter fallen im Herbst."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was ist Nummer 7 auf dem Arbeitsblatt?",
+    "question": "Was ist Nummer 7 auf dem Arbeitsblatt?",
+    "options": [
+      "Grundwasser.",
+      "Niederschlag.",
+      "Aufbau von Biomasse."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was ist Nummer 12?",
+    "question": "Was ist Nummer 12?",
+    "options": [
+      "Staubfilter.",
+      "Laubfall.",
+      "Humusbildung."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was bedeuten Nummer 13 und 14?",
+    "question": "Was bedeuten Nummer 13 und 14?",
+    "options": [
+      "Laubfall und Humusbildung.",
+      "Sauerstoffabgabe und Kohlendioxidaufnahme.",
+      "Wasseraufnahme und Niederschlag."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum schadet Bodenversiegelung?",
+    "question": "Warum schadet Bodenversiegelung?",
+    "options": [
+      "Der Baum bekommt zu viel Sonnenlicht.",
+      "Der Baum wächst schneller.",
+      "Weniger Regenwasser erreicht die Wurzeln."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was kann bei beschädigter Rinde passieren?",
+    "question": "Was kann bei beschädigter Rinde passieren?",
+    "options": [
+      "Pilze können eindringen.",
+      "Die Rinde wird zu Pflaster.",
+      "Der Baum bekommt mehr Wasser."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-8",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum kann das Entfernen von Laub schaden?",
+    "question": "Warum kann das Entfernen von Laub schaden?",
+    "options": [
+      "Es entsteht mehr Humus.",
+      "Es bleibt weniger Material zur Humusbildung.",
+      "Der Baum erhält dadurch mehr Mineralstoffe."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-strassenbaeume-quiz-9",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Stoffe können Straßenbäume schädigen?",
+    "question": "Welche Stoffe können Straßenbäume schädigen?",
+    "options": [
+      "Sonnenlicht und Regen.",
+      "Sauerstoff und Schatten.",
+      "Streusalz und Öl im Boden."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Recycling im Wald – Zersetzung und Humus",
+    "summary": "Arbeitsblatt 35: Wie aus Laub wieder Nährstoffe für Pflanzen werden.",
+    "sections": [
+      {
+        "heading": "Laubstreu",
+        "text": "Abgefallene Blätter und andere abgestorbene Pflanzenreste auf dem Boden heißen Laubstreu."
+      },
+      {
+        "heading": "1 – Bodentiere zerkleinern Laub",
+        "text": "Tausendfüßer und Kellerasseln fressen abgestorbene Blätter. Sie zerkleinern sie und scheiden Reste als Kot aus."
+      },
+      {
+        "heading": "2 – Regenwürmer",
+        "text": "Regenwürmer fressen abgestorbene Pflanzenreste und Erde. Sie mischen organische Reste mit dem Boden und scheiden Kot aus."
+      },
+      {
+        "heading": "3 – Humusbildung",
+        "text": "Aus einem Teil der zersetzten Pflanzenreste und Ausscheidungen entsteht Humus. Humus ist organisches Material im Boden; er verbessert unter anderem die Wasserspeicherung."
+      },
+      {
+        "heading": "4 – Weitere Zersetzung",
+        "text": "Bakterien und Pilze bauen organische Reste und Humus weiter ab. Die kleinen Lebewesen nennt man Zersetzer (Destruenten)."
+      },
+      {
+        "heading": "5–7 – Was wird beim Abbau frei?",
+        "text": "5 Mineralstoffe; 6 Wasser (H₂O); 7 Kohlendioxid (CO₂). Die Wurzeln nehmen Wasser und gelöste Mineralstoffe auf. CO₂ gelangt in die Luft und kann von Blättern bei der Fotosynthese aufgenommen werden."
+      },
+      {
+        "heading": "Warum Recycling?",
+        "text": "Der Baum verliert Blätter. Bodentiere und Mikroorganismen bauen sie ab. Mineralstoffe werden wieder verfügbar und der Baum kann weiter wachsen. Die Nummern sind eine fachlich vereinfachte Rekonstruktion des teilweise schwer lesbaren Arbeitsblatts."
+      }
+    ],
+    "memory": "Laub → Bodentiere und Mikroorganismen → Humus und Mineralstoffe → Pflanzenwachstum."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was ist Laubstreu?",
+    "question": "Was ist Laubstreu?",
+    "answer": "Abgefallene Blätter und andere abgestorbene Pflanzenreste auf dem Boden."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Welche Tiere zerkleinern Laub?",
+    "question": "Welche Tiere zerkleinern Laub?",
+    "answer": "Zum Beispiel Tausendfüßer und Kellerasseln."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was machen Regenwürmer?",
+    "question": "Was machen Regenwürmer?",
+    "answer": "Sie fressen organische Reste und mischen sie mit dem Boden."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was sind Zersetzer?",
+    "question": "Was sind Zersetzer?",
+    "answer": "Lebewesen, die abgestorbene Reste abbauen, z. B. Pilze und Bakterien."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was entsteht beim weiteren Abbau?",
+    "question": "Was entsteht beim weiteren Abbau?",
+    "answer": "Mineralstoffe, Wasser (H₂O) und Kohlendioxid (CO₂)."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was ist Laubstreu?",
+    "question": "Was ist Laubstreu?",
+    "options": [
+      "Abgefallene Blätter und Pflanzenreste.",
+      "Frische Blätter in der Krone.",
+      "Grundwasser."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Tiere zerkleinern Laub?",
+    "question": "Welche Tiere zerkleinern Laub?",
+    "options": [
+      "Rehe und Füchse.",
+      "Kellerasseln und Tausendfüßer.",
+      "Adler und Meisen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was mischen Regenwürmer mit Erde?",
+    "question": "Was mischen Regenwürmer mit Erde?",
+    "options": [
+      "Steine aus Beton.",
+      "Streusalz.",
+      "Abgestorbene Pflanzenreste."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Lebewesen bauen Humus weiter ab?",
+    "question": "Welche Lebewesen bauen Humus weiter ab?",
+    "options": [
+      "Bakterien und Pilze.",
+      "Nur Rehe.",
+      "Nur Bäume."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Formel steht für Wasser?",
+    "question": "Welche Formel steht für Wasser?",
+    "options": [
+      "O₂",
+      "H₂O",
+      "CO₂"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was nehmen die Wurzeln wieder auf?",
+    "question": "Was nehmen die Wurzeln wieder auf?",
+    "options": [
+      "Nur Sonnenlicht.",
+      "Blätter aus der Luft.",
+      "Wasser und gelöste Mineralstoffe."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was ist Laubstreu?",
+    "question": "Was ist Laubstreu?",
+    "options": [
+      "Abgefallene Blätter und Pflanzenreste.",
+      "Frische Blätter in der Krone.",
+      "Grundwasser."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Tiere zerkleinern Laub?",
+    "question": "Welche Tiere zerkleinern Laub?",
+    "options": [
+      "Rehe und Füchse.",
+      "Kellerasseln und Tausendfüßer.",
+      "Adler und Meisen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was mischen Regenwürmer mit Erde?",
+    "question": "Was mischen Regenwürmer mit Erde?",
+    "options": [
+      "Steine aus Beton.",
+      "Streusalz.",
+      "Abgestorbene Pflanzenreste."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Lebewesen bauen Humus weiter ab?",
+    "question": "Welche Lebewesen bauen Humus weiter ab?",
+    "options": [
+      "Bakterien und Pilze.",
+      "Nur Rehe.",
+      "Nur Bäume."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Formel steht für Wasser?",
+    "question": "Welche Formel steht für Wasser?",
+    "options": [
+      "O₂",
+      "H₂O",
+      "CO₂"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-waldrecycling-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was nehmen die Wurzeln wieder auf?",
+    "question": "Was nehmen die Wurzeln wieder auf?",
+    "options": [
+      "Nur Sonnenlicht.",
+      "Blätter aus der Luft.",
+      "Wasser und gelöste Mineralstoffe."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Der Kreislauf des Sauerstoffs und des Kohlenstoffs",
+    "summary": "Arbeitsblatt 39: Fotosynthese, Atmung, Zersetzung und der Weg des Kohlenstoffs.",
+    "sections": [
+      {
+        "heading": "Aufgabe 1 – Fotosynthese",
+        "text": "Pflanzen brauchen Licht, Wasser (H₂O) und Kohlendioxid (CO₂). Bei der Fotosynthese bilden sie Zucker und geben Sauerstoff (O₂) ab. Der Zucker liefert Energie und Baustoffe für das Wachstum."
+      },
+      {
+        "heading": "Sauerstoffkreislauf",
+        "text": "Pflanze → Sauerstoff in der Luft → Menschen, Tiere, Pflanzen und viele Bodenlebewesen nutzen Sauerstoff bei der Atmung. Dabei wird unter anderem CO₂ frei. Pflanzen können dieses CO₂ bei Licht wieder für die Fotosynthese nutzen."
+      },
+      {
+        "heading": "Kohlenstoffkreislauf – Nahrung",
+        "text": "Kohlenstoff ist im CO₂ enthalten. Pflanzen bauen ihn bei der Fotosynthese in Zucker und andere organische Stoffe ein. Pflanzenfresser nehmen Kohlenstoff über ihre Nahrung auf. Fleischfresser können ihn über andere Tiere aufnehmen."
+      },
+      {
+        "heading": "Kohlenstoffkreislauf – Boden",
+        "text": "Laub, Kot und tote Lebewesen gelangen auf den Boden. Bodentiere, Pilze und Bakterien zersetzen diese Reste. Bei der Atmung vieler Zersetzer werden Sauerstoff verbraucht sowie CO₂ und Wasser abgegeben. Ein Teil des Kohlenstoffs bleibt im Humus gespeichert."
+      },
+      {
+        "heading": "Aufgabe 1 – Die wichtigsten Pfeile",
+        "text": "Licht → Baum; Wasser aus dem Boden → Wurzeln; CO₂ aus der Luft → Blätter; Sauerstoff aus der Fotosynthese → Luft → Atmung von Tieren und Bodenlebewesen; CO₂ aus der Atmung → Luft → Pflanzen; Laub und tote Reste → Zersetzer; bei der Zersetzung entstehendes Wasser → Boden."
+      },
+      {
+        "heading": "Aufgabe 2 – Die Reise des Kohlenstoffs",
+        "text": "CO₂ aus der Luft → Pflanze → Pflanzenfresser → eventuell Fleischfresser. Durch Atmung und Zersetzung gelangt ein Teil des Kohlenstoffs als CO₂ zurück in die Luft. Pflanzen können ihn wieder aufnehmen."
+      },
+      {
+        "heading": "Wichtig: Die Formeln",
+        "text": "O₂ = Sauerstoff. CO₂ = Kohlendioxid. H₂O = Wasser. Auch Pflanzen atmen Tag und Nacht. Fotosynthese findet nur bei ausreichendem Licht statt."
+      }
+    ],
+    "memory": "Fotosynthese: Wasser + CO₂ + Lichtenergie → Zucker + Sauerstoff. Atmung und Zersetzung geben CO₂ zurück."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-1",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was brauchen Pflanzen zur Fotosynthese?",
+    "question": "Was brauchen Pflanzen zur Fotosynthese?",
+    "answer": "Licht, Wasser und Kohlendioxid."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-2",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was entsteht bei der Fotosynthese?",
+    "question": "Was entsteht bei der Fotosynthese?",
+    "answer": "Zucker und Sauerstoff."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-3",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wie gelangt Kohlenstoff in Tiere?",
+    "question": "Wie gelangt Kohlenstoff in Tiere?",
+    "answer": "Über ihre Nahrung, z. B. Pflanzen oder andere Tiere."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-4",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Wie gelangt Kohlenstoff zurück in die Luft?",
+    "question": "Wie gelangt Kohlenstoff zurück in die Luft?",
+    "answer": "Unter anderem durch Atmung und Zersetzung als CO₂."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Was bedeuten O₂, CO₂ und H₂O?",
+    "question": "Was bedeuten O₂, CO₂ und H₂O?",
+    "answer": "Sauerstoff, Kohlendioxid und Wasser."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-card-6",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Atmen Pflanzen auch?",
+    "question": "Atmen Pflanzen auch?",
+    "answer": "Ja, Pflanzen atmen Tag und Nacht. Bei ausreichendem Licht betreiben sie zusätzlich Fotosynthese."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was ist CO₂?",
+    "question": "Was ist CO₂?",
+    "options": [
+      "Kohlendioxid.",
+      "Wasser.",
+      "Sauerstoff."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welches Gas entsteht bei der Fotosynthese?",
+    "question": "Welches Gas entsteht bei der Fotosynthese?",
+    "options": [
+      "Stickstoff.",
+      "Sauerstoff (O₂).",
+      "Kein Gas."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was benötigen Pflanzen für die Fotosynthese?",
+    "question": "Was benötigen Pflanzen für die Fotosynthese?",
+    "options": [
+      "Nur Sauerstoff.",
+      "Nur Erde.",
+      "Licht, Wasser und Kohlendioxid."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie gelangt Kohlenstoff vom Baum in ein Reh?",
+    "question": "Wie gelangt Kohlenstoff vom Baum in ein Reh?",
+    "options": [
+      "Über gefressene Pflanzenteile.",
+      "Durch Regen.",
+      "Nur durch Einatmen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wie gelangt Kohlenstoff wieder in die Luft?",
+    "question": "Wie gelangt Kohlenstoff wieder in die Luft?",
+    "options": [
+      "Nur über Wasseraufnahme.",
+      "Durch Atmung und Zersetzung als CO₂.",
+      "Er verschwindet vollständig."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Aussage stimmt?",
+    "question": "Welche Aussage stimmt?",
+    "options": [
+      "Pflanzen atmen nie.",
+      "Pflanzen betreiben ohne Licht Fotosynthese.",
+      "Pflanzen atmen Tag und Nacht."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
+    "question": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
+    "options": [
+      "Er bleibt im Humus gespeichert.",
+      "Er wird immer zu Sauerstoff.",
+      "Er verschwindet sofort."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was ist CO₂?",
+    "question": "Was ist CO₂?",
+    "options": [
+      "Kohlendioxid.",
+      "Wasser.",
+      "Sauerstoff."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welches Gas entsteht bei der Fotosynthese?",
+    "question": "Welches Gas entsteht bei der Fotosynthese?",
+    "options": [
+      "Stickstoff.",
+      "Sauerstoff (O₂).",
+      "Kein Gas."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was benötigen Pflanzen für die Fotosynthese?",
+    "question": "Was benötigen Pflanzen für die Fotosynthese?",
+    "options": [
+      "Nur Sauerstoff.",
+      "Nur Erde.",
+      "Licht, Wasser und Kohlendioxid."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie gelangt Kohlenstoff vom Baum in ein Reh?",
+    "question": "Wie gelangt Kohlenstoff vom Baum in ein Reh?",
+    "options": [
+      "Über gefressene Pflanzenteile.",
+      "Durch Regen.",
+      "Nur durch Einatmen."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wie gelangt Kohlenstoff wieder in die Luft?",
+    "question": "Wie gelangt Kohlenstoff wieder in die Luft?",
+    "options": [
+      "Nur über Wasseraufnahme.",
+      "Durch Atmung und Zersetzung als CO₂.",
+      "Er verschwindet vollständig."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Aussage stimmt?",
+    "question": "Welche Aussage stimmt?",
+    "options": [
+      "Pflanzen atmen nie.",
+      "Pflanzen betreiben ohne Licht Fotosynthese.",
+      "Pflanzen atmen Tag und Nacht."
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-sauerstoff-kohlenstoff-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
+    "question": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
+    "options": [
+      "Er bleibt im Humus gespeichert.",
+      "Er wird immer zu Sauerstoff.",
+      "Er verschwindet sofort."
+    ],
+    "correct": 0
+  }
+]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
 // Mathe: Malaufgaben passend zu Zeiteinheiten.
