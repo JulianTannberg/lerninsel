@@ -3752,7 +3752,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "sections": [
       {
         "heading": "Aufgabe A1 – Vergleich im Sommer",
-        "text": "h = höher, n = niedriger. Reihenfolge: Innenstadt (City) / Park. Abgase und Staub: h / n. Sauerstoff: n / h. CO₂: h / n. Temperatur: h / n. Luftfeuchtigkeit: n / h. Das ist die vereinfachte Lösung des Arbeitsblatts. Sauerstoff- und CO₂-Werte können in Wirklichkeit je nach Ort, Tageszeit und Wetter unterschiedlich sein."
+        "text": "h = höher, n = niedriger. Reihenfolge: Innenstadt (City) / Park. Abgase und Staub: h / n. Sauerstoff: n / h. CO₂: h / n. Temperatur: h / n. Luftfeuchtigkeit: n / h. Das ist die erwartete, vereinfachte Lösung des Arbeitsblatts. In Wirklichkeit ist der Sauerstoffgehalt der Außenluft fast überall gleich (rund 21 %). Auch CO₂, Staub und Luftfeuchtigkeit können je nach Wetter, Ort und Tageszeit unterschiedlich sein."
       },
       {
         "heading": "A1 – Was sagt die Tabelle aus?",
@@ -3764,11 +3764,11 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe A2 – Luftaustausch in der Nacht",
-        "text": "Die Innenstadt ist oft wärmer als der grüne Stadtrand. Warme Luft kann über der Stadt aufsteigen. Kühlere Luft aus Parks und vom Stadtrand kann am Boden in die Stadt strömen. So wird die Innenstadt abgekühlt. Merke: Warmluft steigt auf; Kaltluft strömt nach."
+        "text": "Besonders in klaren, windschwachen Nächten kann sich der grüne Stadtrand stärker abkühlen als die Innenstadt. Im vereinfachten Bild steigt warme Luft über der Stadt auf und strömt oben nach außen. Kühlere Luft kann am Boden vom Stadtrand in die Stadt nachströmen. Das kann die Stadt abkühlen. Nicht jede Nacht verläuft der Luftaustausch so."
       },
       {
         "heading": "Aufgabe A3 – Warum grüne Lungen?",
-        "text": "Bei der Fotosynthese nehmen Pflanzen mithilfe von Licht Kohlendioxid (CO₂) auf und geben Sauerstoff (O₂) ab. Blätter können außerdem Staub festhalten. Deshalb nennt man Parks bildlich die grünen Lungen der Stadt. Eine menschliche Lunge funktioniert anders: Sie nimmt Sauerstoff auf und gibt CO₂ ab. Pflanzen atmen ebenfalls, auch nachts."
+        "text": "Bei der Fotosynthese nehmen Pflanzen mithilfe von Licht Kohlendioxid (CO₂) auf und geben Sauerstoff (O₂) ab. Blätter können außerdem Staub festhalten. Deshalb nennt man Parks bildlich die grünen Lungen der Stadt. Eine menschliche Lunge funktioniert anders: Über sie nimmt der Körper Sauerstoff auf und gibt CO₂ ab. Pflanzen betreiben auch Zellatmung, tagsüber und nachts. Dabei verbrauchen sie Sauerstoff und geben CO₂ ab."
       }
     ],
     "memory": "Parks spenden Schatten, kühlen durch Verdunstung, fangen Staub ab und betreiben bei Licht Fotosynthese."
@@ -3781,7 +3781,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wie unterscheiden sich Park und Innenstadt im Sommer?",
     "question": "Wie unterscheiden sich Park und Innenstadt im Sommer?",
-    "answer": "Im Park ist es oft kühler und feuchter. Meist gibt es dort weniger Staub und Abgase."
+    "answer": "Im Park ist es an heißen Sommertagen oft kühler und die Luftfeuchtigkeit kann höher sein. Pflanzen können Staub festhalten. Die Luft ist nicht in jedem Park automatisch sauberer."
   },
   {
     "subject": "natur",
@@ -3864,8 +3864,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-stadtparks-practice-4",
     "kind": "practice",
     "type": "mcq",
-    "title": "Welche Luft steigt über der Innenstadt auf?",
-    "question": "Welche Luft steigt über der Innenstadt auf?",
+    "title": "Welche Luft steigt im vereinfachten Bild über der Innenstadt auf?",
+    "question": "Welche Luft steigt im vereinfachten Bild über der Innenstadt auf?",
     "options": [
       "Warme Luft.",
       "Kalte Luft.",
@@ -3969,8 +3969,8 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "id": "n-eco-stadtparks-quiz-4",
     "kind": "quiz",
     "type": "mcq",
-    "title": "Welche Luft steigt über der Innenstadt auf?",
-    "question": "Welche Luft steigt über der Innenstadt auf?",
+    "title": "Welche Luft steigt im vereinfachten Bild über der Innenstadt auf?",
+    "question": "Welche Luft steigt im vereinfachten Bild über der Innenstadt auf?",
     "options": [
       "Warme Luft.",
       "Kalte Luft.",
@@ -4034,7 +4034,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "sections": [
       {
         "heading": "Aufgabe A1 – Wasser und Wetter (1–5)",
-        "text": "1 Luftfeuchtigkeit/Wolkenbildung: Wasser ist als Wasserdampf in der Luft; daraus können Wolken entstehen. 2 Niederschlag: z. B. Regen. 3 Grundwasser: Wasser unter der Erde. 4 Wasseraufnahme: Wurzeln nehmen Wasser auf. 5 Transpiration: Wasser verdunstet über die Blätter und kühlt die Umgebung."
+        "text": "1 Luftfeuchtigkeit/Wolkenbildung: Luftfeuchtigkeit bedeutet, dass Wasser als Wasserdampf in der Luft ist. Wenn feuchte Luft abkühlt, können sich Wolken aus kleinen Wassertröpfchen oder Eiskristallen bilden. 2 Niederschlag: z. B. Regen. 3 Grundwasser: Wasser, das Hohlräume im Boden oder Gestein vollständig füllt. 4 Wasseraufnahme: Wurzeln nehmen Wasser auf. 5 Transpiration: Wasser wird vor allem über die Spaltöffnungen der Blätter als Wasserdampf abgegeben. Das kühlt die Umgebung."
       },
       {
         "heading": "A1 – Wachstum und Laub (6–11)",
@@ -4046,7 +4046,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe A2 – Pflaster und Schadstoffe",
-        "text": "Bodenversiegelung durch Pflaster oder Asphalt: Weniger Regenwasser gelangt zu den Wurzeln. Der Baum kann zu wenig Wasser bekommen. Luftschadstoffe und Streusalz können den Baum schädigen. Er wird schwächer, kann krank werden und im schlimmsten Fall absterben."
+        "text": "Bodenversiegelung durch Pflaster oder Asphalt: Weniger Regenwasser gelangt zu den Wurzeln. Der Baum kann zu wenig Wasser bekommen. Luftschadstoffe und Streusalz können den Baum schädigen. Er wird schwächer, kann krank werden und im schlimmsten Fall absterben. Verdichteter Boden und wenig Platz für die Wurzeln belasten Straßenbäume zusätzlich."
       },
       {
         "heading": "A2 – Rinde, Laub und Boden",
@@ -4077,7 +4077,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Was bedeutet Biomasse?",
     "question": "Was bedeutet Biomasse?",
-    "answer": "Die Masse lebender oder aus Lebewesen stammender organischer Stoffe. Beim Baum z. B. Holz, Blätter und Wurzeln."
+    "answer": "Hier ist damit die Masse des Baumgewebes gemeint, zum Beispiel Holz, Blätter und Wurzeln. Der Baum baut diese Biomasse beim Wachsen auf."
   },
   {
     "subject": "natur",
@@ -4412,19 +4412,19 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "3 – Humusbildung",
-        "text": "Aus einem Teil der zersetzten Pflanzenreste und Ausscheidungen entsteht Humus. Humus ist organisches Material im Boden; er verbessert unter anderem die Wasserspeicherung."
+        "text": "Kot, Pflanzenreste und Erde werden im Boden vermischt. Aus einem Teil der zersetzten organischen Reste entsteht Humus. Humus besteht aus abgestorbenen organischen Stoffen und ihren Umwandlungsprodukten. Er hilft dem Boden, Wasser und Nährstoffe zu speichern."
       },
       {
         "heading": "4 – Weitere Zersetzung",
-        "text": "Bakterien und Pilze bauen organische Reste und Humus weiter ab. Die kleinen Lebewesen nennt man Zersetzer (Destruenten)."
+        "text": "Bakterien und Pilze bauen organische Reste und Humus weiter ab. Man nennt sie Zersetzer (Destruenten). Beim Abbau mit Sauerstoff werden unter anderem CO₂ und Wasser frei. Außerdem werden gebundene Mineralstoffe wieder für Pflanzen verfügbar (Mineralisierung)."
       },
       {
         "heading": "5–7 – Was wird beim Abbau frei?",
-        "text": "5 Mineralstoffe; 6 Wasser (H₂O); 7 Kohlendioxid (CO₂). Die Wurzeln nehmen Wasser und gelöste Mineralstoffe auf. CO₂ gelangt in die Luft und kann von Blättern bei der Fotosynthese aufgenommen werden."
+        "text": "5 Mineralstoffe (mineralische Nährstoffe); 6 Wasser (H₂O); 7 Kohlendioxid (CO₂). Die Wurzeln nehmen Wasser und darin gelöste Mineralstoffe auf. CO₂ gelangt in die Luft und kann von Blättern bei der Fotosynthese aufgenommen werden. Achtung: O₂ ist Sauerstoff, nicht Wasser; H₂O ist Wasser, nicht Kohlendioxid."
       },
       {
         "heading": "Warum Recycling?",
-        "text": "Der Baum verliert Blätter. Bodentiere und Mikroorganismen bauen sie ab. Mineralstoffe werden wieder verfügbar und der Baum kann weiter wachsen. Die Nummern sind eine fachlich vereinfachte Rekonstruktion des teilweise schwer lesbaren Arbeitsblatts."
+        "text": "Der Baum verliert Blätter. Bodentiere und Mikroorganismen bauen sie ab. Mineralstoffe werden wieder verfügbar und der Baum kann weiter wachsen. Die Nummern sind ein fachlich begründeter Lösungsvorschlag zum Arbeitsblatt; ein offizieller Lösungsschlüssel liegt nicht vor."
       }
     ],
     "memory": "Laub → Bodentiere und Mikroorganismen → Humus und Mineralstoffe → Pflanzenwachstum."
@@ -4670,11 +4670,11 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "sections": [
       {
         "heading": "Aufgabe 1 – Fotosynthese",
-        "text": "Pflanzen brauchen Licht, Wasser (H₂O) und Kohlendioxid (CO₂). Bei der Fotosynthese bilden sie Zucker und geben Sauerstoff (O₂) ab. Der Zucker liefert Energie und Baustoffe für das Wachstum."
+        "text": "Pflanzen brauchen Licht, Wasser (H₂O) und Kohlendioxid (CO₂). Bei der Fotosynthese bilden sie Zucker (Glucose) und geben Sauerstoff (O₂) ab. Zucker speichert chemische Energie und dient als Ausgangsstoff für das Wachstum."
       },
       {
         "heading": "Sauerstoffkreislauf",
-        "text": "Pflanze → Sauerstoff in der Luft → Menschen, Tiere, Pflanzen und viele Bodenlebewesen nutzen Sauerstoff bei der Atmung. Dabei wird unter anderem CO₂ frei. Pflanzen können dieses CO₂ bei Licht wieder für die Fotosynthese nutzen."
+        "text": "Pflanze → Sauerstoff in der Luft → Menschen, Tiere, Pflanzen und viele Bodenlebewesen nutzen Sauerstoff bei der Zellatmung. Dabei werden Zucker und Sauerstoff verbraucht; CO₂ und Wasser entstehen, und nutzbare Energie wird frei. Pflanzen können dieses CO₂ bei Licht wieder für die Fotosynthese nutzen."
       },
       {
         "heading": "Kohlenstoffkreislauf – Nahrung",
@@ -4686,18 +4686,18 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       },
       {
         "heading": "Aufgabe 1 – Die wichtigsten Pfeile",
-        "text": "Licht → Baum; Wasser aus dem Boden → Wurzeln; CO₂ aus der Luft → Blätter; Sauerstoff aus der Fotosynthese → Luft → Atmung von Tieren und Bodenlebewesen; CO₂ aus der Atmung → Luft → Pflanzen; Laub und tote Reste → Zersetzer; bei der Zersetzung entstehendes Wasser → Boden."
+        "text": "Licht → Baum; Grundwasser bzw. Bodenwasser → Wurzeln → Blätter; CO₂ aus der Luft → Blätter; Sauerstoff aus der Fotosynthese → Luft → Atmung von Tieren und Bodenlebewesen; CO₂ aus der Atmung von Tieren, Pflanzen und Bodenlebewesen → Luft → Pflanzen; Laub und tote Reste → Bodentiere und andere Zersetzer; bei der Zersetzung mit Sauerstoff entstehen unter anderem CO₂ und Wasser, das auch in den Boden gelangen kann."
       },
       {
         "heading": "Aufgabe 2 – Die Reise des Kohlenstoffs",
-        "text": "CO₂ aus der Luft → Pflanze → Pflanzenfresser → eventuell Fleischfresser. Durch Atmung und Zersetzung gelangt ein Teil des Kohlenstoffs als CO₂ zurück in die Luft. Pflanzen können ihn wieder aufnehmen."
+        "text": "CO₂ aus der Luft → Pflanze → Pflanzenfresser → eventuell Fleischfresser. Pflanzen sind Produzenten, Tiere sind Konsumenten. Kot, Laub und tote Lebewesen werden von Zersetzern (Destruenten) abgebaut. Durch die Zellatmung von Pflanzen, Tieren und vielen Zersetzern gelangt ein Teil des Kohlenstoffs als CO₂ zurück in die Luft. Pflanzen können ihn wieder aufnehmen."
       },
       {
         "heading": "Wichtig: Die Formeln",
-        "text": "O₂ = Sauerstoff. CO₂ = Kohlendioxid. H₂O = Wasser. Auch Pflanzen atmen Tag und Nacht. Fotosynthese findet nur bei ausreichendem Licht statt."
+        "text": "O₂ = Sauerstoff. CO₂ = Kohlendioxid. H₂O = Wasser. C = Kohlenstoff (ein Bestandteil von CO₂, Zucker und anderen organischen Stoffen). Auch Pflanzen betreiben Tag und Nacht Zellatmung. Fotosynthese findet nur bei ausreichendem Licht statt."
       }
     ],
-    "memory": "Fotosynthese: Wasser + CO₂ + Lichtenergie → Zucker + Sauerstoff. Atmung und Zersetzung geben CO₂ zurück."
+    "memory": "Fotosynthese: Wasser + CO₂ + Lichtenergie → Zucker + Sauerstoff. Zellatmung: Zucker + Sauerstoff → CO₂ + Wasser + nutzbare Energie."
   },
   {
     "subject": "natur",
@@ -4858,7 +4858,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
     "question": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
     "options": [
-      "Er bleibt im Humus gespeichert.",
+      "Er kann im Humus gespeichert bleiben.",
       "Er wird immer zu Sauerstoff.",
       "Er verschwindet sofort."
     ],
@@ -4963,7 +4963,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "title": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
     "question": "Was passiert mit einem Teil des Kohlenstoffs im Waldboden?",
     "options": [
-      "Er bleibt im Humus gespeichert.",
+      "Er kann im Humus gespeichert bleiben.",
       "Er wird immer zu Sauerstoff.",
       "Er verschwindet sofort."
     ],
@@ -7927,7 +7927,7 @@ function withCurrentNatureLessons(items){
   NATURE_0610_CONTENT.forEach(item=>{
     const at=arr.findIndex(i=>i.id===item.id);
     if(at<0)arr.push(structuredClone(item));
-    else if(item.id.startsWith("n-eco-borkenkaefer-"))arr[at]=structuredClone(item);
+    else if(["n-eco-borkenkaefer-","n-eco-stadtparks-","n-eco-strassenbaeume-","n-eco-waldrecycling-","n-eco-sauerstoff-kohlenstoff-"].some(prefix=>item.id.startsWith(prefix)))arr[at]=structuredClone(item);
   });
   return arr
 }
