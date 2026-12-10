@@ -3752,7 +3752,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "sections": [
       {
         "heading": "Aufgabe A1 – Vergleich im Sommer",
-        "text": "h = höher, n = niedriger. Reihenfolge: Innenstadt (City) / Park. Abgase und Staub: h / n. Sauerstoff: n / h. CO₂: h / n. Temperatur: h / n. Luftfeuchtigkeit: n / h. Das ist die erwartete, vereinfachte Lösung des Arbeitsblatts. In Wirklichkeit ist der Sauerstoffgehalt der Außenluft fast überall gleich (rund 21 %). Auch CO₂, Staub und Luftfeuchtigkeit können je nach Wetter, Ort und Tageszeit unterschiedlich sein."
+        "text": "h = höher, n = niedriger. Reihenfolge: Innenstadt (City) / Park. Abgase und Staub: h / n. Sauerstoff: n / h. CO₂: h / n. Temperatur: h / n. Luftfeuchtigkeit: n / h. Für das Arbeitsblatt merken: Im Park ist die Sauerstoffmenge höher und die CO₂-Menge niedriger."
       },
       {
         "heading": "A1 – Was sagt die Tabelle aus?",
@@ -3769,9 +3769,13 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       {
         "heading": "Aufgabe A3 – Warum grüne Lungen?",
         "text": "Bei der Fotosynthese nehmen Pflanzen mithilfe von Licht Kohlendioxid (CO₂) auf und geben Sauerstoff (O₂) ab. Blätter können außerdem Staub festhalten. Deshalb nennt man Parks bildlich die grünen Lungen der Stadt. Eine menschliche Lunge funktioniert anders: Über sie nimmt der Körper Sauerstoff auf und gibt CO₂ ab. Pflanzen betreiben auch Zellatmung, tagsüber und nachts. Dabei verbrauchen sie Sauerstoff und geben CO₂ ab."
+      },
+      {
+        "heading": "Zusatzwissen (nicht für die Tabelle lernen)",
+        "text": "Die Tabelle zeigt ein vereinfachtes Modell. In Wirklichkeit beträgt der Sauerstoffanteil der Außenluft fast überall rund 21 %. Die tatsächlichen CO₂- und Sauerstoffwerte hängen unter anderem von Ort und Tageszeit ab."
       }
     ],
-    "memory": "Parks spenden Schatten, kühlen durch Verdunstung, fangen Staub ab und betreiben bei Licht Fotosynthese."
+    "memory": "Für das Arbeitsblatt: Im Park gibt es mehr Sauerstoff, weniger CO₂, weniger Staub und Abgase. Es ist kühler und die Luftfeuchtigkeit ist höher."
   },
   {
     "subject": "natur",
@@ -3781,7 +3785,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
     "type": "flashcard",
     "title": "Karte: Wie unterscheiden sich Park und Innenstadt im Sommer?",
     "question": "Wie unterscheiden sich Park und Innenstadt im Sommer?",
-    "answer": "Im Park ist es an heißen Sommertagen oft kühler und die Luftfeuchtigkeit kann höher sein. Pflanzen können Staub festhalten. Die Luft ist nicht in jedem Park automatisch sauberer."
+    "answer": "Laut Arbeitsblatt: Im Park gibt es mehr Sauerstoff, weniger CO₂, weniger Staub und Abgase. Die Temperatur ist niedriger und die Luftfeuchtigkeit höher."
   },
   {
     "subject": "natur",
@@ -4966,6 +4970,76 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
       "Er kann im Humus gespeichert bleiben.",
       "Er wird immer zu Sauerstoff.",
       "Er verschwindet sofort."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-card-5",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Sauerstoff und CO₂",
+    "question": "Wie unterscheiden sich Sauerstoff und CO₂ im Park und in der Innenstadt laut Arbeitsblatt?",
+    "answer": "Im Park ist die Sauerstoffmenge höher und die CO₂-Menge niedriger."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wo ist die Sauerstoffmenge laut Arbeitsblatt höher?",
+    "question": "Wo ist die Sauerstoffmenge laut Arbeitsblatt höher?",
+    "options": [
+      "In der Innenstadt.",
+      "Im Park.",
+      "Laut Tabelle überall gleich."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-practice-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wo ist die CO₂-Menge laut Arbeitsblatt niedriger?",
+    "question": "Wo ist die CO₂-Menge laut Arbeitsblatt niedriger?",
+    "options": [
+      "Im Park.",
+      "In der Innenstadt.",
+      "Laut Tabelle überall gleich."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-8",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wo ist die Sauerstoffmenge laut Arbeitsblatt höher?",
+    "question": "Wo ist die Sauerstoffmenge laut Arbeitsblatt höher?",
+    "options": [
+      "In der Innenstadt.",
+      "Im Park.",
+      "Laut Tabelle überall gleich."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-stadtparks-quiz-9",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wo ist die CO₂-Menge laut Arbeitsblatt niedriger?",
+    "question": "Wo ist die CO₂-Menge laut Arbeitsblatt niedriger?",
+    "options": [
+      "Im Park.",
+      "In der Innenstadt.",
+      "Laut Tabelle überall gleich."
     ],
     "correct": 0
   }
