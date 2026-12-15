@@ -9477,7 +9477,7 @@ function renderPracticeCloze(i){
   $("#workInside").innerHTML=practiceHead()+`<h2>${esc(i.title)}</h2><div class="question">${esc(i.question)}</div>${i.readingText?`<div class="lessonSection"><strong>Lesetext – zum Nachlesen</strong><p style="white-space:pre-line;line-height:1.6">${esc(i.readingText)}</p></div><h3>Lückentext</h3>`:""}<div class="lessonSection" style="white-space:pre-line;line-height:2">${line}</div>
     <button id="checkPractice" class="primary big">Prüfen</button><div id="practiceFeedback"></div>`;
   $("#checkPractice").onclick=()=>{
-    const vals=$(".gap").sort((a,b)=>+a.dataset.gap-+b.dataset.gap).map(x=>x.value);if(vals.some(v=>v==="")){$("#practiceFeedback").innerHTML='<div class="feedback no">Fülle zuerst alle Lücken aus.</div>';return}
+    const vals=$$(".gap").sort((a,b)=>+a.dataset.gap-+b.dataset.gap).map(x=>x.value);if(vals.some(v=>v==="")){$("#practiceFeedback").innerHTML='<div class="feedback no">Fülle zuerst alle Lücken aus.</div>';return}
     const ok=vals.every((v,n)=>+v===i.gaps[n].correct);const p=progressFor(i.id);p.attempts++;saveLocal();
     if(ok)correctPractice(i);else retryPractice(i,"Noch nicht richtig. Diese Aufgabe kommt am Ende noch einmal.")
   }
