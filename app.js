@@ -5046,6 +5046,310 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
 ]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
+// Fotosynthese: Lesetexte und Lückentexte mit Wortauswahl (Arbeitsblätter 15.12.).
+DEFAULT_CONTENT.push(...[
+  {
+    "id": "n-eco-fotosynthese-kartoffel",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Wie kommt die Stärke in die Kartoffel?",
+    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
+    "readingText": "Mit ihren Wurzeln nehmen Pflanzen Wasser und Mineralstoffe aus dem Boden auf. Über die Spaltöffnungen in ihren Blättern nehmen sie Kohlenstoffdioxid aus der Luft auf. In den Chloroplasten wird aus dem Kohlenstoffdioxid und dem Wasser mithilfe des Sonnenlichts Traubenzucker aufgebaut. Der dabei entstehende Sauerstoff wird durch die Spaltöffnungen an die Luft abgegeben. Dieser Vorgang heißt Fotosynthese. Aus dem Traubenzucker bildet die Pflanze dann Stärke. Kartoffelpflanzen speichern die Stärke in ihren Knollen.",
+    "template": "Mit ihren {0} nehmen Pflanzen {1} und {2} aus dem Boden auf. Über die Spaltöffnungen in ihren Blättern nehmen sie {3} aus der Luft auf. In den Chloroplasten wird aus dem {4} und dem Wasser mithilfe des Sonnenlichts {5} aufgebaut. Der dabei entstehende {6} wird durch die Spaltöffnungen an die Luft abgegeben. Dieser Vorgang heißt {7}. Aus dem {8} bildet die Pflanze dann {9}. Kartoffelpflanzen speichern die {10} in ihren Knollen.",
+    "gaps": [
+      {
+        "options": [
+          "Wurzeln",
+          "Blüten",
+          "Blättern"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Wasser",
+          "Sonnenlicht",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Mineralstoffe",
+          "Traubenzucker",
+          "Stärke"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Wasser",
+          "Mineralstoffe"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Sauerstoff",
+          "Traubenzucker"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Traubenzucker",
+          "Mineralstoffe",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff",
+          "Traubenzucker",
+          "Kohlenstoffdioxid"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Fotosynthese",
+          "Zellatmung",
+          "Verdunstung"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Traubenzucker",
+          "Sauerstoff",
+          "Mineralstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Stärke",
+          "Wasser",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Stärke",
+          "Mineralstoffe",
+          "Blätter"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "n-eco-fotosynthese-merksatz",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Merksatz und Reaktionsschema",
+    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
+    "readingText": "Bei der Fotosynthese werden mithilfe des Lichts aus Kohlenstoffdioxid und Wasser Zucker und Sauerstoff hergestellt. Aus Zucker kann die Pflanze Stärke bilden.\n\nReaktionsschema: Kohlenstoffdioxid + Wasser → Zucker + Sauerstoff (mithilfe von Licht).",
+    "template": "Bei der Fotosynthese werden mithilfe des {0} aus {1} und {2} {3} und {4} hergestellt. Aus Zucker kann die Pflanze Stärke bilden.\n\nReaktionsschema: {5} + {6} → {7} + {8} (mithilfe von Licht).",
+    "gaps": [
+      {
+        "options": [
+          "Lichts",
+          "Wassers",
+          "Sauerstoffs"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Stärke",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Wasser",
+          "Zucker",
+          "Mineralstoffen"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Zucker",
+          "Wasser",
+          "Mineralstoffe"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff",
+          "Kohlenstoffdioxid",
+          "Licht"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Sauerstoff",
+          "Stärke"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Wasser",
+          "Zucker",
+          "Mineralstoffe"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Zucker",
+          "Wasser",
+          "Kohlenstoffdioxid"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff",
+          "Licht",
+          "Wasser"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "n-eco-fotosynthese-spaltoeffnungen",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Spaltöffnungen",
+    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
+    "readingText": "Die Spaltöffnungen befinden sich meist auf der Unterseite der Blätter. Durch sie gelangen die beiden Gase Kohlenstoffdioxid (CO₂) und Sauerstoff (O₂) in das Blatt hinein oder heraus. Zwei Schließzellen sorgen dafür, dass sich die Spaltöffnungen bei trockenem Wetter stärker schließen als bei feuchtem Wetter.",
+    "template": "Die {0} befinden sich meist auf der {1}. Durch sie gelangen die beiden Gase {2} und {3} in das Blatt hinein oder heraus. Zwei {4} sorgen dafür, dass sich die {5} bei trockenem Wetter stärker {6} als bei feuchtem Wetter.",
+    "gaps": [
+      {
+        "options": [
+          "Spaltöffnungen",
+          "Wurzeln",
+          "Knollen"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Unterseite der Blätter",
+          "Wurzel",
+          "Blüte"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid (CO₂)",
+          "Wasser (H₂O)",
+          "Zucker"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff (O₂)",
+          "Stärke",
+          "Mineralstoffe"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Schließzellen",
+          "Chloroplasten",
+          "Wurzeln"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Spaltöffnungen",
+          "Knollen",
+          "Blüten"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "schließen",
+          "öffnen",
+          "färben"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "n-eco-fotosynthese-blattgruen",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Chloroplasten und Blattgrün",
+    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
+    "readingText": "Im Inneren der Blätter befinden sich zahllose grüne Organellen. Es sind Chloroplasten, die den Farbstoff Chlorophyll (Blattgrün) enthalten. Dieser Farbstoff nimmt das Licht auf.",
+    "template": "Im {0} der Blätter befinden sich zahllose grüne Organellen. Es sind {1}, die den Farbstoff {2} enthalten. Dieser Farbstoff nimmt das {3} auf.",
+    "gaps": [
+      {
+        "options": [
+          "Inneren",
+          "Stiel",
+          "Boden"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Chloroplasten",
+          "Spaltöffnungen",
+          "Schließzellen"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Chlorophyll (Blattgrün)",
+          "Stärke",
+          "Traubenzucker"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Licht",
+          "Wasser",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      }
+    ]
+  }
+]);
+
 // Mathe: Malaufgaben passend zu Zeiteinheiten.
 const TIME_MATH_CONTENT = [
   {
@@ -9109,7 +9413,7 @@ function renderPracticeCloze(i){
     const opts=['<option value="">Bitte wählen</option>',...shown.map(o=>`<option value="${o.originalIndex}">${esc(o.text)}</option>`)].join("");
     line=line.replace(`{${n}}`,`<select class="inlineSelect gap" data-gap="${n}">${opts}</select>`)
   });
-  $("#workInside").innerHTML=practiceHead()+`<div class="question">${esc(i.question)}</div><div class="lessonSection">${line}</div>
+  $("#workInside").innerHTML=practiceHead()+`<h2>${esc(i.title)}</h2><div class="question">${esc(i.question)}</div>${i.readingText?`<div class="lessonSection"><strong>Lesetext – zum Nachlesen</strong><p style="white-space:pre-line;line-height:1.6">${esc(i.readingText)}</p></div><h3>Lückentext</h3>`:""}<div class="lessonSection" style="white-space:pre-line;line-height:2">${line}</div>
     <button id="checkPractice" class="primary big">Prüfen</button><div id="practiceFeedback"></div>`;
   $("#checkPractice").onclick=()=>{
     const vals=$$(".gap").map(x=>x.value);if(vals.some(v=>v==="")){$("#practiceFeedback").innerHTML='<div class="feedback no">Fülle zuerst alle Lücken aus.</div>';return}
