@@ -9540,6 +9540,114 @@ DEFAULT_CONTENT.push(...[
   }
 ]);
 
+DEFAULT_CONTENT.push(...[
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-rueckueberweisung",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was sind Rücküberweisungen?",
+    "question": "Was sind Rücküberweisungen?",
+    "options": [
+      "Geld, das Migranten an ihre Familie in der Heimat schicken.",
+      "Geld für einen Urlaub.",
+      "Ein Antrag auf Asyl."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-binnenvertrieben",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wer sind Binnenvertriebene?",
+    "question": "Wer sind Binnenvertriebene?",
+    "options": [
+      "Menschen, die in ein anderes Land reisen.",
+      "Menschen, die im eigenen Land auf der Flucht sind.",
+      "Menschen, die im Ausland Urlaub machen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-umwelt",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Umweltveränderung kann Flucht auslösen?",
+    "question": "Welche Umweltveränderung kann Flucht auslösen?",
+    "options": [
+      "Ein normaler Sonnenaufgang",
+      "Ein Schulausflug",
+      "Eine lange Dürre"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-aufnahme",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was brauchen Aufnahmeländer zur Versorgung Geflüchteter?",
+    "question": "Was brauchen Aufnahmeländer zur Versorgung Geflüchteter?",
+    "options": [
+      "Wohnraum, Essen, Schulen und medizinische Hilfe",
+      "Nur Freizeitparks",
+      "Nur neue Flughäfen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-grafik",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welches Land war laut M4 im Jahr 2019 das größte Aufnahmeland?",
+    "question": "Welches Land war laut M4 im Jahr 2019 das größte Aufnahmeland?",
+    "options": [
+      "Deutschland",
+      "Türkei",
+      "Afghanistan"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-asyl",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Wofür steht Asyl?",
+    "question": "Wofür steht Asyl?",
+    "options": [
+      "Urlaub",
+      "Ein Arbeitsvertrag",
+      "Schutz vor Verfolgung"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-quiz-arbeitsmigration",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Warum ziehen Arbeitsmigranten in ein anderes Land?",
+    "question": "Warum ziehen Arbeitsmigranten in ein anderes Land?",
+    "options": [
+      "Um Arbeit zu finden oder mehr zu verdienen.",
+      "Um nur eine Sehenswürdigkeit anzuschauen.",
+      "Um ein Fußballspiel zu sehen."
+    ],
+    "correct": 0
+  }
+]);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
