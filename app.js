@@ -5343,6 +5343,58 @@ DEFAULT_CONTENT.push(...[
         "correct": 0
       }
     ]
+  },
+  {
+    "id": "n-eco-fotosynthese-blattbild",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Beschrifte das Blatt",
+    "question": "Wähle die passenden Begriffe für die Pfeile und das Blatt aus.",
+    "template": "Von oben ins Blatt: {0}. Vom Blatt nach oben: {1}. Von den Wurzeln ins Blatt: {2}. Im Blatt entsteht: {3}. Aus der Luft ins Blatt: {4}.",
+    "gaps": [
+      {
+        "options": [
+          "Licht",
+          "Wasser",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "O₂",
+          "CO₂",
+          "H₂O"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "H₂O + Mineralstoffe",
+          "O₂ + Zucker",
+          "CO₂ + Stärke"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Traubenzucker",
+          "Mineralstoffe",
+          "Wasser"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "CO₂",
+          "O₂",
+          "H₂O"
+        ],
+        "correct": 0
+      }
+    ]
   }
 ]);
 
@@ -9404,15 +9456,28 @@ function renderFlashcard(i){
 }
 function renderPracticeCloze(i){
   let line=esc(i.template);
+  const fields=[];
   i.gaps.forEach((g,n)=>{
     const shown=shuffledOptions(g.options);
     const opts=['<option value="">Bitte wählen</option>',...shown.map(o=>`<option value="${o.originalIndex}">${esc(o.text)}</option>`)].join("");
-    line=line.replace(`{${n}}`,`<select class="inlineSelect gap" data-gap="${n}">${opts}</select>`)
+    const field=`<select class="inlineSelect gap" data-gap="${n}" aria-label="Lücke ${n+1}" ${i.id==="n-eco-fotosynthese-blattbild"?'style="width:100%;max-width:100%;min-width:0;font-size:0.9rem"':""}>${opts}</select>`;
+    fields.push(field);
+    line=line.replace(`{${n}}`,field)
   });
+  if(i.id==="n-eco-fotosynthese-blattbild"){
+    const arrow=(symbol)=>`<span aria-hidden="true" style="display:block;text-align:center;font-size:2rem;font-weight:bold;line-height:1.15">${symbol}</span>`;
+    line=`<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;align-items:center;text-align:center;padding:8px 0">
+      <div style="grid-column:2;grid-row:1">${fields[0]}${arrow("↓")}</div>
+      <div style="grid-column:3;grid-row:1">${fields[1]}${arrow("↑")}</div>
+      <div style="grid-column:1;grid-row:2">${fields[2]}${arrow("→")}</div>
+      <div style="grid-column:2 / 4;grid-row:2;background:#d9efce;color:#153a22;border:2px solid #639753;border-radius:60% 8% 60% 8%;min-height:110px;display:grid;align-content:center;justify-items:center;padding:14px 12px;box-sizing:border-box"><strong>Blattgrün</strong><div style="width:100%;max-width:200px">${fields[3]}</div></div>
+      <div style="grid-column:3;grid-row:3">${arrow("↑")}${fields[4]}</div>
+    </div>`;
+  }
   $("#workInside").innerHTML=practiceHead()+`<h2>${esc(i.title)}</h2><div class="question">${esc(i.question)}</div>${i.readingText?`<div class="lessonSection"><strong>Lesetext – zum Nachlesen</strong><p style="white-space:pre-line;line-height:1.6">${esc(i.readingText)}</p></div><h3>Lückentext</h3>`:""}<div class="lessonSection" style="white-space:pre-line;line-height:2">${line}</div>
     <button id="checkPractice" class="primary big">Prüfen</button><div id="practiceFeedback"></div>`;
   $("#checkPractice").onclick=()=>{
-    const vals=$$(".gap").map(x=>x.value);if(vals.some(v=>v==="")){$("#practiceFeedback").innerHTML='<div class="feedback no">Fülle zuerst alle Lücken aus.</div>';return}
+    const vals=$(".gap").sort((a,b)=>+a.dataset.gap-+b.dataset.gap).map(x=>x.value);if(vals.some(v=>v==="")){$("#practiceFeedback").innerHTML='<div class="feedback no">Fülle zuerst alle Lücken aus.</div>';return}
     const ok=vals.every((v,n)=>+v===i.gaps[n].correct);const p=progressFor(i.id);p.attempts++;saveLocal();
     if(ok)correctPractice(i);else retryPractice(i,"Noch nicht richtig. Diese Aufgabe kommt am Ende noch einmal.")
   }
