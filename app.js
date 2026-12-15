@@ -9648,6 +9648,948 @@ DEFAULT_CONTENT.push(...[
   }
 ]);
 
+// GSEL 1 – Arbeitsblatt KV 42: Push- und Pull-Faktoren.
+DEFAULT_CONTENT.push(...[
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-lernen",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Gründe für Migration – Push- und Pull-Faktoren",
+    "summary": "Arbeitsblatt KV 42 · Nr. 11",
+    "sections": [
+      {
+        "heading": "Push-Faktoren (push = stoßen, schieben)",
+        "text": "Push-Faktoren sind Gründe, die Menschen dazu bewegen oder zwingen, ihre Heimat zu verlassen. Zum Beispiel: Krieg, Arbeitslosigkeit oder Hunger. Sie drücken die Menschen gewissermaßen weg."
+      },
+      {
+        "heading": "Pull-Faktoren (pull = ziehen)",
+        "text": "Pull-Faktoren sind Gründe, die Menschen an einen anderen Ort ziehen. Dort hoffen sie auf ein besseres Leben, zum Beispiel auf Frieden, Arbeit oder eine gute Ausbildung."
+      },
+      {
+        "heading": "Aufgabe 1 – Lösung",
+        "text": "Die Push-Faktoren treiben die Menschen aus ihrer Heimat. Die Pull-Faktoren ziehen sie in ein anderes Land, auf das sie große Hoffnungen setzen."
+      },
+      {
+        "heading": "Aufgabe 2 – Ausgefüllte Tabelle",
+        "text": "Alle Begriffe des Arbeitsblattes sind hier richtig zugeordnet, einschließlich der drei vorgegebenen Beispiele.",
+        "table": {
+          "headers": [
+            "Push-Faktoren (weg)",
+            "Pull-Faktoren (hin)"
+          ],
+          "rows": [
+            [
+              "Krieg",
+              "freie Meinungsäußerung"
+            ],
+            [
+              "Verfolgung wegen des Glaubens",
+              "Arbeitsplätze vorhanden"
+            ],
+            [
+              "Arbeitslosigkeit",
+              "Frieden im Land"
+            ],
+            [
+              "Armut",
+              "genügend Nahrung"
+            ],
+            [
+              "Ausbreitung von Wüsten",
+              "genügend Wasser"
+            ],
+            [
+              "Bürgerkrieg",
+              "Glaubensfreiheit"
+            ],
+            [
+              "Gewalt",
+              "gute Ausbildung"
+            ],
+            [
+              "Hoffnungslosigkeit",
+              "gute Schulen"
+            ],
+            [
+              "Naturkatastrophen",
+              "gute Verdienstmöglichkeiten"
+            ],
+            [
+              "Not",
+              "Hoffnung auf eine gute Zukunft"
+            ],
+            [
+              "Überbevölkerung",
+              ""
+            ],
+            [
+              "Unterdrückung",
+              ""
+            ],
+            [
+              "Verfolgung wegen der Herkunft",
+              ""
+            ],
+            [
+              "vertrocknete Felder",
+              ""
+            ],
+            [
+              "zu wenig Land",
+              ""
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ein Beispiel zum Verstehen",
+        "text": "Ein Mensch hat in seiner Heimat keine Arbeit. Das ist ein Push-Faktor. In einem anderen Land gibt es freie Arbeitsplätze. Das ist ein Pull-Faktor. Beide Gründe können gleichzeitig eine Rolle spielen."
+      },
+      {
+        "heading": "Wichtig",
+        "text": "Push-Faktoren müssen nicht immer eine Flucht erzwingen. Arbeitslosigkeit kann zum Beispiel auch der Grund für einen freiwilligen Umzug sein. Mit Überbevölkerung ist hier gemeint, dass für viele Menschen vor Ort zu wenige Ressourcen oder Möglichkeiten zur Verfügung stehen."
+      }
+    ],
+    "memory": "Push = wegdrücken. Pull = anziehen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-aufgabe-1",
+    "kind": "homework",
+    "type": "guided",
+    "title": "KV 42 · Aufgabe 1 – Begriffe ergänzen",
+    "summary": "Wähle die beiden passenden Begriffe.",
+    "question": "Ergänze die Definitionen mit Push-Faktoren und Pull-Faktoren.",
+    "steps": [
+      {
+        "prompt": "Die … treiben Menschen aus ihrer Heimat.",
+        "options": [
+          "Push-Faktoren",
+          "Pull-Faktoren"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Die … ziehen Menschen in ein anderes Land, auf das sie Hoffnungen setzen.",
+        "options": [
+          "Push-Faktoren",
+          "Pull-Faktoren"
+        ],
+        "correct": 1
+      }
+    ],
+    "finalText": "Die Push-Faktoren treiben die Menschen aus ihrer Heimat, zwingen sie auf die Wanderung.\nDie Pull-Faktoren ziehen sie in ein anderes Land, auf das sie große Hoffnungen setzen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-aufgabe-2",
+    "kind": "homework",
+    "type": "guided",
+    "title": "KV 42 · Aufgabe 2 – Gründe zuordnen",
+    "summary": "Alle 22 Begriffe aus dem Arbeitsblatt.",
+    "question": "Ordne jeden Grund der passenden Spalte zu.",
+    "steps": [
+      {
+        "prompt": "Arbeitsplätze vorhanden",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Arbeitslosigkeit",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Armut",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Ausbreitung von Wüsten",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Bürgerkrieg",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Frieden im Land",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "genügend Nahrung",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "genügend Wasser",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Gewalt",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Glaubensfreiheit",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "gute Ausbildung",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "gute Schulen",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "gute Verdienstmöglichkeiten",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Hoffnung auf eine gute Zukunft",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Hoffnungslosigkeit",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Naturkatastrophen",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Not",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Überbevölkerung",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Unterdrückung",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Verfolgung wegen der Herkunft",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "vertrocknete Felder",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "zu wenig Land",
+        "options": [
+          "Push-Faktor (weg von zu Hause)",
+          "Pull-Faktor (hin zu einem neuen Ort)"
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "Push-Faktoren:\nKrieg\nVerfolgung wegen des Glaubens\nArbeitslosigkeit\nArmut\nAusbreitung von Wüsten\nBürgerkrieg\nGewalt\nHoffnungslosigkeit\nNaturkatastrophen\nNot\nÜberbevölkerung\nUnterdrückung\nVerfolgung wegen der Herkunft\nvertrocknete Felder\nzu wenig Land\n\nPull-Faktoren:\nfreie Meinungsäußerung\nArbeitsplätze vorhanden\nFrieden im Land\ngenügend Nahrung\ngenügend Wasser\nGlaubensfreiheit\ngute Ausbildung\ngute Schulen\ngute Verdienstmöglichkeiten\nHoffnung auf eine gute Zukunft"
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-1",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Arbeitsplätze vorhanden – Push oder Pull?",
+    "question": "Arbeitsplätze vorhanden – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-2",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Arbeitslosigkeit – Push oder Pull?",
+    "question": "Arbeitslosigkeit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-3",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Armut – Push oder Pull?",
+    "question": "Armut – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-4",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Ausbreitung von Wüsten – Push oder Pull?",
+    "question": "Ausbreitung von Wüsten – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-5",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Bürgerkrieg – Push oder Pull?",
+    "question": "Bürgerkrieg – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-6",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Frieden im Land – Push oder Pull?",
+    "question": "Frieden im Land – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-7",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "genügend Nahrung – Push oder Pull?",
+    "question": "genügend Nahrung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-8",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "genügend Wasser – Push oder Pull?",
+    "question": "genügend Wasser – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-9",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Gewalt – Push oder Pull?",
+    "question": "Gewalt – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-10",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Glaubensfreiheit – Push oder Pull?",
+    "question": "Glaubensfreiheit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-11",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "gute Ausbildung – Push oder Pull?",
+    "question": "gute Ausbildung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-12",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "gute Schulen – Push oder Pull?",
+    "question": "gute Schulen – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-13",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "gute Verdienstmöglichkeiten – Push oder Pull?",
+    "question": "gute Verdienstmöglichkeiten – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-14",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Hoffnung auf eine gute Zukunft – Push oder Pull?",
+    "question": "Hoffnung auf eine gute Zukunft – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-15",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Hoffnungslosigkeit – Push oder Pull?",
+    "question": "Hoffnungslosigkeit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-16",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Naturkatastrophen – Push oder Pull?",
+    "question": "Naturkatastrophen – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-17",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Not – Push oder Pull?",
+    "question": "Not – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-18",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Überbevölkerung – Push oder Pull?",
+    "question": "Überbevölkerung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-19",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Unterdrückung – Push oder Pull?",
+    "question": "Unterdrückung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-20",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Verfolgung wegen der Herkunft – Push oder Pull?",
+    "question": "Verfolgung wegen der Herkunft – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-21",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "vertrocknete Felder – Push oder Pull?",
+    "question": "vertrocknete Felder – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-practice-22",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "zu wenig Land – Push oder Pull?",
+    "question": "zu wenig Land – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-1",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Arbeitsplätze vorhanden – Push oder Pull?",
+    "question": "Arbeitsplätze vorhanden – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-2",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Arbeitslosigkeit – Push oder Pull?",
+    "question": "Arbeitslosigkeit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-3",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Armut – Push oder Pull?",
+    "question": "Armut – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-4",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Ausbreitung von Wüsten – Push oder Pull?",
+    "question": "Ausbreitung von Wüsten – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-5",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Bürgerkrieg – Push oder Pull?",
+    "question": "Bürgerkrieg – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-6",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Frieden im Land – Push oder Pull?",
+    "question": "Frieden im Land – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-7",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "genügend Nahrung – Push oder Pull?",
+    "question": "genügend Nahrung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-8",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "genügend Wasser – Push oder Pull?",
+    "question": "genügend Wasser – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-9",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Gewalt – Push oder Pull?",
+    "question": "Gewalt – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-10",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Glaubensfreiheit – Push oder Pull?",
+    "question": "Glaubensfreiheit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-11",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "gute Ausbildung – Push oder Pull?",
+    "question": "gute Ausbildung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-12",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "gute Schulen – Push oder Pull?",
+    "question": "gute Schulen – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-13",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "gute Verdienstmöglichkeiten – Push oder Pull?",
+    "question": "gute Verdienstmöglichkeiten – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-14",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Hoffnung auf eine gute Zukunft – Push oder Pull?",
+    "question": "Hoffnung auf eine gute Zukunft – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-15",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Hoffnungslosigkeit – Push oder Pull?",
+    "question": "Hoffnungslosigkeit – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-16",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Naturkatastrophen – Push oder Pull?",
+    "question": "Naturkatastrophen – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-17",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Not – Push oder Pull?",
+    "question": "Not – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-18",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Überbevölkerung – Push oder Pull?",
+    "question": "Überbevölkerung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-19",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Unterdrückung – Push oder Pull?",
+    "question": "Unterdrückung – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-20",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Verfolgung wegen der Herkunft – Push oder Pull?",
+    "question": "Verfolgung wegen der Herkunft – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-21",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "vertrocknete Felder – Push oder Pull?",
+    "question": "vertrocknete Felder – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-pushpull-quiz-22",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "zu wenig Land – Push oder Pull?",
+    "question": "zu wenig Land – Push oder Pull?",
+    "options": [
+      "Push-Faktor (weg von zu Hause)",
+      "Pull-Faktor (hin zu einem neuen Ort)"
+    ],
+    "correct": 0
+  }
+]);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
@@ -10229,7 +11171,8 @@ function focusedStudyGroups(subjectId,topic,items){
   ];
   if(subjectId==="gsel1"&&topic==="Weltweite Wanderungsbewegungen")defs=[
     ["Grundbegriffe und Weltkarte (S. 26–27)",["g1-migration-karte-","g1-migration-practice-","g1-migration-quiz-"]],
-    ["Ursachen und Auswirkungen (S. 28–29)",["g1-migration-s29-"]]
+    ["Ursachen und Auswirkungen (S. 28–29)",["g1-migration-s29-"]],
+    ["Push- und Pull-Faktoren (KV 42)",["g1-migration-pushpull-"]]
   ];
   return defs.map(([label,prefixes])=>({label,items:items.filter(i=>prefixes.some(p=>i.id.startsWith(p)))})).filter(g=>g.items.length);
 }
