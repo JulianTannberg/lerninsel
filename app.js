@@ -5046,7 +5046,7 @@ BIO_OEKOSYSTEM_CONTENT.push(...[
 ]);
 DEFAULT_CONTENT.push(...BIO_OEKOSYSTEM_CONTENT);
 
-// Fotosynthese: Lesetexte und Lückentexte mit Wortauswahl (Arbeitsblätter 15.12.).
+// Fotosynthese: Lückentexte mit je drei Auswahlwörtern (Arbeitsblätter 15.12.).
 DEFAULT_CONTENT.push(...[
   {
     "id": "n-eco-fotosynthese-kartoffel",
@@ -5055,8 +5055,7 @@ DEFAULT_CONTENT.push(...[
     "kind": "practice",
     "type": "cloze",
     "title": "Fotosynthese – Wie kommt die Stärke in die Kartoffel?",
-    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
-    "readingText": "Mit ihren Wurzeln nehmen Pflanzen Wasser und Mineralstoffe aus dem Boden auf. Über die Spaltöffnungen in ihren Blättern nehmen sie Kohlenstoffdioxid aus der Luft auf. In den Chloroplasten wird aus dem Kohlenstoffdioxid und dem Wasser mithilfe des Sonnenlichts Traubenzucker aufgebaut. Der dabei entstehende Sauerstoff wird durch die Spaltöffnungen an die Luft abgegeben. Dieser Vorgang heißt Fotosynthese. Aus dem Traubenzucker bildet die Pflanze dann Stärke. Kartoffelpflanzen speichern die Stärke in ihren Knollen.",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
     "template": "Mit ihren {0} nehmen Pflanzen {1} und {2} aus dem Boden auf. Über die Spaltöffnungen in ihren Blättern nehmen sie {3} aus der Luft auf. In den Chloroplasten wird aus dem {4} und dem Wasser mithilfe des Sonnenlichts {5} aufgebaut. Der dabei entstehende {6} wird durch die Spaltöffnungen an die Luft abgegeben. Dieser Vorgang heißt {7}. Aus dem {8} bildet die Pflanze dann {9}. Kartoffelpflanzen speichern die {10} in ihren Knollen.",
     "gaps": [
       {
@@ -5156,8 +5155,7 @@ DEFAULT_CONTENT.push(...[
     "kind": "practice",
     "type": "cloze",
     "title": "Fotosynthese – Merksatz und Reaktionsschema",
-    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
-    "readingText": "Bei der Fotosynthese werden mithilfe des Lichts aus Kohlenstoffdioxid und Wasser Zucker und Sauerstoff hergestellt. Aus Zucker kann die Pflanze Stärke bilden.\n\nReaktionsschema: Kohlenstoffdioxid + Wasser → Zucker + Sauerstoff (mithilfe von Licht).",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
     "template": "Bei der Fotosynthese werden mithilfe des {0} aus {1} und {2} {3} und {4} hergestellt. Aus Zucker kann die Pflanze Stärke bilden.\n\nReaktionsschema: {5} + {6} → {7} + {8} (mithilfe von Licht).",
     "gaps": [
       {
@@ -5241,8 +5239,7 @@ DEFAULT_CONTENT.push(...[
     "kind": "practice",
     "type": "cloze",
     "title": "Fotosynthese – Spaltöffnungen",
-    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
-    "readingText": "Die Spaltöffnungen befinden sich meist auf der Unterseite der Blätter. Durch sie gelangen die beiden Gase Kohlenstoffdioxid (CO₂) und Sauerstoff (O₂) in das Blatt hinein oder heraus. Zwei Schließzellen sorgen dafür, dass sich die Spaltöffnungen bei trockenem Wetter stärker schließen als bei feuchtem Wetter.",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
     "template": "Die {0} befinden sich meist auf der {1}. Durch sie gelangen die beiden Gase {2} und {3} in das Blatt hinein oder heraus. Zwei {4} sorgen dafür, dass sich die {5} bei trockenem Wetter stärker {6} als bei feuchtem Wetter.",
     "gaps": [
       {
@@ -5310,8 +5307,7 @@ DEFAULT_CONTENT.push(...[
     "kind": "practice",
     "type": "cloze",
     "title": "Fotosynthese – Chloroplasten und Blattgrün",
-    "question": "Lies zuerst den Text. Wähle dann für jede Lücke das passende Wort aus.",
-    "readingText": "Im Inneren der Blätter befinden sich zahllose grüne Organellen. Es sind Chloroplasten, die den Farbstoff Chlorophyll (Blattgrün) enthalten. Dieser Farbstoff nimmt das Licht auf.",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
     "template": "Im {0} der Blätter befinden sich zahllose grüne Organellen. Es sind {1}, die den Farbstoff {2} enthalten. Dieser Farbstoff nimmt das {3} auf.",
     "gaps": [
       {
@@ -8305,7 +8301,7 @@ function withCurrentNatureLessons(items){
   NATURE_0610_CONTENT.forEach(item=>{
     const at=arr.findIndex(i=>i.id===item.id);
     if(at<0)arr.push(structuredClone(item));
-    else if(["n-eco-borkenkaefer-","n-eco-stadtparks-","n-eco-strassenbaeume-","n-eco-waldrecycling-","n-eco-sauerstoff-kohlenstoff-"].some(prefix=>item.id.startsWith(prefix)))arr[at]=structuredClone(item);
+    else if(["n-eco-borkenkaefer-","n-eco-stadtparks-","n-eco-strassenbaeume-","n-eco-waldrecycling-","n-eco-sauerstoff-kohlenstoff-","n-eco-fotosynthese-"].some(prefix=>item.id.startsWith(prefix)))arr[at]=structuredClone(item);
   });
   return arr
 }
