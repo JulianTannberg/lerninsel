@@ -8869,6 +8869,677 @@ DEFAULT_CONTENT.push(...[
   }
 ]);
 
+// Fachprüfung Natur/GSEL 1, 15.12.2026: bestehende IDs und Lernfortschritte bleiben erhalten.
+const REVIEWED_CONTENT = [
+  {
+    "id": "n-eco-practice-card-1",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "flashcard",
+    "title": "Karte: Biotop",
+    "question": "Was ist ein Biotop?",
+    "answer": "Der Lebensraum eines Ökosystems, zum Beispiel ein Teich oder ein Waldgebiet, mit seinen Umweltbedingungen. Die Gemeinschaft der Lebewesen darin heißt Biozönose."
+  },
+  {
+    "id": "n-optik-quiz-1",
+    "subject": "natur",
+    "topic": "Licht und Optik",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Quizfrage 1",
+    "question": "Welcher der folgenden Körper leuchtet nicht selbst, sondern wird beleuchtet?",
+    "options": [
+      "Sonne",
+      "Glühwürmchen",
+      "Mond",
+      "Taschenlampe"
+    ],
+    "correct": 2,
+    "explanations": [
+      "Die Sonne erzeugt ihr Licht selbst und ist daher eine selbstleuchtende Lichtquelle.",
+      "Das Glühwürmchen erzeugt eigenes Licht und zählt zu den selbstleuchtenden Lichtquellen.",
+      "Der Mond leuchtet nicht von selbst, sondern wird von der Sonne beleuchtet.",
+      "Eine Taschenlampe erzeugt selbst Licht und ist somit eine selbstleuchtende Lichtquelle."
+    ]
+  },
+  {
+    "id": "n-optik-quiz-7",
+    "subject": "natur",
+    "topic": "Licht und Optik",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Quizfrage 7",
+    "question": "Was geschieht, wenn ein Lichtstrahl an beiden Spiegeln eines rechtwinkligen Winkelspiegels reflektiert wird?",
+    "options": [
+      "Er absorbiert das Licht vollständig.",
+      "Er läuft parallel zum einfallenden Strahl in entgegengesetzter Richtung zurück.",
+      "Er lenkt das Licht immer senkrecht nach oben ab.",
+      "Er lässt das Licht ohne Richtungsänderung durch."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Der Winkelspiegel reflektiert das Licht und absorbiert es nicht vollständig.",
+      "Nach zwei Reflexionen an rechtwinklig angeordneten Spiegeln (in der Zeichnungsebene) läuft der Strahl parallel in entgegengesetzter Richtung zurück.",
+      "Die Richtung hängt vom einfallenden Strahl ab; sie ist nicht immer senkrecht nach oben.",
+      "Ein Spiegel reflektiert Licht und lässt es nicht ohne Richtungsänderung hindurch."
+    ]
+  },
+  {
+    "id": "n-lens-lesson-layout",
+    "subject": "natur",
+    "topic": "Sammellinsen",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "So liest du die Zeichnung",
+    "summary": "Links Gegenstand, in der Mitte Linse, rechts Bild.",
+    "sections": [
+      {
+        "heading": "Licht läuft von links nach rechts",
+        "text": "Die Pfeile auf den Lichtstrahlen zeigen vom Gegenstand zur Linse und danach zum Bild."
+      },
+      {
+        "heading": "Optische Achse",
+        "text": "Die gestrichelte waagerechte Linie durch die Mitte der Linse heißt optische Achse."
+      },
+      {
+        "heading": "Brennpunkte F",
+        "text": "Auf jeder Seite der Linse liegt ein F. Beide Brennpunkte sind gleich weit von der Linse entfernt."
+      },
+      {
+        "heading": "Bild",
+        "text": "Wo sich die gezeichneten Strahlen rechts von der Linse treffen, liegt die Spitze des Bildpfeils."
+      },
+      {
+        "heading": "Wichtig: Abstand zur Linse",
+        "text": "Diese Zeichnungen zeigen ein echtes Bild auf einem Schirm. Das klappt, wenn der Gegenstand weiter als die Brennweite von der Linse entfernt ist. Bei einer Lupe liegt der Gegenstand näher an der Linse; dann sieht man ein aufrechtes, virtuelles Bild."
+      }
+    ],
+    "memory": "Links: Gegenstand → Mitte: Linse → rechts: Bild."
+  },
+  {
+    "id": "n-eco-fotosynthese-spaltoeffnungen",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Spaltöffnungen",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
+    "template": "Die {0} befinden sich meist auf der {1}. Bei der Fotosynthese gelangt {2} hinein und {3} wird abgegeben. Durch die Spaltöffnungen kann auch Wasserdampf entweichen. Zwei {4} sorgen dafür, dass sich die {5} bei trockenem Wetter stärker {6} als bei feuchtem Wetter.",
+    "gaps": [
+      {
+        "options": [
+          "Spaltöffnungen",
+          "Wurzeln",
+          "Knollen"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Unterseite der Blätter",
+          "Wurzel",
+          "Blüte"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid (CO₂)",
+          "Sauerstoff (O₂)",
+          "Stickstoff (N₂)"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff (O₂)",
+          "Kohlenstoffdioxid (CO₂)",
+          "Stickstoff (N₂)"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Schließzellen",
+          "Chloroplasten",
+          "Wurzeln"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Spaltöffnungen",
+          "Knollen",
+          "Blüten"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "schließen",
+          "öffnen",
+          "färben"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "n-eco-fotosynthese-kartoffel",
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "kind": "practice",
+    "type": "cloze",
+    "title": "Fotosynthese – Wie kommt die Stärke in die Kartoffel?",
+    "question": "Wähle für jede Lücke das passende Wort aus.",
+    "template": "Mit ihren {0} nehmen Pflanzen {1} und darin gelöste {2} aus dem Boden auf. Über die Spaltöffnungen in ihren Blättern nehmen sie {3} aus der Luft auf. In den Chloroplasten wird aus dem {4} und dem Wasser mithilfe des Sonnenlichts {5} aufgebaut. Der dabei entstehende {6} wird durch die Spaltöffnungen an die Luft abgegeben. Dieser Vorgang heißt {7}. Aus dem {8} bildet die Pflanze dann {9}. Kartoffelpflanzen speichern die {10} in ihren Knollen.",
+    "gaps": [
+      {
+        "options": [
+          "Wurzeln",
+          "Blüten",
+          "Blättern"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Wasser",
+          "Sonnenlicht",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Mineralstoffe",
+          "Traubenzucker",
+          "Stärke"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Traubenzucker",
+          "Mineralstoffe"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Kohlenstoffdioxid",
+          "Sauerstoff",
+          "Traubenzucker"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Traubenzucker",
+          "Mineralstoffe",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Sauerstoff",
+          "Traubenzucker",
+          "Kohlenstoffdioxid"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Fotosynthese",
+          "Zellatmung",
+          "Verdunstung"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Traubenzucker",
+          "Sauerstoff",
+          "Mineralstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Stärke",
+          "Wasser",
+          "Sauerstoff"
+        ],
+        "correct": 0
+      },
+      {
+        "options": [
+          "Stärke",
+          "Mineralstoffe",
+          "Blätter"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s28-29-lernen",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Ursachen und Auswirkungen der Migration",
+    "summary": "Buch S. 28–29 · einfache Erklärungen zu T1–T3 und M1–M5.",
+    "sections": [
+      {
+        "heading": "T1 – Flucht und Asyl",
+        "text": "Manche Menschen müssen ihre Heimat verlassen, weil sie dort nicht sicher leben können. Gründe sind zum Beispiel Krieg, Gewalt, politische oder religiöse Verfolgung, Hunger und große Not. Wenn es zu wenig Arbeit gibt, können Armut und Hunger entstehen. Asyl bedeutet Schutz vor Verfolgung. Menschen können in einem anderen Land Schutz beantragen. Ob sie ihn bekommen, wird geprüft."
+      },
+      {
+        "heading": "Genfer Flüchtlingskonvention (1951)",
+        "text": "Sie regelt, wer als Flüchtling geschützt werden soll. Ein Mensch befindet sich außerhalb seines Herkunftslandes und hat begründete Angst vor Verfolgung wegen seiner Herkunft, Religion, Nationalität, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Er kann oder will wegen dieser Gefahr den Schutz seines Landes nicht nutzen. Armut allein reicht dafür nicht aus. Auch Menschen aus sicheren Herkunftsländern können im Einzelfall Schutz erhalten. Hinweis: Flüchtlingsschutz nach der Konvention und Asyl im engeren deutschen Recht sind nicht genau dasselbe."
+      },
+      {
+        "heading": "T2 – Arbeitsmigration",
+        "text": "Menschen ziehen in ein anderes Land, um Arbeit zu finden, mehr zu verdienen oder besser leben zu können. Fehlende Arbeit und niedrige Löhne können sie zum Wegziehen bewegen. Gute Arbeitsplätze und höhere Löhne können sie anziehen."
+      },
+      {
+        "heading": "M2 – Geld für die Familie",
+        "text": "Im Bericht vom 22. Mai 2020 arbeitet ein Mann aus Mosambik in Sachsen. Er schickt seiner Familie Geld nach Hause. Solche Zahlungen heißen Rücküberweisungen. Wenn er seine Arbeit oder sein Einkommen verliert, kann auch seine Familie in Not geraten. Der Bericht erwartete wegen der Corona-Krise einen Rückgang dieser Zahlungen. Das war eine damalige Vorhersage."
+      },
+      {
+        "heading": "M3 – Menschen auf der Flucht",
+        "text": "Ende 2019 waren laut UNHCR weltweit rund 79,5 Millionen Menschen auf der Flucht oder vertrieben. Dazu gehörten 26 Millionen Flüchtlinge, 45,7 Millionen Binnenvertriebene, 4,2 Millionen Asylsuchende und 3,6 Millionen ins Ausland vertriebene Menschen aus Venezuela, die in dieser Statistik extra gezählt wurden. Diese letzte Gruppe fehlt im Buchtext M3. Ungefähr 40 Prozent waren Kinder unter 18 Jahren. Binnenvertriebene fliehen innerhalb ihres eigenen Landes. Asylsuchende haben Schutz beantragt und warten auf eine Entscheidung. Die Zahlen gelten für 2019, nicht für heute."
+      },
+      {
+        "heading": "M4 – Herkunfts- und Aufnahmeländer (2019)",
+        "text": "Ein Herkunftsland ist ein Land, aus dem Menschen fliehen. Ein Aufnahmeland ist ein Land, in dem sie Schutz suchen oder finden. Viele Menschen fliehen zuerst in nahe gelegene Länder. Die Grafik vergleicht absolute Zahlen, nicht den Anteil an der Bevölkerung. Gerundete Werte aus M4: Die Grafik zählt bei Venezuela und Kolumbien auch Menschen aus Venezuela mit, die im Ausland Schutz benötigen, ohne zwingend als Flüchtlinge anerkannt zu sein (siehe Fußnote).",
+        "table": {
+          "headers": [
+            "Rang",
+            "Herkunftsland",
+            "Aufnahmeland"
+          ],
+          "rows": [
+            [
+              "1",
+              "Syrien: 6,62 Mio.",
+              "Türkei: 3,58 Mio."
+            ],
+            [
+              "2",
+              "Venezuela: 3,68 Mio.",
+              "Kolumbien: 1,77 Mio."
+            ],
+            [
+              "3",
+              "Afghanistan: 2,73 Mio.",
+              "Pakistan: 1,42 Mio."
+            ],
+            [
+              "4",
+              "Südsudan: 2,23 Mio.",
+              "Uganda: 1,36 Mio."
+            ],
+            [
+              "5",
+              "Myanmar: 1,08 Mio.",
+              "Deutschland: 1,15 Mio."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "T3 – Auswirkungen der Migration",
+        "text": "Geflüchtete müssen oft ihr Zuhause, ihre Arbeit und manchmal ihre Familie zurücklassen. Sie wissen nicht, wie ihr Leben weitergeht. Aufnahmeländer brauchen Wohnungen, Essen, medizinische Hilfe, Schulen und Geld. Besonders für ärmere Länder kann das schwierig sein. Manche Geflüchtete erleben auch Ablehnung. Nicht alle Aufnahmeländer haben die gleichen Möglichkeiten."
+      },
+      {
+        "heading": "M5 – Gründe für Flucht und Migration",
+        "text": "Politische Verfolgung: Menschen werden wegen ihrer Meinung, Religion oder Herkunft bedroht. Gewalt: Krieg und bewaffnete Konflikte. Naturereignisse: Erdbeben, Vulkanausbrüche, Überschwemmungen. Armut: Hunger, Missernten und fehlendes Einkommen. Weitere Gründe für Migration: fehlende Arbeit oder geringe Zukunftschancen. Oft kommen mehrere Gründe zusammen."
+      },
+      {
+        "heading": "Zusatzwissen – Umweltveränderungen (Aufgabe 4)",
+        "text": "Dürre kann Wasserknappheit und Missernten verursachen. Überschwemmungen und Stürme können Häuser und Felder zerstören. Steigende Meeresspiegel können Küstengebiete gefährden. Menschen müssen dann manchmal umziehen oder fliehen. Nicht jede Umweltflucht begründet automatisch Flüchtlingsschutz nach der Genfer Konvention."
+      },
+      {
+        "heading": "Quellen für die Zusatzrecherche",
+        "text": "UNHCR – Genfer Flüchtlingskonvention: https://www.unhcr.org/about-unhcr/overview/1951-refugee-convention\nUNHCR – Klimawandel und Vertreibung: https://www.unhcr.org/climate-change-and-disasters.html\nUNHCR – Klimawandel und Fluchtgründe: https://www.unhcr.org/news/stories/climate-change-and-displacement-myths-and-facts\nUNHCR – Global Trends 2019: https://www.unhcr.org/news/stories/global-forced-displacement-vastly-more-widespread-2019"
+      }
+    ],
+    "memory": "Flucht = wegen Gefahr oder Not die Heimat verlassen. Asyl = Schutz vor Verfolgung. Arbeitsmigration = Umzug, um Arbeit zu finden oder besser zu verdienen. Rücküberweisungen = Geld an die Familie in der Heimat."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-6",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 6 – Grafik M4 (Extra)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Werte die Grafik M4 aus. Achte auf die geografische Lage der Aufnahmeländer.",
+    "steps": [
+      {
+        "prompt": "Aus welchem Land kamen 2019 laut Grafik die meisten Flüchtlinge?",
+        "options": [
+          "Syrien",
+          "Deutschland",
+          "Türkei"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welches Land nahm laut Grafik die meisten auf?",
+        "options": [
+          "Deutschland",
+          "Türkei",
+          "Uganda"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Auf welchem Platz steht Deutschland in der Grafik der Aufnahmeländer?",
+        "options": [
+          "Platz 1",
+          "Platz 3",
+          "Platz 5"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Was fällt bei der Lage vieler Aufnahmeländer auf?",
+        "options": [
+          "Sie liegen häufig in der Nähe von Herkunftsländern.",
+          "Sie liegen alle in Europa.",
+          "Sie sind immer weit von Herkunftsländern entfernt."
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "2019 kamen laut Grafik die meisten Flüchtlinge und im Ausland vertriebenen Schutzbedürftigen aus Syrien (rund 6,62 Millionen), danach folgen Venezuela und Afghanistan. Die Türkei war mit rund 3,58 Millionen das größte Aufnahmeland, gefolgt von Kolumbien, Pakistan und Uganda. Deutschland lag mit rund 1,15 Millionen auf Platz 5 der dargestellten Aufnahmeländer. Viele Aufnahmeländer liegen nahe an Herkunftsländern: Türkei neben Syrien, Kolumbien neben Venezuela, Pakistan neben Afghanistan, Uganda neben Südsudan. Viele Menschen fliehen also zunächst in Nachbarländer. Bei Venezuela und Kolumbien zählt die Grafik auch schutzbedürftige Menschen aus Venezuela mit, die nicht unbedingt als Flüchtlinge anerkannt waren. Die Grafik zeigt absolute Zahlen für 2019, keine aktuellen Werte oder Bevölkerungsanteile."
+  },
+  {
+    "id": "g1-staende-lernen-verteilung",
+    "subject": "gsel1",
+    "topic": "Die drei Stände im Mittelalter",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Unterrichtsbild: Die mittelalterliche Ständegesellschaft",
+    "summary": "Das neue Tafelbild mit Gruppen, Aufgaben und Größenverhältnissen.",
+    "diagram": "estate-pyramid",
+    "sections": [
+      {
+        "heading": "Die Ordnung galt als gottgewollt",
+        "text": "Das Schaubild zeigt die Gesellschaft als feste, von Gott gewollte Ordnung. Der Stand wurde meist durch die Geburt bestimmt und blieb gewöhnlich bis zum Tod bestehen. Die Ordnung war streng hierarchisch."
+      },
+      {
+        "heading": "König, Geistliche und Adel",
+        "text": "An der Spitze steht der König. Zum ersten Stand gehören Geistliche wie Bischöfe, Äbte, Pfarrer, Mönche und Nonnen. Zum zweiten Stand gehören Adlige wie Herzöge, Grafen und Ritter. Zusammen bilden diese oberen Gruppen im Schaubild nur ungefähr 1 Prozent der Bevölkerung."
+      },
+      {
+        "heading": "Bauern",
+        "text": "Die Bauern bilden mit ungefähr 90 Prozent den mit Abstand größten Teil der Bevölkerung. Viele von ihnen sind unfrei oder von einem Feudalherrn abhängig. Auch Knechte und Mägde gehören zu diesem Bereich."
+      },
+      {
+        "heading": "Stadtbewohner und Randgruppen",
+        "text": "Ungefähr 9 Prozent leben im städtischen Bereich. Genannt werden Kaufleute und Patrizier, Handwerksmeister, Händler, Gesellen und Lohnarbeiter. Außerdem zeigt das Bild Randgruppen und Bettler."
+      },
+      {
+        "heading": "Die drei Aufgaben",
+        "text": "Der erste Stand betet, der zweite Stand schützt und der dritte Stand arbeitet. Diese einfache Einteilung sollte erklären und rechtfertigen, warum die Gruppen unterschiedliche Rechte, Aufgaben und Lebensbedingungen hatten."
+      }
+    ],
+    "memory": "Obere Stände ca. 1 % · Bauern ca. 90 % · Stadtbevölkerung und weitere Gruppen ca. 9 %. (Ungefähre Werte aus dem Schaubild, nicht für jedes Land und jede Zeit des Mittelalters gültig.)"
+  }
+];
+for(const updated of REVIEWED_CONTENT){const idx=DEFAULT_CONTENT.findIndex(i=>i.id===updated.id);if(idx>=0)DEFAULT_CONTENT[idx]=updated;}
+DEFAULT_CONTENT.push(...[
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-lesson",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Fotosynthese – einfach erklärt",
+    "summary": "Arbeitsblätter: Blatt, Kartoffel, Spaltöffnungen und Blattgrün.",
+    "sections": [
+      {
+        "heading": "Was braucht die Pflanze?",
+        "text": "Die Wurzeln nehmen Wasser (H₂O) und darin gelöste Mineralstoffe aus dem Boden auf. Die Blätter nehmen Kohlenstoffdioxid (CO₂, auch Kohlendioxid genannt) aus der Luft auf. Die Pflanze braucht außerdem Licht."
+      },
+      {
+        "heading": "Was passiert im Blatt?",
+        "text": "In vielen Blattzellen gibt es kleine grüne Zellbestandteile, die Chloroplasten. Darin ist Chlorophyll (Blattgrün). Es nimmt Lichtenergie auf. Mithilfe des Lichts stellt die Pflanze aus Wasser und Kohlenstoffdioxid Zucker her. Dabei entsteht Sauerstoff (O₂), der an die Luft abgegeben werden kann."
+      },
+      {
+        "heading": "Was ist mit der Kartoffel?",
+        "text": "Aus dem Zucker, den die Pflanze bildet, kann sie Stärke herstellen. Kartoffelpflanzen speichern Stärke in ihren Knollen."
+      },
+      {
+        "heading": "Spaltöffnungen und Schließzellen",
+        "text": "Spaltöffnungen sind winzige Öffnungen, bei vielen Pflanzen vor allem an der Blattunterseite. Durch sie können Kohlenstoffdioxid, Sauerstoff und Wasserdampf gelangen. Zwei Schließzellen steuern jede Öffnung. Bei Wassermangel schließen sich viele Spaltöffnungen stärker. So verliert die Pflanze weniger Wasser."
+      },
+      {
+        "heading": "So beschriftest du das Tafelbild (Aufgabe 1)",
+        "text": "Oben links ins Blatt: Licht. Von oben rechts aus dem Blatt: Sauerstoff (O₂). Links ins Blatt: Wasser (H₂O) und Mineralstoffe aus den Wurzeln. Unten ins Blatt: Kohlenstoffdioxid (CO₂). In der Mitte: Traubenzucker. Mineralstoffe braucht die Pflanze zum Leben; sie sind aber kein Ausgangsstoff im einfachen Reaktionsschema."
+      }
+    ],
+    "memory": "Wasser + Kohlenstoffdioxid → Traubenzucker + Sauerstoff (mithilfe von Licht und Blattgrün). Pflanzen betreiben auch Zellatmung."
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-stoffe",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Stoffe braucht die Pflanze zur Fotosynthese?",
+    "question": "Welche Stoffe braucht die Pflanze zur Fotosynthese?",
+    "options": [
+      "Wasser und Kohlenstoffdioxid",
+      "Sauerstoff und Stärke",
+      "Traubenzucker und Sauerstoff"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-stoffe",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Stoffe braucht die Pflanze zur Fotosynthese?",
+    "question": "Welche Stoffe braucht die Pflanze zur Fotosynthese?",
+    "options": [
+      "Wasser und Kohlenstoffdioxid",
+      "Sauerstoff und Stärke",
+      "Traubenzucker und Sauerstoff"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-licht",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welcher Farbstoff nimmt Lichtenergie auf?",
+    "question": "Welcher Farbstoff nimmt Lichtenergie auf?",
+    "options": [
+      "Stärke",
+      "Chlorophyll (Blattgrün)",
+      "Mineralstoffe"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-licht",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welcher Farbstoff nimmt Lichtenergie auf?",
+    "question": "Welcher Farbstoff nimmt Lichtenergie auf?",
+    "options": [
+      "Stärke",
+      "Chlorophyll (Blattgrün)",
+      "Mineralstoffe"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-chloroplasten",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "question": "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "options": [
+      "In der Zellwand",
+      "In der Vakuole",
+      "In den Chloroplasten"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-chloroplasten",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "question": "In welchen Zellbestandteilen findet die Fotosynthese statt?",
+    "options": [
+      "In der Zellwand",
+      "In der Vakuole",
+      "In den Chloroplasten"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-staerke",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was speichern Kartoffelpflanzen in ihren Knollen?",
+    "question": "Was speichern Kartoffelpflanzen in ihren Knollen?",
+    "options": [
+      "Stärke",
+      "Sauerstoff",
+      "Kohlenstoffdioxid"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-staerke",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was speichern Kartoffelpflanzen in ihren Knollen?",
+    "question": "Was speichern Kartoffelpflanzen in ihren Knollen?",
+    "options": [
+      "Stärke",
+      "Sauerstoff",
+      "Kohlenstoffdioxid"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-schliesszellen",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was passiert bei Wassermangel oft mit Spaltöffnungen?",
+    "question": "Was passiert bei Wassermangel oft mit Spaltöffnungen?",
+    "options": [
+      "Sie öffnen sich weiter.",
+      "Sie schließen sich stärker.",
+      "Sie stellen Zucker ohne Licht her."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-schliesszellen",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was passiert bei Wassermangel oft mit Spaltöffnungen?",
+    "question": "Was passiert bei Wassermangel oft mit Spaltöffnungen?",
+    "options": [
+      "Sie öffnen sich weiter.",
+      "Sie schließen sich stärker.",
+      "Sie stellen Zucker ohne Licht her."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-produkte",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was entsteht bei der Fotosynthese?",
+    "question": "Was entsteht bei der Fotosynthese?",
+    "options": [
+      "Wasser und CO₂",
+      "Wasser und Mineralstoffe",
+      "Zucker und Sauerstoff"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-produkte",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Was entsteht bei der Fotosynthese?",
+    "question": "Was entsteht bei der Fotosynthese?",
+    "options": [
+      "Wasser und CO₂",
+      "Wasser und Mineralstoffe",
+      "Zucker und Sauerstoff"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-practice-formel",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Formel steht für Kohlenstoffdioxid?",
+    "question": "Welche Formel steht für Kohlenstoffdioxid?",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "natur",
+    "topic": "Bio – Ökosysteme",
+    "id": "n-eco-fotosynthese-quiz-formel",
+    "kind": "quiz",
+    "type": "mcq",
+    "title": "Welche Formel steht für Kohlenstoffdioxid?",
+    "question": "Welche Formel steht für Kohlenstoffdioxid?",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂"
+    ],
+    "correct": 0
+  }
+]);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
@@ -8894,6 +9565,7 @@ function withCurrentNatureLessons(items){
   const arr=(items||[]).map(normalizeBuiltInTopic);
   // Refresh corrected built-in items in already-created classes; retain IDs and progress.
   const correctedIds=new Set(["g2-piraten-lernen-portroyal","g2-piraten-quiz-6","n-optik-quiz-2","n-light-spread-lesson","e-vocab-ticket","n-eco-borkenkaefer-lesson","n-eco-borkenkaefer-card-5","n-eco-waldfunktionen-lesson","n-eco-waldfunktionen-card-12","n-eco-waldfunktionen-practice-14","n-eco-waldfunktionen-practice-15","n-eco-waldfunktionen-quiz-14","n-eco-waldfunktionen-quiz-15","g1-juedisch-lernen-1","g1-juedisch-lernen-aufgaben","g1-juedisch-karte-1","g1-juedisch-karte-4"]);
+  for(const item of REVIEWED_CONTENT)correctedIds.add(item.id);
   const correctedItems=new Map(DEFAULT_CONTENT.filter(i=>correctedIds.has(i.id)).map(i=>[i.id,i]));
   for(let n=0;n<arr.length;n++){if(correctedItems.has(arr[n].id))arr[n]=structuredClone(correctedItems.get(arr[n].id));}
   if(arr.some(i=>i.subject==="mathe")){
@@ -9435,6 +10107,24 @@ function renderSubject(subjectId){
   $("#editProfileBtn").onclick=()=>renderProfileSetup(false);
   $$("[data-topic]").forEach(b=>b.onclick=()=>renderTopic(subjectId,b.dataset.topic))
 }
+function focusedStudyGroups(subjectId,topic,items){
+  let defs=[];
+  if(subjectId==="natur"&&topic==="Bio – Ökosysteme")defs=[
+    ["Ökosystem, Waldschichten und Frühblüher",["n-eco-practice-","n-eco-quiz-"]],
+    ["Borkenkäfer",["n-eco-borkenkaefer-"]],
+    ["Waldfunktionen",["n-eco-waldfunktionen-"]],
+    ["Stadtparks",["n-eco-stadtparks-"]],
+    ["Straßenbäume",["n-eco-strassenbaeume-"]],
+    ["Recycling im Wald",["n-eco-waldrecycling-"]],
+    ["Sauerstoff- und Kohlenstoffkreislauf",["n-eco-sauerstoff-kohlenstoff-"]],
+    ["Fotosynthese – Arbeitsblätter und Tafelbild",["n-eco-fotosynthese-"]]
+  ];
+  if(subjectId==="gsel1"&&topic==="Weltweite Wanderungsbewegungen")defs=[
+    ["Grundbegriffe und Weltkarte (S. 26–27)",["g1-migration-karte-","g1-migration-practice-","g1-migration-quiz-"]],
+    ["Ursachen und Auswirkungen (S. 28–29)",["g1-migration-s29-"]]
+  ];
+  return defs.map(([label,prefixes])=>({label,items:items.filter(i=>prefixes.some(p=>i.id.startsWith(p)))})).filter(g=>g.items.length);
+}
 function renderTopic(subjectId,topic){
   state.currentSubject=subjectId;state.currentTopic=topic;
   const s=subjectMeta(subjectId), all=state.items.filter(i=>i.subject===subjectId&&i.topic===topic);
@@ -9445,6 +10135,7 @@ function renderTopic(subjectId,topic){
   const vocab=practice.filter(isVocabItem),otherPractice=practice.filter(i=>!isVocabItem(i));
   const vocabDue=vocab.length?vocabDueEntries(vocab,"de-en").length:0;
   const practiceDone=practice.filter(i=>progressFor(i.id).status==="completed").length;
+  const practiceGroups=focusedStudyGroups(subjectId,topic,otherPractice),quizGroups=focusedStudyGroups(subjectId,topic,quiz);
   MAIN.innerHTML=renderProfileBar()+`
     <button id="backTopics" class="ghost back">← ${esc(s.name)}</button>
     <div class="card" style="margin-bottom:14px"><span class="sectionTitle">${s.icon} ${esc(s.name)}</span><h2 style="margin:.3rem 0">${esc(topic)}</h2></div>
@@ -9458,6 +10149,7 @@ function renderTopic(subjectId,topic){
           <button id="startVocabCards" class="primary big">Flashkarten starten · ${vocab.length} Wörter</button></div>
           <div class="lessonSection"><h4 style="margin-top:0">⌨️ Schreiben</h4><p class="hint">Das deutsche Wort wird gezeigt, die englische Übersetzung muss selbst geschrieben werden. Richtige Wörter kommen mit größerem Abstand wieder.</p>
           <button id="startVocabWriting" class="primary big">Schreibtraining starten · ${vocabDue?vocabDue+" fällig":"heute alles wiederholen"}</button></div>`:""}
+        ${practiceGroups.length?`<p class="hint">Wähle ein kleines Thema zum gezielten Üben.</p>${practiceGroups.map((g,n)=>`<button class="ghost big focusPractice" data-group="${n}" style="margin-bottom:6px;text-align:left">${esc(g.label)} · ${g.items.filter(i=>progressFor(i.id).status==="completed").length}/${g.items.length} erledigt</button>`).join("")}`:""}
         ${otherPractice.length?`<p class="hint">Weitere Aufgaben kommen bei Fehlern am Ende noch einmal.</p><button id="startPractice" class="${vocab.length?"ghost":"primary"} big">${vocab.length?"Weitere Englisch-Übungen":"Übungsrunde starten"} · ${practiceDone}/${practice.length} erledigt</button>`:(!vocab.length?'<div class="small">Noch keine Übungen.</div>':"")}
       </section>
       <section class="card topicSection"><h3>✏️ Hausaufgaben</h3><p class="hint">Die echte Aufgabe zuerst. Hilfen führen Schritt für Schritt weiter.</p>
@@ -9465,6 +10157,7 @@ function renderTopic(subjectId,topic){
         <div class="homeworkList">${home.map(itemRow).join("")||'<div class="small">Noch keine Hausaufgaben.</div>'}</div>
       </section>
       <section class="card topicSection"><h3>🏆 Quiz</h3><p class="hint">Themengebundenes Zeitquiz. Richtige und schnelle Antworten bringen mehr Quizpunkte.</p>
+        ${quizGroups.length?quizGroups.map((g,n)=>`<button class="ghost big focusQuiz" data-group="${n}" style="margin-bottom:6px;text-align:left">${esc(g.label)} · ${g.items.length} Fragen</button>`).join(""):""}
         ${quiz.length?`<button id="startSoloQuiz" class="primary big">Solo-Quiz starten · ${quiz.length} Fragen</button>`:'<div class="small">Noch kein Quiz.</div>'}
       </section>
     </div>`;
@@ -9475,6 +10168,8 @@ function renderTopic(subjectId,topic){
   if($("#startVocabWriting"))$("#startVocabWriting").onclick=()=>startVocabWriting(vocab);
   if($("#startPractice"))$("#startPractice").onclick=()=>startPractice(otherPractice);
   if($("#startSoloQuiz"))$("#startSoloQuiz").onclick=()=>startSoloQuiz(quiz);
+  $$(".focusPractice").forEach(b=>b.onclick=()=>startPractice(practiceGroups[+b.dataset.group].items));
+  $$(".focusQuiz").forEach(b=>b.onclick=()=>startSoloQuiz(quizGroups[+b.dataset.group].items));
 }
 function itemRow(i){
   const p=progressFor(i.id);
@@ -10055,7 +10750,7 @@ function renderHomework(i){
     ${homeworkDateText(i)?`<div class="badge warn">📅 ${esc(homeworkDateText(i))}</div>`:""}${originalPagesHtml(i)}
     <div class="homeworkIntro"><strong>Deine Aufgabe:</strong><p>${esc(i.question)}</p></div>
     ${shownSteps.map((s,n)=>`<div class="stepBox"><h3>${n+1}. ${esc(s.prompt)}</h3>${s.shownOptions.map(o=>`<button class="choice guidedChoice" data-step="${n}" data-opt="${o.originalIndex}">${esc(o.text)}</button>`).join("")}</div>`).join("")}
-    <button id="checkHomework" class="primary big">Meine Auswahl prüfen</button><div id="homeFeedback"></div><div id="finalArea">${p.answer?`<div class="finalBox"><strong>Endfassung:</strong><br>${esc(p.answer)}</div>`:""}</div>
+    <button id="checkHomework" class="primary big">Meine Auswahl prüfen</button><div id="homeFeedback"></div><div id="finalArea">${p.answer?`<div class="finalBox" style="white-space:pre-line"><strong>Endfassung:</strong><br>${esc(p.answer)}</div>`:""}</div>
     <button id="closeHomework" class="ghost big" style="margin-top:10px">Schließen</button>`;
   addDialogClose("#workDialog",()=>{closeDialog("#workDialog");renderTopic(i.subject,i.topic)});
   $("#workDialog").showModal();
@@ -10063,8 +10758,8 @@ function renderHomework(i){
   $("#checkHomework").onclick=async()=>{
     if(answers.some(x=>x===null)){$("#homeFeedback").innerHTML='<div class="feedback no">Beantworte zuerst alle kleinen Schritte.</div>';return}
     const ok=answers.every((v,n)=>v===i.steps[n].correct);p.attempts++;saveLocal();
-    if(!ok){$("#homeFeedback").innerHTML='<div class="feedback no">Mindestens eine Auswahl passt noch nicht. Prüfe die Schritte noch einmal.</div>';return}
-    await completeItem(i,i.finalText);$("#homeFeedback").innerHTML='<div class="feedback ok">✓ Richtig ausgewählt.</div>';$("#finalArea").innerHTML=`<div class="finalBox"><strong>Endfassung zum Abschreiben:</strong><br>${esc(i.finalText)}</div>`
+    if(!ok){const wrong=answers.flatMap((v,n)=>v!==i.steps[n].correct?[n+1]:[]);$("#homeFeedback").innerHTML=`<div class="feedback no">Schau dir Schritt ${wrong.join(", ")} noch einmal an.</div>`;return}
+    await completeItem(i,i.finalText);$("#homeFeedback").innerHTML='<div class="feedback ok">✓ Richtig ausgewählt.</div>';$("#finalArea").innerHTML=`<div class="finalBox" style="white-space:pre-line"><strong>Endfassung zum Abschreiben:</strong><br>${esc(i.finalText)}</div>`
   };
   $("#closeHomework").onclick=()=>{closeDialog("#workDialog");renderTopic(i.subject,i.topic)}
 }
