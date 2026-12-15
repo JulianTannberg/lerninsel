@@ -11792,7 +11792,99 @@ function renderPracticeBuilder(i){
 }
 
 /* Homework */
+function renderPushPullSorting(i){
+  const p=progressFor(i.id);
+  const words=shuffledItems(i.steps.map((step,n)=>({word:step.prompt,correct:step.correct,n})));
+  const placed=[["Krieg","Verfolgung wegen des Glaubens"],["freie Meinungsäußerung"]];
+  let index=0,busy=false,drag=null;
+  const close=()=>{closeDialog("#workDialog");renderTopic(i.subject,i.topic)};
+  const root=$("#workInside");
+  root.innerHTML=`
+    <span class="badge">${esc(subjectMeta(i.subject).name)} · Hausaufgabe</span><h2>${esc(i.title)}</h2>
+    <p class="hint">Ziehe die Wortkarte in die richtige Spalte. Oder tippe direkt auf Push oder Pull.</p>
+    <div id="ppProgress" class="small" role="status"></div>
+    <div id="ppCardArea" style="padding:12px 0"></div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start">
+      ${["Push","Pull"].map((label,n)=>`<div class="ppZone" data-side="${n}" style="min-width:0;border:2px dashed currentColor;border-radius:12px;padding:8px;min-height:145px;box-sizing:border-box">
+        <button type="button" class="choice ppTarget" data-side="${n}" style="width:100%;margin:0 0 8px;white-space:normal;overflow-wrap:anywhere;min-height:62px;text-align:center"><strong>${label}-Faktoren</strong><br><span class="small">${n===0?"← weg":"hin →"}</span></button>
+        <div id="ppList${n}" style="max-height:160px;overflow-y:auto;overflow-wrap:anywhere"></div></div>`).join("")}
+    </div>
+    <div id="ppFeedback" role="status" aria-live="polite" style="min-height:44px;margin-top:8px"></div>
+    <button id="ppReset" type="button" class="ghost big">Neu beginnen</button>
+    <button id="closeHomework" type="button" class="ghost big" style="margin-top:8px">Schließen</button>`;
+  function lists(){
+    placed.forEach((list,n)=>{$("#ppList"+n).innerHTML=list.map(word=>`<div style="padding:6px;margin:3px 0;border:1px solid currentColor;border-radius:7px;font-size:.86rem;line-height:1.35">${esc(word)}</div>`).join("");});
+    $("#ppProgress").textContent=index+" von "+words.length+" Begriffen zugeordnet";
+  }
+  function feedback(ok,text){
+    $("#ppFeedback").innerHTML=`<div class="feedback ${ok?"ok":"no"}">${esc(text)}</div>`;
+  }
+  function draw(){
+    lists();
+    if(index>=words.length){
+      $("#ppCardArea").innerHTML='<div class="lessonSection" style="text-align:center"><strong>✓ Alle Begriffe richtig zugeordnet!</strong></div>';
+      $$(".ppTarget").forEach(b=>b.disabled=true);
+      return;
+    }
+    $("#ppCardArea").innerHTML=`<button id="ppCard" class="choice" type="button" aria-label="Wortkarte: ${esc(words[index].word)}" style="display:block;width:100%;border:2px solid currentColor;border-radius:12px;padding:18px 10px;text-align:center;font-size:1.1rem;font-weight:bold;touch-action:none;user-select:none;cursor:grab;color:inherit;position:relative;overflow-wrap:anywhere">↔ &nbsp;${esc(words[index].word)}</button>`;
+    const card=$("#ppCard");
+    card.addEventListener("pointerdown",e=>{
+      if(busy||drag||e.button!==0||index>=words.length)return;
+      drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,card};
+      card.setPointerCapture(e.pointerId);
+    });
+    card.addEventListener("pointermove",e=>{
+      if(!drag||drag.id!==e.pointerId)return;
+      const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      if(Math.hypot(dx,dy)>6)drag.moved=true;
+      if(!drag.moved)return;
+      card.style.transform=`translate(${dx}px,${dy}px)`;
+      card.style.zIndex="30";card.style.cursor="grabbing";
+      $$(".ppZone").forEach(z=>{const b=z.getBoundingClientRect();z.style.outline=(e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom)?"3px solid currentColor":"none";});
+    });
+    function clearDrag(){
+      card.style.transform="";card.style.zIndex="";card.style.cursor="grab";
+      $$(".ppZone").forEach(z=>z.style.outline="none");
+      drag=null;
+    }
+    card.addEventListener("pointerup",e=>{
+      if(!drag||drag.id!==e.pointerId)return;
+      const moved=drag.moved;
+      const hit=$$(".ppZone").find(z=>{const b=z.getBoundingClientRect();return e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom});
+      clearDrag();
+      if(moved&&hit)assign(+hit.dataset.side);
+    });
+    card.addEventListener("pointercancel",()=>{if(drag)clearDrag()});
+    card.addEventListener("lostpointercapture",()=>{if(drag)clearDrag()});
+    card.onclick=()=>{if(!busy&&index<words.length)card.focus()};
+  }
+  async function assign(side){
+    if(busy||index>=words.length)return;
+    const current=words[index];
+    if(side!==current.correct){
+      p.attempts=(p.attempts||0)+1;saveLocal();
+      feedback(false,"Noch nicht richtig. Versuche die andere Seite.");
+      return;
+    }
+    placed[side].push(current.word);index++;
+    draw();feedback(true,"✓ Richtig: "+current.word);
+    if(index===words.length){
+      busy=true;p.attempts=(p.attempts||0)+1;saveLocal();
+      feedback(true,"✓ Geschafft! Alle "+words.length+" Begriffe sind richtig eingeordnet.");
+      const reset=$("#ppReset");reset.disabled=true;
+      try{await completeItem(i,i.finalText)}finally{busy=false;if(reset.isConnected)reset.disabled=false}
+    }
+  }
+  $$(".ppZone").forEach(z=>z.onclick=e=>{if(e.target.closest(".ppTarget")||e.target===z)assign(+z.dataset.side)});
+  $("#ppReset").onclick=()=>{if(!busy)renderPushPullSorting(i)};
+  $("#closeHomework").onclick=close;
+  addDialogClose("#workDialog",close);
+  if(!$("#workDialog").open)$("#workDialog").showModal();
+  draw();
+}
+
 function renderHomework(i){
+  if(i.id==="g1-migration-pushpull-aufgabe-2")return renderPushPullSorting(i);
   if(i.type==="choicewriting")return renderChoiceWritingHomework(i);
   if(i.type==="writing")return renderWritingHomework(i);
   const p=progressFor(i.id);let answers=Array(i.steps.length).fill(null);
