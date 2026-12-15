@@ -8318,6 +8318,557 @@ const MIGRATION_CONTENT = [
 ];
 DEFAULT_CONTENT.push(...MIGRATION_CONTENT);
 
+// GSEL 1 – Buch S. 28–29: Ursachen und Auswirkungen der Migration.
+DEFAULT_CONTENT.push(...[
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s28-29-lernen",
+    "kind": "lesson",
+    "type": "lesson",
+    "title": "Ursachen und Auswirkungen der Migration",
+    "summary": "Buch S. 28–29 · einfache Erklärungen zu T1–T3 und M1–M5.",
+    "sections": [
+      {
+        "heading": "T1 – Flucht und Asyl",
+        "text": "Manche Menschen müssen ihre Heimat verlassen, weil sie dort nicht sicher leben können. Gründe sind zum Beispiel Krieg, Gewalt, politische oder religiöse Verfolgung, Hunger und große Not. Wenn es zu wenig Arbeit gibt, können Armut und Hunger entstehen. Asyl bedeutet Schutz vor Verfolgung. Menschen können in einem anderen Land Schutz beantragen. Ob sie ihn bekommen, wird geprüft."
+      },
+      {
+        "heading": "Genfer Flüchtlingskonvention (1951)",
+        "text": "Sie regelt, wer als Flüchtling geschützt werden soll. Ein Mensch befindet sich außerhalb seines Herkunftslandes und hat begründete Angst vor Verfolgung wegen seiner Herkunft, Religion, Nationalität, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Er kann oder will wegen dieser Gefahr den Schutz seines Landes nicht nutzen. Armut allein reicht dafür nicht aus. Auch Menschen aus sicheren Herkunftsländern können im Einzelfall Schutz erhalten. Hinweis: Flüchtlingsschutz nach der Konvention und Asyl im engeren deutschen Recht sind nicht genau dasselbe."
+      },
+      {
+        "heading": "T2 – Arbeitsmigration",
+        "text": "Menschen ziehen in ein anderes Land, um Arbeit zu finden, mehr zu verdienen oder besser leben zu können. Fehlende Arbeit und niedrige Löhne können sie zum Wegziehen bewegen. Gute Arbeitsplätze und höhere Löhne können sie anziehen."
+      },
+      {
+        "heading": "M2 – Geld für die Familie",
+        "text": "Im Bericht vom 22. Mai 2020 arbeitet ein Mann aus Mosambik in Sachsen. Er schickt seiner Familie Geld nach Hause. Solche Zahlungen heißen Rücküberweisungen. Wenn er seine Arbeit oder sein Einkommen verliert, kann auch seine Familie in Not geraten. Der Bericht erwartete wegen der Corona-Krise einen Rückgang dieser Zahlungen. Das war eine damalige Vorhersage."
+      },
+      {
+        "heading": "M3 – Menschen auf der Flucht",
+        "text": "Ende 2019 waren laut Buch weltweit mehr als 79,5 Millionen Menschen auf der Flucht bzw. vertrieben. 26 Millionen waren Flüchtlinge, 45,7 Millionen Binnenvertriebene und 4,2 Millionen Asylsuchende. 40 Prozent der Vertriebenen waren Kinder unter 18 Jahren. Binnenvertriebene fliehen innerhalb ihres eigenen Landes. Asylsuchende haben Schutz beantragt und warten auf eine Entscheidung. Die Zahlen sind historisch, nicht aktuell."
+      },
+      {
+        "heading": "M4 – Herkunfts- und Aufnahmeländer (2019)",
+        "text": "Ein Herkunftsland ist ein Land, aus dem Menschen fliehen. Ein Aufnahmeland ist ein Land, in dem sie Schutz suchen oder finden. Viele Menschen fliehen zuerst in nahe gelegene Länder. Die Grafik vergleicht absolute Zahlen, nicht den Anteil an der Bevölkerung. Gerundete Werte aus M4:",
+        "table": {
+          "headers": [
+            "Rang",
+            "Herkunftsland",
+            "Aufnahmeland"
+          ],
+          "rows": [
+            [
+              "1",
+              "Syrien: 6,62 Mio.",
+              "Türkei: 3,58 Mio."
+            ],
+            [
+              "2",
+              "Venezuela: 3,68 Mio.",
+              "Kolumbien: 1,77 Mio."
+            ],
+            [
+              "3",
+              "Afghanistan: 2,73 Mio.",
+              "Pakistan: 1,42 Mio."
+            ],
+            [
+              "4",
+              "Südsudan: 2,23 Mio.",
+              "Uganda: 1,36 Mio."
+            ],
+            [
+              "5",
+              "Myanmar: 1,08 Mio.",
+              "Deutschland: 1,15 Mio."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "T3 – Auswirkungen der Migration",
+        "text": "Geflüchtete müssen oft ihr Zuhause, ihre Arbeit und manchmal ihre Familie zurücklassen. Sie wissen nicht, wie ihr Leben weitergeht. Aufnahmeländer brauchen Wohnungen, Essen, medizinische Hilfe, Schulen und Geld. Besonders für ärmere Länder kann das schwierig sein. Manche Geflüchtete erleben auch Ablehnung. Nicht alle Aufnahmeländer haben die gleichen Möglichkeiten."
+      },
+      {
+        "heading": "M5 – Gründe für Flucht und Migration",
+        "text": "Politische Verfolgung: Menschen werden wegen ihrer Meinung, Religion oder Herkunft bedroht. Gewalt: Krieg und bewaffnete Konflikte. Naturereignisse: Erdbeben, Vulkanausbrüche, Überschwemmungen. Armut: Hunger, Missernten und fehlendes Einkommen. Weitere Gründe für Migration: fehlende Arbeit oder geringe Zukunftschancen. Oft kommen mehrere Gründe zusammen."
+      },
+      {
+        "heading": "Zusatzwissen – Umweltveränderungen (Aufgabe 4)",
+        "text": "Dürre kann Wasserknappheit und Missernten verursachen. Überschwemmungen und Stürme können Häuser und Felder zerstören. Steigende Meeresspiegel können Küstengebiete gefährden. Menschen müssen dann manchmal umziehen oder fliehen. Nicht jede Umweltflucht begründet automatisch Flüchtlingsschutz nach der Genfer Konvention."
+      },
+      {
+        "heading": "Quellen für die Zusatzrecherche",
+        "text": "UNHCR – Genfer Flüchtlingskonvention: https://www.unhcr.org/about-unhcr/overview/1951-refugee-convention\nUNHCR – Klimawandel und Vertreibung: https://www.unhcr.org/climate-change-and-disasters.html\nUNHCR – Klimawandel und Fluchtgründe: https://www.unhcr.org/news/stories/climate-change-and-displacement-myths-and-facts"
+      }
+    ],
+    "memory": "Flucht = wegen Gefahr oder Not die Heimat verlassen. Asyl = Schutz vor Verfolgung. Arbeitsmigration = Umzug, um Arbeit zu finden oder besser zu verdienen. Rücküberweisungen = Geld an die Familie in der Heimat."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-1",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 1 – Foto M1",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Beschreibe das Foto M1.",
+    "steps": [
+      {
+        "prompt": "Was ist auf dem Foto zu sehen?",
+        "options": [
+          "Viele Menschen auf einem Weg",
+          "Ein leeres Stadion",
+          "Ein Zug am Bahnhof"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was tragen manche Menschen?",
+        "options": [
+          "Schultafeln",
+          "Gepäck und große Bündel",
+          "Fahrräder"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Was verrät die Bildunterschrift?",
+        "options": [
+          "Die Menschen machen Urlaub.",
+          "Die Menschen ziehen zum Sportplatz.",
+          "Die Menschen sind auf der Flucht."
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Auf dem Foto sind viele Menschen zu sehen, die auf einem Weg unterwegs sind. Manche tragen Gepäck und große Bündel. Laut Bildunterschrift sind die Menschen auf der Flucht. Woher sie kommen und warum sie fliehen, erkennt man auf dem Foto nicht sicher."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-2",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 2 – Genfer Flüchtlingskonvention",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Informiere dich über die Genfer Flüchtlingskonvention. Welche Gründe können zum Flüchtlingsschutz führen?",
+    "steps": [
+      {
+        "prompt": "Wann kann ein Mensch nach der Konvention Schutz bekommen?",
+        "options": [
+          "Bei begründeter Angst vor Verfolgung",
+          "Bei dem Wunsch nach einem Urlaub",
+          "Bei jedem Wunsch nach höherem Lohn"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welche Gründe passen zur Konvention?",
+        "options": [
+          "Nur schlechtes Wetter",
+          "Religion, politische Meinung oder Herkunft",
+          "Nur fehlende Arbeit"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Welche beiden weiteren Gründe nennt die Konvention?",
+        "options": [
+          "Alter und Körpergröße",
+          "Schulnoten und Beruf",
+          "Nationalität und Zugehörigkeit zu einer bestimmten sozialen Gruppe"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Was muss außerdem zutreffen?",
+        "options": [
+          "Der Mensch ist außerhalb seines Herkunftslandes und kann oder will wegen der Gefahr dort keinen Schutz bekommen.",
+          "Der Mensch muss reich sein.",
+          "Der Mensch muss eine neue Arbeit haben."
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "Ein Mensch kann nach der Genfer Flüchtlingskonvention Flüchtlingsschutz erhalten, wenn er außerhalb seines Herkunftslandes ist und begründete Angst vor Verfolgung hat, etwa wegen seiner Herkunft, Religion, Nationalität, politischen Meinung oder Zugehörigkeit zu einer bestimmten sozialen Gruppe. Er kann oder will wegen dieser Gefahr den Schutz seines Landes nicht nutzen. Ob die Voraussetzungen erfüllt sind, wird geprüft. Armut allein reicht nicht aus. Die Konvention regelt Flüchtlingsschutz; Asyl im engeren deutschen Recht ist eine eigene Schutzform."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-3a",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 3 – Flucht und Asyl (oberer Weg)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Erkläre den Zusammenhang zwischen Flucht und Asyl (T1).",
+    "steps": [
+      {
+        "prompt": "Warum fliehen Menschen?",
+        "options": [
+          "Weil sie Urlaub machen.",
+          "Weil sie in Gefahr sind oder in großer Not leben.",
+          "Weil sie einen Ausflug machen."
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Was bedeutet Asyl?",
+        "options": [
+          "Schutz vor Verfolgung",
+          "Eine Reise",
+          "Eine Arbeit"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Bekommt jeder geflüchtete Mensch automatisch Asyl?",
+        "options": [
+          "Ja, immer.",
+          "Nur im Sommer.",
+          "Nein, die Gründe werden geprüft."
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Menschen fliehen, wenn sie in ihrer Heimat in Gefahr sind oder dort nicht mehr sicher leben können. In einem anderen Land können sie Asyl beantragen, um Schutz vor Verfolgung zu erhalten. Es wird geprüft, ob sie die Voraussetzungen erfüllen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-3b",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 3 – Arbeitsmigration (unterer Weg)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Nenne die Beweggründe für Arbeitsmigration (T2, M2).",
+    "steps": [
+      {
+        "prompt": "Warum verlassen Arbeitsmigranten ihre Heimat?",
+        "options": [
+          "Sie suchen Arbeit oder möchten mehr verdienen.",
+          "Sie möchten ein Fußballspiel besuchen.",
+          "Sie wollen nur Ferien machen."
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was zieht sie in ein anderes Land?",
+        "options": [
+          "Weniger Arbeit",
+          "Bessere Arbeitsplätze und höhere Löhne",
+          "Mehr Arbeitslosigkeit"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Warum schicken manche Geld in die Heimat?",
+        "options": [
+          "Um einen Ausflug zu bezahlen.",
+          "Weil es vorgeschrieben ist.",
+          "Um ihre Familie zu unterstützen."
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Menschen ziehen in ein anderes Land, weil sie in ihrer Heimat keine oder schlecht bezahlte Arbeit finden. Sie hoffen auf eine Arbeitsstelle, mehr Geld und bessere Lebensbedingungen. Manche schicken einen Teil ihres Geldes an ihre Familie in der Heimat. Das nennt man Rücküberweisungen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-4a",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 4 – Probleme der Aufnahmeländer (oberer Weg)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Begründe die Probleme der Aufnahmeländer (T3).",
+    "steps": [
+      {
+        "prompt": "Was benötigen geflüchtete Menschen?",
+        "options": [
+          "Nur Urlaubsangebote",
+          "Wohnungen, Essen, medizinische Hilfe und Schulen",
+          "Nur neue Straßen"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Warum ist die Versorgung für manche Länder schwierig?",
+        "options": [
+          "Weil Geld, Wohnraum oder andere Mittel fehlen können.",
+          "Weil die Menschen nichts brauchen.",
+          "Weil jedes Land gleich reich ist."
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was kann ein weiteres Problem sein?",
+        "options": [
+          "Alle Probleme verschwinden sofort.",
+          "Es gibt immer genug Wohnungen.",
+          "Geflüchtete erfahren manchmal Ablehnung."
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Aufnahmeländer müssen geflüchtete Menschen unterbringen und versorgen. Dazu brauchen sie Wohnraum, Lebensmittel, medizinische Hilfe, Schulen und Geld. Besonders arme Länder können Schwierigkeiten haben, alle Menschen ausreichend zu versorgen. Auch Ablehnung und fehlende Unterstützung können Probleme verursachen."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-4b",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 4 – Umweltveränderungen (unterer Weg)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Recherchiere Fluchtanlässe, die mit Umweltveränderungen zu tun haben (M5).",
+    "steps": [
+      {
+        "prompt": "Was kann durch lange Dürre passieren?",
+        "options": [
+          "Wasser wird knapp und Ernten fallen aus.",
+          "Es regnet jeden Tag.",
+          "Die Felder werden immer fruchtbarer."
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was können Überschwemmungen und Stürme zerstören?",
+        "options": [
+          "Nur Wolken",
+          "Häuser und Felder",
+          "Nur Straßenkarten"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Was passiert bei steigendem Meeresspiegel?",
+        "options": [
+          "Alle Küsten werden größer.",
+          "Die Flüsse trocknen immer aus.",
+          "Tiefliegende Küstengebiete können überflutet werden."
+        ],
+        "correct": 2
+      }
+    ],
+    "finalText": "Menschen können wegen Dürren, Wassermangel, Missernten, Überschwemmungen, starken Stürmen oder steigendem Meeresspiegel ihre Heimat verlassen müssen. Häuser, Felder oder Lebensgrundlagen können zerstört werden. Auch Erdbeben und Vulkanausbrüche sind Naturereignisse, die zur Flucht führen können, aber keine Folgen des Klimawandels sind. Quelle: UNHCR – Klimawandel und Vertreibung (siehe Lerntext)."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-5",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 5 – Mindmap M5",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Vervollständige die Mindmap M5 zu Flucht und Migration.",
+    "steps": [
+      {
+        "prompt": "Was gehört zu politischer Verfolgung?",
+        "options": [
+          "Urlaub",
+          "Religiöse Verfolgung und Menschenrechtsverletzungen",
+          "Gute Arbeitsplätze"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Was gehört zu Gewalt?",
+        "options": [
+          "Krieg, Bürgerkrieg und internationale Konflikte",
+          "Gute Schulen",
+          "Sonnenaufgang"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was gehört zu Naturereignissen?",
+        "options": [
+          "Höhere Löhne",
+          "Ein Arbeitsvertrag",
+          "Erdbeben, Vulkanausbrüche, Überschwemmungen und Dürren"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Was gehört zu Armut?",
+        "options": [
+          "Hunger, Missernten und fehlendes Einkommen",
+          "Ein hoher Lohn",
+          "Ein Ausflug"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Was kann ein weiterer Zweig für Migration sein?",
+        "options": [
+          "Weniger Ferien",
+          "Fehlende Arbeit und Zukunftschancen",
+          "Ein Schulausflug"
+        ],
+        "correct": 1
+      }
+    ],
+    "finalText": "Mindmap – Fluchtursachen und Migrationsanlässe:\n• Politische Verfolgung: religiöse Verfolgung, Menschenrechtsverletzungen, Verfolgung wegen politischer Meinung oder Herkunft.\n• Gewalt: Krieg, Bürgerkrieg, internationale Konflikte.\n• Naturereignisse: Erdbeben, Vulkanausbrüche, Überschwemmungen, Dürren, Stürme.\n• Armut: Missernten, Hunger, fehlendes Einkommen.\n• Weitere mögliche Kategorie (freier Zweig): fehlende Arbeit und Zukunftschancen. Das ist ein Vorschlag; die Mindmap lässt mehrere richtige Ergänzungen zu."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-6",
+    "kind": "homework",
+    "type": "guided",
+    "title": "S. 29 · Aufgabe 6 – Grafik M4 (Extra)",
+    "summary": "Buch S. 28–29 · Schritt für Schritt zur eigenen Antwort.",
+    "question": "Werte die Grafik M4 aus. Achte auf die geografische Lage der Aufnahmeländer.",
+    "steps": [
+      {
+        "prompt": "Aus welchem Land kamen 2019 laut Grafik die meisten Flüchtlinge?",
+        "options": [
+          "Syrien",
+          "Deutschland",
+          "Türkei"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Welches Land nahm laut Grafik die meisten auf?",
+        "options": [
+          "Deutschland",
+          "Türkei",
+          "Uganda"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Auf welchem Platz steht Deutschland in der Grafik der Aufnahmeländer?",
+        "options": [
+          "Platz 1",
+          "Platz 3",
+          "Platz 5"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Was fällt bei der Lage vieler Aufnahmeländer auf?",
+        "options": [
+          "Sie liegen häufig in der Nähe von Herkunftsländern.",
+          "Sie liegen alle in Europa.",
+          "Sie sind immer weit von Herkunftsländern entfernt."
+        ],
+        "correct": 0
+      }
+    ],
+    "finalText": "2019 kamen laut Grafik die meisten Flüchtlinge aus Syrien (rund 6,62 Millionen), danach folgen Venezuela und Afghanistan. Die Türkei war mit rund 3,58 Millionen das größte Aufnahmeland, gefolgt von Kolumbien, Pakistan und Uganda. Deutschland lag mit rund 1,15 Millionen auf Platz 5 der dargestellten Aufnahmeländer. Viele Aufnahmeländer liegen nahe an Herkunftsländern: Türkei neben Syrien, Kolumbien neben Venezuela, Pakistan neben Afghanistan, Uganda neben Südsudan. Viele Menschen fliehen also zunächst in Nachbarländer. Die Grafik zeigt absolute Zahlen für 2019, keine aktuellen Werte oder Bevölkerungsanteile."
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-rueckueberweisung",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was sind Rücküberweisungen?",
+    "question": "Was sind Rücküberweisungen?",
+    "options": [
+      "Geld, das Migranten an ihre Familie in der Heimat schicken.",
+      "Geld für einen Urlaub.",
+      "Ein Antrag auf Asyl."
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-binnenvertrieben",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wer sind Binnenvertriebene?",
+    "question": "Wer sind Binnenvertriebene?",
+    "options": [
+      "Menschen, die in ein anderes Land reisen.",
+      "Menschen, die im eigenen Land auf der Flucht sind.",
+      "Menschen, die im Ausland Urlaub machen."
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-umwelt",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welche Umweltveränderung kann Flucht auslösen?",
+    "question": "Welche Umweltveränderung kann Flucht auslösen?",
+    "options": [
+      "Ein normaler Sonnenaufgang",
+      "Ein Schulausflug",
+      "Eine lange Dürre"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-aufnahme",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Was brauchen Aufnahmeländer zur Versorgung Geflüchteter?",
+    "question": "Was brauchen Aufnahmeländer zur Versorgung Geflüchteter?",
+    "options": [
+      "Wohnraum, Essen, Schulen und medizinische Hilfe",
+      "Nur Freizeitparks",
+      "Nur neue Flughäfen"
+    ],
+    "correct": 0
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-grafik",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Welches Land war laut M4 im Jahr 2019 das größte Aufnahmeland?",
+    "question": "Welches Land war laut M4 im Jahr 2019 das größte Aufnahmeland?",
+    "options": [
+      "Deutschland",
+      "Türkei",
+      "Afghanistan"
+    ],
+    "correct": 1
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-asyl",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Wofür steht Asyl?",
+    "question": "Wofür steht Asyl?",
+    "options": [
+      "Urlaub",
+      "Ein Arbeitsvertrag",
+      "Schutz vor Verfolgung"
+    ],
+    "correct": 2
+  },
+  {
+    "subject": "gsel1",
+    "topic": "Weltweite Wanderungsbewegungen",
+    "id": "g1-migration-s29-practice-arbeitsmigration",
+    "kind": "practice",
+    "type": "mcq",
+    "title": "Warum ziehen Arbeitsmigranten in ein anderes Land?",
+    "question": "Warum ziehen Arbeitsmigranten in ein anderes Land?",
+    "options": [
+      "Um Arbeit zu finden oder mehr zu verdienen.",
+      "Um nur eine Sehenswürdigkeit anzuschauen.",
+      "Um ein Fußballspiel zu sehen."
+    ],
+    "correct": 0
+  }
+]);
+
 const NATUR_LIGHT_TOPICS = new Set(["Licht und Optik","Licht und Sehen","Ausbreitung des Lichts"]);
 function normalizeBuiltInTopic(item){
   if(item?.subject==="natur"&&NATUR_LIGHT_TOPICS.has(item.topic))item.topic="Licht";
